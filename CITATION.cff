@@ -16,7 +16,7 @@ authors:
     orcid: https://orcid.org/0000-0002-3752-6335
   - family-names: Lia
     given-names: Emiliana
-version: 2.0.0
+version: 2.0.1
 license: CC-BY-4.0
 identifiers:
   - type: doi

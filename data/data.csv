@@ -44,7 +44,7 @@ Orion,2011,SEPSIS,M,SL,52,22,,FC,28,10,,events,Table III,plastic closure (suture
 Orion,2011,HERNIA,M,SL,52,32,,FC,28,14,,events,Table III,ventral hernia before discharge
 Orion,2011,DEATH,M,SL,52,1,,FC,28,1,,events,Table I,
 Alali,2011,DEATH,M,FC,52,1,,DC,34,2,,events,text,primary repair (fascial 42 + skin flap 10) vs staged repair; other outcomes dichotomized only (MV<=1wk etc.)
-Charlesworth,2014,LOS,M,TC,89,30,,DC,67,31,,median(range 2-160 | 16-118),Table 1,TC = primary closure + surgical silo mix; PFS = preformed silo; comparator contaminated; sensitivity only
+Charlesworth,2014,LOS,M,TC,89,30,,DC,67,31,,median(range 2-160 | 16-118),Table 1,TC = primary closure + surgical silo mix; PFS = preformed silo; comparator contaminated; not pooled
 Charlesworth,2014,VD,M,TC,89,5,,DC,67,3.5,,median(range 1-22 | 0-20),Table 1,
 Charlesworth,2014,FF,M,TC,89,24,,DC,67,27,,median(range 10-158 | 10-86),Table 1,
 Charlesworth,2014,PN,M,TC,89,19,,DC,67,24,,median(range 6-138 | 7-92),Table 1,
@@ -69,7 +69,7 @@ Fraser2020,2020,FF,POSTSILO,FC,212,23.5,,SL,30,26,,median_iqr[17;34.5|21.25;36.7
 Fraser2020,2020,PN,POSTSILO,FC,212,25,,SL,30,27,,median_iqr[18;36|22.5;38],Table 3,
 Fraser2020,2020,SEPSIS,POSTSILO,FC,212,29,,SL,30,1,,events,Table 3,
 Fraser2022,2022,HERNIA,M,FC,305,50,,SL,70,35,,events,Table 2,Midwest consortium overlaps Fraser 2020; sutured includes post-silo; uncomplicated+complex; use for hernia only
-Barry,2023,LOS,M,FC,51,29,,SL,46,29,,median_iqr[23;48|21;44],Table 2,single centre; sutured vs sutureless; simple n=82 complicated n=15 pooled
+Barry,2023,LOS,M,FC,51,29,,SL,46,29,,median_iqr[23;48|21;44],Table 2,single center; sutured vs sutureless; simple n=82 complicated n=15 pooled
 Barry,2023,FF,M,FC,51,24,,SL,46,24,,median_iqr[19;37|18;32],Table 2,time to full enteral feeds
 Barry,2023,PN,M,FC,51,23,,SL,46,23,,median_iqr[20;37|16;36],Table 2,
 Sosnowska,2023,LOS,M,FC,19,32,,DC,40,44,,mean(range 15-86 | 19-79),text,Poznan 20-year; primary vs staged silo; mixed; Research Square preprint version
@@ -91,8 +91,8 @@ Chantakhow,2025,LOS,M,FC,111,26,,DC,54,41.5,,median_iqr[20;46|30;74],Table (tota
 Chantakhow,2025,VD,M,FC,111,3,,DC,54,10,,median_iqr[2;4|2;16],Table,
 Chantakhow,2025,PN,M,FC,111,18,,DC,54,29,,median_iqr[14;29|19;50],Table,
 Chantakhow,2025,DEATH,M,FC,111,7,,DC,54,1,,events,Table,
-Anand,2025,SEPSIS,M,FC,74,30,,SL,52,38,,events,abstract percentages,DERIVED from 73% vs 41% and 41% sutureless of 126; sensitivity only
-Anand,2025,HERNIA,M,FC,74,16,,SL,52,22,,events,abstract percentages,DERIVED from 42% vs 22%; sensitivity only
+Anand,2025,SEPSIS,M,FC,74,30,,SL,52,38,,events,abstract percentages,DERIVED from 73% vs 41% and 41% sutureless of 126; not pooled
+Anand,2025,HERNIA,M,FC,74,16,,SL,52,22,,events,abstract percentages,DERIVED from 42% vs 22%; not pooled
 Murthy,2014,LOS,P,FC,141,28,,DC,301,37,,median_iqr[23;40|27;61],Table 1,Children's Hospital Neonatal Database; simple GS >=34wk no atresia survivors; primary vs staged
 Murthy,2014,VD,P,FC,141,3,,DC,301,6,,median_iqr[0;4|2;10],Table 3,
 Murthy,2014,PN,P,FC,141,20,,DC,301,27,,median_iqr[16;31|22;43],Table 3,
@@ -103,8 +103,8 @@ Gurien,2017,LOS,M,FC,309,36.4,24.1,DC,224,41.5,20.6,mean±SD,Table 2,NSQIP-Pedia
 Gurien,2017,VD,M,FC,359,5.4,5.6,DC,260,3.5,4.9,mean±SD,Table 2,N=619 allocated proportionally (APPROX n)
 Stanger,2014,SEPSIS,M,FC,372,47,,DC,379,50,,events,Table 2,Canadian national database; primary repair <6h vs planned delayed closure; line sepsis
 Stanger,2014,SSI,M,FC,372,21,,DC,379,54,,events,Table 2,surgical site infection
-Stanger,2014,LOS,M,FC,372,56.6,,DC,379,53.8,,mean_noSD(p=0.60),Table 2,means without SD; SE back-calculated from p; sensitivity only
-Stanger,2014,VD,M,FC,372,6.79,,DC,379,7.04,,mean_noSD(p=0.67),Table 2,sensitivity only
+Stanger,2014,LOS,M,FC,372,56.6,,DC,379,53.8,,mean_noSD(p=0.60),Table 2,means without SD; SE back-calculated from p; not pooled
+Stanger,2014,VD,M,FC,372,6.79,,DC,379,7.04,,mean_noSD(p=0.67),Table 2,not pooled
 Singh,2003,SEPSIS,M,FC,151,19.0,,DC,30,5.0,,events,Table 3,primary closure 151 vs delayed silo closure 30
 Singh,2003,HERNIA,M,FC,151,17.0,,DC,30,4.0,,events,Table 3,abdominal herniation; primary closure 151 vs delayed silo closure 30
 Singh,2003,DEATH,M,FC,151,4.0,,DC,30,3.0,,events,Table 4,in-hospital deaths from the case list (post-discharge sudden infant death excluded); Table 3 reports 7 vs 1 and conflicts with Table 4

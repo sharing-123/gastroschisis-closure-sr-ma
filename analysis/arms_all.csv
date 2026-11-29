@@ -44,7 +44,7 @@ Orion,2011,SEPSIS,M,SL_vs_FC,SL,FC,NRS,unrestricted,,events,Table III,plastic cl
 Orion,2011,HERNIA,M,SL_vs_FC,SL,FC,NRS,unrestricted,,events,Table III,ventral hernia before discharge,28.0,,,,,,,,14.0,52.0,,,,,,,,32.0
 Orion,2011,DEATH,M,SL_vs_FC,SL,FC,NRS,unrestricted,,events,Table I,,28.0,,,,,,,,1.0,52.0,,,,,,,,1.0
 Alali,2011,DEATH,M,DC_vs_FC,DC,FC,NRS,unrestricted,,events,text,primary repair (fascial 42 + skin flap 10) vs staged repair; other outcomes dichotomized only (MV<=1wk etc.),52.0,,,,,,,,1.0,34.0,,,,,,,,2.0
-Charlesworth,2014,LOS,M,DC_vs_TC,DC,TC,NRS,unrestricted,,median(range 2-160 | 16-118),Table 1,TC = primary closure + surgical silo mix; PFS = preformed silo; comparator contaminated; sensitivity only,89.0,,,30.0,,,2.0,160.0,,67.0,,,31.0,,,16.0,118.0,
+Charlesworth,2014,LOS,M,DC_vs_TC,DC,TC,NRS,unrestricted,,median(range 2-160 | 16-118),Table 1,TC = primary closure + surgical silo mix; PFS = preformed silo; comparator contaminated; not pooled,89.0,,,30.0,,,2.0,160.0,,67.0,,,31.0,,,16.0,118.0,
 Charlesworth,2014,VD,M,DC_vs_TC,DC,TC,NRS,unrestricted,,median(range 1-22 | 0-20),Table 1,,89.0,,,5.0,,,1.0,22.0,,67.0,,,3.5,,,0.0,20.0,
 Charlesworth,2014,FF,M,DC_vs_TC,DC,TC,NRS,unrestricted,,median(range 10-158 | 10-86),Table 1,,89.0,,,24.0,,,10.0,158.0,,67.0,,,27.0,,,10.0,86.0,
 Charlesworth,2014,PN,M,DC_vs_TC,DC,TC,NRS,unrestricted,,median(range 6-138 | 7-92),Table 1,,89.0,,,19.0,,,6.0,138.0,,67.0,,,24.0,,,7.0,92.0,
@@ -69,7 +69,7 @@ Fraser2020,2020,FF,POSTSILO,POSTSILO,SL,FC,NRS,simple_only,,median_iqr[17;34.5|2
 Fraser2020,2020,PN,POSTSILO,POSTSILO,SL,FC,NRS,simple_only,,median_iqr[18;36|22.5;38],Table 3,,212.0,,,25.0,18.0,36.0,,,,30.0,,,27.0,22.5,38.0,,,
 Fraser2020,2020,SEPSIS,POSTSILO,POSTSILO,SL,FC,NRS,simple_only,,events,Table 3,,212.0,,,,,,,,29.0,30.0,,,,,,,,1.0
 Fraser2022,2022,HERNIA,M,SL_vs_FC,SL,FC,NRS,unrestricted,,events,Table 2,Midwest consortium overlaps Fraser 2020; sutured includes post-silo; uncomplicated+complex; use for hernia only,305.0,,,,,,,,50.0,70.0,,,,,,,,35.0
-Barry,2023,LOS,M,SL_vs_FC,SL,FC,NRS,unrestricted,,median_iqr[23;48|21;44],Table 2,single centre; sutured vs sutureless; simple n=82 complicated n=15 pooled,51.0,,,29.0,23.0,48.0,,,,46.0,,,29.0,21.0,44.0,,,
+Barry,2023,LOS,M,SL_vs_FC,SL,FC,NRS,unrestricted,,median_iqr[23;48|21;44],Table 2,single center; sutured vs sutureless; simple n=82 complicated n=15 pooled,51.0,,,29.0,23.0,48.0,,,,46.0,,,29.0,21.0,44.0,,,
 Barry,2023,FF,M,SL_vs_FC,SL,FC,NRS,unrestricted,,median_iqr[19;37|18;32],Table 2,time to full enteral feeds,51.0,,,24.0,19.0,37.0,,,,46.0,,,24.0,18.0,32.0,,,
 Barry,2023,PN,M,SL_vs_FC,SL,FC,NRS,unrestricted,,median_iqr[20;37|16;36],Table 2,,51.0,,,23.0,20.0,37.0,,,,46.0,,,23.0,16.0,36.0,,,
 Sosnowska,2023,LOS,M,DC_vs_FC,DC,FC,NRS,unrestricted,,mean(range 15-86 | 19-79),text,Poznan 20-year; primary vs staged silo; mixed; Research Square preprint version,19.0,32.0,,,,,15.0,86.0,,40.0,44.0,,,,,19.0,79.0,
@@ -91,8 +91,8 @@ Chantakhow,2025,LOS,M,DC_vs_FC,DC,FC,NRS,unrestricted,,median_iqr[20;46|30;74],T
 Chantakhow,2025,VD,M,DC_vs_FC,DC,FC,NRS,unrestricted,,median_iqr[2;4|2;16],Table,,111.0,,,3.0,2.0,4.0,,,,54.0,,,10.0,2.0,16.0,,,
 Chantakhow,2025,PN,M,DC_vs_FC,DC,FC,NRS,unrestricted,,median_iqr[14;29|19;50],Table,,111.0,,,18.0,14.0,29.0,,,,54.0,,,29.0,19.0,50.0,,,
 Chantakhow,2025,DEATH,M,DC_vs_FC,DC,FC,NRS,unrestricted,,events,Table,,111.0,,,,,,,,7.0,54.0,,,,,,,,1.0
-Anand,2025,SEPSIS,M,SL_vs_FC,SL,FC,NRS,unrestricted,,events,abstract percentages,DERIVED from 73% vs 41% and 41% sutureless of 126; sensitivity only,74.0,,,,,,,,30.0,52.0,,,,,,,,38.0
-Anand,2025,HERNIA,M,SL_vs_FC,SL,FC,NRS,unrestricted,,events,abstract percentages,DERIVED from 42% vs 22%; sensitivity only,74.0,,,,,,,,16.0,52.0,,,,,,,,22.0
+Anand,2025,SEPSIS,M,SL_vs_FC,SL,FC,NRS,unrestricted,,events,abstract percentages,DERIVED from 73% vs 41% and 41% sutureless of 126; not pooled,74.0,,,,,,,,30.0,52.0,,,,,,,,38.0
+Anand,2025,HERNIA,M,SL_vs_FC,SL,FC,NRS,unrestricted,,events,abstract percentages,DERIVED from 42% vs 22%; not pooled,74.0,,,,,,,,16.0,52.0,,,,,,,,22.0
 Murthy,2014,LOS,P,DC_vs_FC,DC,FC,NRS,simple_only,,median_iqr[23;40|27;61],Table 1,Children's Hospital Neonatal Database; simple GS >=34wk no atresia survivors; primary vs staged,141.0,,,28.0,23.0,40.0,,,,301.0,,,37.0,27.0,61.0,,,
 Murthy,2014,VD,P,DC_vs_FC,DC,FC,NRS,simple_only,,median_iqr[0;4|2;10],Table 3,,141.0,,,3.0,0.0,4.0,,,,301.0,,,6.0,2.0,10.0,,,
 Murthy,2014,PN,P,DC_vs_FC,DC,FC,NRS,simple_only,,median_iqr[16;31|22;43],Table 3,,141.0,,,20.0,16.0,31.0,,,,301.0,,,27.0,22.0,43.0,,,
@@ -103,8 +103,8 @@ Gurien,2017,LOS,M,DC_vs_FC,DC,FC,NRS,unrestricted,,mean±SD,Table 2,NSQIP-Pediat
 Gurien,2017,VD,M,DC_vs_FC,DC,FC,NRS,unrestricted,,mean±SD,Table 2,N=619 allocated proportionally (APPROX n),359.0,5.4,5.6,,,,,,,260.0,3.5,4.9,,,,,,
 Stanger,2014,SEPSIS,M,DC_vs_FC,DC,FC,NRS,unrestricted,,events,Table 2,Canadian national database; primary repair <6h vs planned delayed closure; line sepsis,372.0,,,,,,,,47.0,379.0,,,,,,,,50.0
 Stanger,2014,SSI,M,DC_vs_FC,DC,FC,NRS,unrestricted,,events,Table 2,surgical site infection,372.0,,,,,,,,21.0,379.0,,,,,,,,54.0
-Stanger,2014,LOS,M,DC_vs_FC,DC,FC,NRS,unrestricted,,mean_noSD(p=0.60),Table 2,means without SD; SE back-calculated from p; sensitivity only,372.0,56.6,,,,,,,,379.0,53.8,,,,,,,
-Stanger,2014,VD,M,DC_vs_FC,DC,FC,NRS,unrestricted,,mean_noSD(p=0.67),Table 2,sensitivity only,372.0,6.79,,,,,,,,379.0,7.04,,,,,,,
+Stanger,2014,LOS,M,DC_vs_FC,DC,FC,NRS,unrestricted,,mean_noSD(p=0.60),Table 2,means without SD; SE back-calculated from p; not pooled,372.0,56.6,,,,,,,,379.0,53.8,,,,,,,
+Stanger,2014,VD,M,DC_vs_FC,DC,FC,NRS,unrestricted,,mean_noSD(p=0.67),Table 2,not pooled,372.0,6.79,,,,,,,,379.0,7.04,,,,,,,
 Pastor,2008,VD,M,DC_vs_FC,DC,FC,RCT,unrestricted,,mean±SD,Table 4,RCT; ITT (7 of 27 primary converted to silo),27,5.29,5.2,,,,,,,27,3.17,2.9,,,,,,
 Pastor,2008,PN,M,DC_vs_FC,DC,FC,RCT,unrestricted,,mean±SD,Table 4,RCT; ITT (7 of 27 primary converted to silo),27,33.0,27,,,,,,,27,38.8,33,,,,,,
 Pastor,2008,LOS,M,DC_vs_FC,DC,FC,RCT,unrestricted,,mean±SD,Table 4,RCT; ITT (7 of 27 primary converted to silo),27,43.2,28,,,,,,,27,49.1,34,,,,,,

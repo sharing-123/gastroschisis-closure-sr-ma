@@ -24,7 +24,7 @@
 
 **Website:** https://sharing-123.github.io/gastroschisis-closure-sr-ma/
 
-**Version 2.0.0.** Data, analysis code, figures and supplementary files for the systematic review. Seven reports were added after eligibility was reassessed, so results for sepsis, mortality and hernia after delayed closure differ from version 1.0.0.
+**Version 2.0.1.** Data, analysis code, figures and supplementary files for the systematic review. Seven reports were added in version 2.0.0 after eligibility was reassessed, so results for sepsis, mortality and hernia after delayed closure differ from version 1.0.0. Version 2.0.1 corrects the decision labels and notes of several reports, the PRISMA-S checklist and the registration status. No pooled result changed.
 
 ## Main findings (comparison with fascial closure)
 
