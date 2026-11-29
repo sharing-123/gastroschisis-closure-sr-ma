@@ -120,9 +120,9 @@ export class Torso {
       const ln = new Line(g, new LineBasicMaterial({ color: '#cfe9e2', transparent: true, opacity: 0, blending: AdditiveBlending }));
       ln.rotation.x = tilt; ln.userData.op = op; this.rings.push(ln); this.root.add(ln);
     }
-    this.dotPos = new Float32Array(42 * 3);
-    const col = new Float32Array(42 * 3); const cc = [[0.56, 0.6, 0.67], [1, 0.62, 0.24], [0.2, 0.9, 0.78]];
-    for (let i = 0; i < 42; i++) col.set(cc[i < 19 ? 0 : i < 27 ? 1 : 2], i * 3);
+    this.dotPos = new Float32Array(49 * 3);
+    const col = new Float32Array(49 * 3); const cc = [[0.56, 0.6, 0.67], [1, 0.62, 0.24], [0.2, 0.9, 0.78]];
+    for (let i = 0; i < 49; i++) col.set(cc[i < 24 ? 0 : i < 33 ? 1 : 2], i * 3);
     this.dotsGeo = new BufferGeometry(); this.dotsGeo.setAttribute('position', new BufferAttribute(this.dotPos, 3)); this.dotsGeo.setAttribute('color', new BufferAttribute(col, 3));
     this.dotsMat = new PointsMaterial({ map: roundSprite(), alphaTest: 0.05, size: 0.06, vertexColors: true, transparent: true, opacity: 0, depthWrite: false, sizeAttenuation: true });
     this.dots = new Points(this.dotsGeo, this.dotsMat); this.dots.frustumCulled = false; this.root.add(this.dots);
@@ -208,7 +208,7 @@ export class Torso {
     // rings and study markers: orbit, then sort into three lanes beside the torso
     this.rings.forEach((r, i) => { (r.material as LineBasicMaterial).opacity = (r.userData.op as number) * s.rings; r.rotation.y = time * (0.06 + i * 0.03) * (i ? -1 : 1); });
     const lanes = [-0.2, 0.0, 0.2];
-    for (let i = 0; i < 42; i++) {
+    for (let i = 0; i < 49; i++) {
       const gr = i < 19 ? 0 : i < 27 ? 1 : 2, idx = gr === 0 ? i : gr === 1 ? i - 19 : i - 27;
       const ring = this.rings[i % 2], R = i % 2 ? 1.62 : 1.32, a = time * (0.22 + gr * 0.04) * (i % 2 ? -1 : 1) + i * 0.7;
       const ox = Math.cos(a) * R, oz = Math.sin(a) * R;

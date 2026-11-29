@@ -1,9 +1,8 @@
 ## Pairwise meta-analysis of closure strategies for gastroschisis
 ## Model: random-effects, REML tau^2, Hartung-Knapp CI, prediction interval (doing-meta.guide ch.4-9)
-.libPaths(c("C:/Users/allam/R/lib", .libPaths()))
 suppressPackageStartupMessages({library(meta); library(metafor); library(dplyr); library(estmeansd); library(netmeta); library(grid)})
-H   <- "C:/Users/allam/AppData/Local/Temp/claude/a7673535580505a5/0fc7ff3f-42f6-460c-a47c-9cf0292298bd/scratchpad/ext"
-OUT <- "C:/Users/allam/Downloads/Gastroschisis_Closure_SR/Analysis"
+H   <- "./data"
+OUT <- "./analysis"
 dir.create(file.path(OUT, "forest"), showWarnings = FALSE, recursive = TRUE)
 set.seed(20261123)
 d <- read.csv(file.path(H, "arms.csv"), stringsAsFactors = FALSE, na.strings = c("", "NA"))

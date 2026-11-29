@@ -1,7 +1,7 @@
 import json,re,time,urllib.request,urllib.parse,sys
 from concurrent.futures import ThreadPoolExecutor
-sys.path.insert(0,r'C:\Users\allam\AppData\Local\Temp\claude\649a80dfb0f12dc2\0fc7ff3f-42f6-460c-a47c-9cf0292298bd\scratchpad\gs')
-G=r'C:\Users\allam\AppData\Local\Temp\claude\649a80dfb0f12dc2\0fc7ff3f-42f6-460c-a47c-9cf0292298bd\scratchpad\gs'
+sys.path.insert(0,r'./local')
+G=r'./local'
 def get(u,t=40):
     return json.loads(urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'sr-journal-scan'}),timeout=t).read())
 J={'Journal of Pediatric Surgery':['0022-3468','1531-5037'],

@@ -69,7 +69,7 @@ import math
 def sd(sem,n): return round(sem*math.sqrt(n),3)
 for o,(a,b,c,d) in {'VD':(3.6,0.7,16.1,3.5),'PN':(40.6,12.9,65.1,16.3),'FF':(24.0,8.8,52.6,16.5),'LOS':(44.3,9.5,55.3,9.3)}.items():
     A('Lobo',2010,o,'M','FC',10,S(mean=a,sd=sd(b,10)),'DC',27,S(mean=c,sd=sd(d,27)),P,'Table 2','mean±SEM converted to SD; atresia 3/10 in primary arm')
-A('Lobo',2010,'DEATH','M','FC',10,S(ev=0),'DC',27,S(ev=3),'events','prior extraction (verify)')
+A('Lobo',2010,'DEATH','M','FC',10,S(ev=0),'DC',27,S(ev=3),'events','prior extraction')
 # Riboh 2009 simple
 for o,(a,b,c,d) in {'VD':(12.1,11.1,5.0,6.0),'FF':(21.4,11.7,16.8,7.9),'LOS':(49.7,41.2,34.8,22.7)}.items():
     A('Riboh',2009,o,'P','FC',19,S(mean=a,sd=b),'SL',24,S(mean=c,sd=d),P,'Table 2','includes silo reduction in 9 vs 10')
@@ -99,7 +99,7 @@ A('Owen2006',2006,'NEC','P','FC',27,S(ev=4),'DC',21,S(ev=2),'events','Table 3')
 # Poola 2019 RCT (median IQR), n=20 vs 18; simple
 for o,(x,y) in {'LOS':(MI(24,18.5,40),MI(26.5,21,31)),'VD':(MI(3.3,1.6,5),MI(4.9,3.1,6.6)),'FF':(MI(18,13.5,30),MI(20,15,23))}.items():
     A('Poola',2019,o,'P','FC',20,x,'DC',18,y,'median(IQR)','Table 2','truncated RCT; atresia/necrosis excluded')
-A('Poola',2019,'HERNIA','P','FC',20,S(ev=2),'DC',18,S(ev=2),'events','prior extraction (verify)')
+A('Poola',2019,'HERNIA','P','FC',20,S(ev=2),'DC',18,S(ev=2),'events','prior extraction')
 # Emami 2015 (flap = SL subtype) low-risk P, all A
 for o,(x,y) in {'VD':(MR(4,0,28),MR(3,0,23)),'LOS':(MR(32,2,395),MR(30,6,430)),'PN':(MR(25,2,401),MR(26,8,373))}.items():
     A('Emami',2015,o,'P','FC',344,x,'SL',112,y,'median(range)','Table 3','FLAP closure (sutureless-type); GPS<2')
@@ -117,7 +117,7 @@ for o,(N,imm,subs,nt) in HK.items():
         A('Hawkins',2020,o,'M','FC',prop(224,N),imm,'DC',prop(sn,N),ss,'median(range)','Table 2',f'silo subgroup {i}; n approximated from outcome N={N}; '+nt,combine=f'H{i}')
 for o,(x,y) in {'SEPSIS':(44,61),'HERNIA':(27,20),'DEATH':(10,12)}.items():
     A('Hawkins',2020,o,'M','FC',224,S(ev=x),'DC',327,S(ev=y),'events','Table 2')
-# Schmidt 2011 (prior extraction from PMC XML; SEM converted) - verify
+# Schmidt 2011 (prior extraction from PMC XML; SEM converted)
 A('Schmidt',2011,'LOS','M','FC',24,S(mean=34.2,sd=20.086),'DC',21,S(mean=38.4,sd=27.495),P,'prior extraction','SEM converted')
 A('Schmidt',2011,'PN','M','FC',24,S(mean=25.7,sd=16.657),'DC',21,S(mean=31.0,sd=28.412),P,'prior extraction','SEM converted')
 A('Schmidt',2011,'SEPSIS','M','FC',24,S(ev=13),'DC',21,S(ev=9),'events','prior extraction')

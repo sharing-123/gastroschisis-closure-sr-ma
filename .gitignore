@@ -1,4 +1,6 @@
 .Rhistory
 __pycache__/
-*.pdf
 ~$*
+FullText*/
+analysis/figures_build/
+site/node_modules/

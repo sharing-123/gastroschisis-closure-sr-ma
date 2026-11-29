@@ -1,4 +1,4 @@
-study,year,pmid,decision,reason
+﻿study,year,pmid,decision,reason
 Minkes,2000,10873023,pooled (median-range),FC vs DC mixed
 Kidd,2003,12796571,pooled,FC vs DC mixed (era confounded)
 Chiu,2006,16602846,pooled,FC vs DC
@@ -24,9 +24,16 @@ Sosnowska,2023,36808050,pooled,primary vs staged means with range
 Avila-Hernandez,2025,39812599,pooled (3-arm),simple gastroschisis Simil-Exit/primary/deferred
 Chantakhow,2025,39775884,pooled,primary vs staged medians IQR
 Anand,2025,41186616,sensitivity only (binary derived),table values not extractable from text; counts derived from percentages
-Murthy,2014,25092080,pooled,arm-level medians IQR simple stratum (earlier labelled adjusted-only registry)
+Murthy,2014,25092080,pooled,arm-level medians IQR simple stratum
 Gurien,2017,28408077,pooled with approximate n,NSQIP unadjusted univariate table; arm n for outcomes approximated from totals
 Stanger,2014,24851755,pooled binary; continuous sensitivity,means without SD
 Gonzalez,2018,28483165,narrative,PHIS; early vs delayed by timing; adjusted regression only
 Pastor,2008,18926212,pooled (verified),RCT; values match Table 4
 Owen,2006,17101353,pooled (median-range),matched case-control; values from Table 2
+Singh,2003,12682747,pooled binary,FC vs DC; continuous outcomes reported as medians with interquartile range width only
+Lin,2021,33151349,"described, not pooled",comparator mixes sutured and sutureless primary closure; silo used after failed primary closure
+Gilliam,2021,32920278,narrative,"before-and-after feeding protocol, closure subgroups report time from feed initiation to full feeds only"
+DeUgarte,2020,31704046,"described, not pooled",skin closure against fascial closure mostly after silo placement; the pathway comparison uses the Lusk 2014 cohort
+Chesley,2015,25776902,narrative,adjusted ratios only; staged silo closure against primary closure with or without sutures
+Lusk,2014,25487483,narrative,adjusted comparison of centers by routine silo practice
+Jensen,2009,19528383,narrative,before-and-after introduction of a bedside silo; outcomes by period only

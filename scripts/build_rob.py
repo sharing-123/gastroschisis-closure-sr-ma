@@ -1,5 +1,5 @@
 import csv,os,collections
-OUT=r'C:\Users\allam\Downloads\Gastroschisis_Closure_SR\Analysis'
+OUT='analysis'
 # ROBINS-I domains: D1 confounding, D2 selection of participants, D3 classification of interventions,
 # D4 deviations from intended interventions, D5 missing data, D6 measurement of outcomes, D7 selection of reported result
 # codes: L low, M moderate, S serious, C critical
@@ -12,7 +12,7 @@ over={
  'Chantakhow 2025':{'D2':'M'}, 'Riboh 2009':{}, 'Witt 2019':{}, 'Grabski 2019':{}, 'Barry 2023':{},
  'Fraser 2020':{}, 'Emami 2015':{}, 'Owen 2010 (UK)':{'D5':'M'}, 'Alali 2011':{'D5':'M'}, 'Stanger 2014':{'D5':'M'},
  'Orion 2011':{}, 'Fraser 2022':{'D5':'M'}, 'Allotey 2007':{'D3':'M'}, 'Charlesworth 2014':{'D3':'M'}, 'Dariel 2015':{},
- 'Anand 2025':{'D5':'M','D6':'M'}}
+ 'Anand 2025':{'D5':'M','D6':'M'}, 'Singh 2003':{}, 'Lin 2021':{'D2':'M'}, 'DeUgarte 2020':{}}
 rank={'L':0,'M':1,'S':2,'C':3}
 rows=[]
 for s,o in sorted(over.items(),key=lambda kv:int(kv[0].split()[-1]) if kv[0].split()[-1].isdigit() else int(kv[0].split()[-2].strip('()')) if False else 0):

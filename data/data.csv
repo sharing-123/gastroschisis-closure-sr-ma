@@ -1,4 +1,4 @@
-study,year,outcome,stratum,t1,n1,m1,s1,t2,n2,m2,s2,stat_type,source,note
+﻿study,year,outcome,stratum,t1,n1,m1,s1,t2,n2,m2,s2,stat_type,source,note
 Minkes,2000,LOS,M,FC,30,32,,DC,13,25,,median(range 11-244 | 17-70),Table 2,EC=emergency closure incl 8 staged repair; SLS = spring-loaded silo; mixed population
 Minkes,2000,VD,M,FC,30,6,,DC,13,4,,median(range 1-44 | 0-5),Table 2,
 Minkes,2000,FF,M,FC,30,27,,DC,13,21,,median(range 7-134 | 13-56),Table 2,
@@ -91,7 +91,7 @@ Chantakhow,2025,LOS,M,FC,111,26,,DC,54,41.5,,median_iqr[20;46|30;74],Table (tota
 Chantakhow,2025,VD,M,FC,111,3,,DC,54,10,,median_iqr[2;4|2;16],Table,
 Chantakhow,2025,PN,M,FC,111,18,,DC,54,29,,median_iqr[14;29|19;50],Table,
 Chantakhow,2025,DEATH,M,FC,111,7,,DC,54,1,,events,Table,
-Anand,2025,SEPSIS,M,FC,74,30,,SL,52,38,,events,abstract percentages,DERIVED from 73% vs 41% and 41% sutureless of 126; verify table; sensitivity only
+Anand,2025,SEPSIS,M,FC,74,30,,SL,52,38,,events,abstract percentages,DERIVED from 73% vs 41% and 41% sutureless of 126; sensitivity only
 Anand,2025,HERNIA,M,FC,74,16,,SL,52,22,,events,abstract percentages,DERIVED from 42% vs 22%; sensitivity only
 Murthy,2014,LOS,P,FC,141,28,,DC,301,37,,median_iqr[23;40|27;61],Table 1,Children's Hospital Neonatal Database; simple GS >=34wk no atresia survivors; primary vs staged
 Murthy,2014,VD,P,FC,141,3,,DC,301,6,,median_iqr[0;4|2;10],Table 3,
@@ -105,3 +105,12 @@ Stanger,2014,SEPSIS,M,FC,372,47,,DC,379,50,,events,Table 2,Canadian national dat
 Stanger,2014,SSI,M,FC,372,21,,DC,379,54,,events,Table 2,surgical site infection
 Stanger,2014,LOS,M,FC,372,56.6,,DC,379,53.8,,mean_noSD(p=0.60),Table 2,means without SD; SE back-calculated from p; sensitivity only
 Stanger,2014,VD,M,FC,372,6.79,,DC,379,7.04,,mean_noSD(p=0.67),Table 2,sensitivity only
+Singh,2003,SEPSIS,M,FC,151,19.0,,DC,30,5.0,,events,Table 3,primary closure 151 vs delayed silo closure 30
+Singh,2003,HERNIA,M,FC,151,17.0,,DC,30,4.0,,events,Table 3,abdominal herniation; primary closure 151 vs delayed silo closure 30
+Singh,2003,DEATH,M,FC,151,4.0,,DC,30,3.0,,events,Table 4,in-hospital deaths from the case list (post-discharge sudden infant death excluded); Table 3 reports 7 vs 1 and conflicts with Table 4
+Lin,2021,LOS,M,TC,45,28.7,10.9,DC,23,58.3,42.4,mean±SD,Table 2,"comparator successful primary closure (37 sutureless, 8 sutured) vs silo after failed primary closure; table header gives 44 and 24 but flow chart and percentages give 45 and 23"
+Lin,2021,VD,M,TC,45,2.5,2.3,DC,23,8.6,11.7,mean±SD,Table 2,"comparator successful primary closure (37 sutureless, 8 sutured) vs silo after failed primary closure; table header gives 44 and 24 but flow chart and percentages give 45 and 23"
+Lin,2021,FF,M,TC,45,23.7,9.9,DC,23,45.1,29.8,mean±SD,Table 2,"comparator successful primary closure (37 sutureless, 8 sutured) vs silo after failed primary closure; table header gives 44 and 24 but flow chart and percentages give 45 and 23"
+Lin,2021,SEPSIS,M,TC,45,0.0,,DC,23,3.0,,events,Table 2,"comparator successful primary closure (37 sutureless, 8 sutured) vs silo after failed primary closure; table header gives 44 and 24 but flow chart and percentages give 45 and 23"
+Lin,2021,DEATH,M,TC,45,1.0,,DC,23,0.0,,events,Table 2,"comparator successful primary closure (37 sutureless, 8 sutured) vs silo after failed primary closure; table header gives 44 and 24 but flow chart and percentages give 45 and 23"
+Lin,2021,NEC,M,TC,45,2.0,,DC,23,4.0,,events,Table 2,"comparator successful primary closure (37 sutureless, 8 sutured) vs silo after failed primary closure; table header gives 44 and 24 but flow chart and percentages give 45 and 23"

@@ -1,7 +1,6 @@
 ## GRADE evidence profile in the author's gt style (Times New Roman, footnotes with explicit downgrading reasons)
-.libPaths(c("C:/Users/allam/R/lib", .libPaths()))
 suppressPackageStartupMessages({library(gt); library(dplyr); library(webshot2)})
-OUT <- "C:/Users/allam/Downloads/Gastroschisis_Closure_SR/Analysis"
+OUT <- "./analysis"
 res <- read.csv(file.path(OUT, "results_pairwise_and_sensitivity.csv"), stringsAsFactors = FALSE)
 S <- readRDS(file.path(OUT, "models.rds"))
 prim <- res[grepl("^Primary", res$analysis), ]
@@ -57,10 +56,10 @@ tab <- function(df, title, sub, file) {
     cols_align(align = "center", columns = -Outcome) %>%
     tab_source_note(source_note = md(paste0(
       "**Explanations for downgrading certainty.** All bodies of evidence started at high certainty (ROBINS-I framework) and were rated down for the reasons below.<br>",
-      "1. **Risk of bias:** downgraded one level (Serious). Overall ROBINS-I judgement was Serious in 31 of 32 non-randomized studies, driven by confounding by indication (infants with compromised bowel are selected for a silo); the three randomized trials had some concerns (small, unblinded, one stopped early).<br>",
+      "1. **Risk of bias:** downgraded one level (Serious). Overall ROBINS-I judgement was Serious in 34 of 35 non-randomized studies, driven by confounding by indication (infants with compromised bowel are selected for a silo); of the three randomized trials one was at low risk of bias and two raised some concerns.<br>",
       "2. **Inconsistency:** downgraded one level when I\u00B2 was 50% to 74% and two levels when I\u00B2 was 75% or higher, with prediction intervals that cross the null.<br>",
       "3. **Imprecision:** downgraded one level when the 95% CI crossed the null or a minimally important difference (3 days for stay, feeds and parenteral nutrition; 1 day for ventilation; RR 0.75 to 1.25 for binary outcomes) and two levels when it also rested on fewer than five studies or fewer than 400 participants.<br>",
-      "Publication bias was not rated down (Egger p = 0.58 for stay, DC vs FC; fewer than 10 studies for other comparisons). NRS, non-randomized study; RCT, randomized trial. Mean differences are experimental minus fascial closure; negative values favour the experimental strategy.")))  %>%
+      "Publication bias was not rated down (Egger P = 0.56 for stay, DC vs FC; fewer than 10 studies for other comparisons). NRS, non-randomized study; RCT, randomized trial. Mean differences are experimental minus fascial closure; negative values favour the experimental strategy.")))  %>%
     tab_options(table.border.top.color = "black", table.border.bottom.color = "black", heading.background.color = "#E5E5E5", column_labels.font.weight = "bold", table.font.names = "Times New Roman", table.font.size = 12)
   gtsave(g, file.path(OUT, "forest", file), vwidth = 1500, zoom = 1.6)
   invisible(g)

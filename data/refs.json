@@ -1,422 +1,7860 @@
 {
- "10873023": {
-  "doi": "10.1053/jpsu.2000.6858",
-  "ref": "Minkes RK, Langer JC, Mazziotti MV, Skinner MA, Foglia RP. Routine insertion of a silastic spring-loaded silo for infants with gastroschisis. J Pediatr Surg 2000;35(6):843-846. doi:10.1053/jpsu.2000.6858",
-  "year": 2000,
-  "title": "Routine insertion of a silastic spring-loaded silo for infants with gastroschisis"
- },
- "12796571": {
-  "doi": "10.1097/01.SLA.0000071568.95915.DC",
-  "ref": "Kidd JN, Jackson RJ, Smith SD, Wagner CW. Evolution of Staged Versus Primary Closure of Gastroschisis. Annals of Surgery 2003;237(6):759-765. doi:10.1097/01.SLA.0000071568.95915.DC",
-  "year": 2003,
-  "title": "Evolution of Staged Versus Primary Closure of Gastroschisis"
- },
- "16602846": {
-  "doi": "10.1515/JPM.2006.043",
-  "ref": "Chiu B, Lopoo J, Hoover JD, Almond PS, Arensman R, Madonna MB. Closing arguments for gastroschisis: management with silo reduction. Journal of Perinatal Medicine 2006;34(3). doi:10.1515/JPM.2006.043",
-  "year": 2006,
-  "title": "Closing arguments for gastroschisis: management with silo reduction"
- },
- "16736218": {
-  "doi": "10.1007/s00383-006-1696-6",
-  "ref": "Maksoud-Filho JG, Tannuri U, da Silva MM, Maksoud JG. The outcome of newborns with abdominal wall defects according to the method of abdominal closure: the experience of a single center. Ped Surgery Int 2006;22(6):503-507. doi:10.1007/s00383-006-1696-6",
-  "year": 2006,
-  "title": "The outcome of newborns with abdominal wall defects according to the method of abdominal closure: the experience of a single center"
- },
- "17101353": {
-  "doi": "10.1016/j.jpedsurg.2006.06.048",
-  "ref": "Owen A, Marven S, Jackson L, Antao B, Roberts J, Walker J, et al. Experience of bedside preformed silo staged reduction and closure for gastroschisis. Journal of Pediatric Surgery 2006;41(11):1830-1835. doi:10.1016/j.jpedsurg.2006.06.048",
-  "year": 2006,
-  "title": "Experience of bedside preformed silo staged reduction and closure for gastroschisis"
- },
- "17694400": {
-  "doi": "10.1007/s00383-007-2004-9",
-  "ref": "Allotey J, Davenport M, Njere I, Charlesworth P, Greenough A, Ade-Ajayi N, et al. Benefit of preformed silos in the management of gastroschisis. Pediatr Surg Int 2007;23(11):1065-1069. doi:10.1007/s00383-007-2004-9",
-  "year": 2007,
-  "title": "Benefit of preformed silos in the management of gastroschisis"
- },
- "18485957": {
-  "doi": "10.1016/j.jpedsurg.2007.12.030",
-  "ref": "Weinsheimer RL, Yanchar NL, Bouchard SB, Kim PK, Laberge JM, Skarsgard ED, et al. Gastroschisis closure—does method really matter?. Journal of Pediatric Surgery 2008;43(5):874-878. doi:10.1016/j.jpedsurg.2007.12.030",
-  "year": 2008,
-  "title": "Gastroschisis closure—does method really matter?"
- },
- "18926212": {
-  "doi": "10.1016/j.jpedsurg.2008.04.003",
-  "ref": "Pastor AC, Phillips JD, Fenton SJ, Meyers RL, Lamm AW, Raval MV, et al. Routine use of a SILASTIC spring-loaded silo for infants with gastroschisis: a multicenter randomized controlled trial. Journal of Pediatric Surgery 2008;43(10):1807-1812. doi:10.1016/j.jpedsurg.2008.04.003",
-  "year": 2008,
-  "title": "Routine use of a SILASTIC spring-loaded silo for infants with gastroschisis: a multicenter randomized controlled trial"
- },
- "19853753": {
-  "doi": "10.1016/j.jpedsurg.2009.03.027",
-  "ref": "Riboh J, Abrajano CT, Garber K, Hartman G, Butler MA, Albanese CT, et al. Outcomes of sutureless gastroschisis closure. Journal of Pediatric Surgery 2009;44(10):1947-1951. doi:10.1016/j.jpedsurg.2009.03.027",
-  "year": 2009,
-  "title": "Outcomes of sutureless gastroschisis closure"
- },
- "20405659": {
-  "doi": "",
-  "ref": "Villela Rodríguez J, Salinas López MP, Navas R. Medical-surgical course of neonates with gastroschisis according to time, abdominal closure method and intestinal involvement: six years of experience. Cir Pediatr 2009;22(4):217-222. PMID 20405659 (no DOI assigned)",
-  "year": null,
-  "title": ""
- },
- "20223323": {
-  "doi": "10.1016/j.jpedsurg.2009.08.004",
-  "ref": "Banyard D, Ramones T, Phillips SE, Leys CM, Rauth T, Yang EY. Method to our madness: an 18-year retrospective analysis on gastroschisis closure. J Pediatr Surg 2010;45(3):579-584. doi:10.1016/j.jpedsurg.2009.08.004",
-  "year": 2010,
-  "title": "Method to our madness: an 18-year retrospective analysis on gastroschisis closure"
- },
- "20638519": {
-  "doi": "10.1016/j.jpedsurg.2010.02.047",
-  "ref": "Lobo JD, Kim AC, Davis RP, Segura BJ, Alpert H, Teitelbaum DH, et al. No free ride? The hidden costs of delayed operative management using a spring-loaded silo for gastroschisis. J Pediatr Surg 2010;45(7):1426-1432. doi:10.1016/j.jpedsurg.2010.02.047",
-  "year": 2010,
-  "title": "No free ride? The hidden costs of delayed operative management using a spring-loaded silo for gastroschisis"
- },
- "20850625": {
-  "doi": "10.1016/j.jpedsurg.2010.01.036",
-  "ref": "Owen A, Marven S, Johnson P, Kurinczuk J, Spark P, Draper ES, et al. Gastroschisis: a national cohort study to describe contemporary surgical strategies and outcomes. J Pediatr Surg 2010;45(9):1808-1816. doi:10.1016/j.jpedsurg.2010.01.036",
-  "year": 2010,
-  "title": "Gastroschisis: a national cohort study to describe contemporary surgical strategies and outcomes"
- },
- "21146795": {
-  "doi": "10.1016/S1875-9572(10)60062-9",
-  "ref": "Tsai MH, Huang HR, Chu SM, Yang PH, Lien R. Clinical Features of Newborns With Gastroschisis and Outcomes of Different Initial Interventions: Primary Closure Versus Staged Repair. Pediatrics &amp; Neonatology 2010;51(6):320-325. doi:10.1016/S1875-9572(10)60062-9",
-  "year": 2010,
-  "title": "Clinical Features of Newborns With Gastroschisis and Outcomes of Different Initial Interventions: Primary Closure Versus Staged Repair"
- },
- "20850769": {
-  "doi": "10.1016/j.jss.2010.05.054",
-  "ref": "McNamara WF, Hartin CW, Escobar MA, Lee YH. Outcome differences between gastroschisis repair methods. J Surg Res 2011;165(1):19-24. doi:10.1016/j.jss.2010.05.054",
-  "year": 2011,
-  "title": "Outcome differences between gastroschisis repair methods"
- },
- "21104591": {
-  "doi": "10.1055/s-0030-1267977",
-  "ref": "Alali JS, Tander B, Malleis J, Klein MD. Factors Affecting the Outcome in Patients with Gastroschisis: How Important Is Immediate Repair?. Eur J Pediatr Surg 2010;21(02):99-102. doi:10.1055/s-0030-1267977",
-  "year": 2010,
-  "title": "Factors Affecting the Outcome in Patients with Gastroschisis: How Important Is Immediate Repair?"
- },
- "21655747": {
-  "doi": "10.1590/s1807-59322011000400007",
-  "ref": "Schmidt AF, Gonçalves A, Bustorff-Silva JM, Oliveira Filho AG, Marba ST, Sbragia L. Does staged closure have a worse prognosis in gastroschisis?. Clinics 2011;66(4):563-566. doi:10.1590/s1807-59322011000400007",
-  "year": 2011,
-  "title": "Does staged closure have a worse prognosis in gastroschisis?"
- },
- "21719056": {
-  "doi": "10.1016/j.surg.2011.05.001",
-  "ref": "Orion KC, Krein M, Liao J, Shaaban AF, Pitcher GJ, Shilyansky J. Outcomes of plastic closure in gastroschisis. Surgery 2011;150(2):177-185. doi:10.1016/j.surg.2011.05.001",
-  "year": 2011,
-  "title": "Outcomes of plastic closure in gastroschisis"
- },
- "22382099": {
-  "doi": "10.4103/0189-6725.93296",
-  "ref": "Manson J, Ameh E, Canvassar N, Chen T, den Hoeve AV, Lever F, et al. Gastroschisis: A multi-centre comparison of management and outcome. Afr J Paediatr Surg 2012;9(1):17. doi:10.4103/0189-6725.93296",
-  "year": 2012,
-  "title": "Gastroschisis: A multi-centre comparison of management and outcome"
- },
- "24163195": {
-  "doi": "10.1055/s-0033-1357755",
-  "ref": "Charlesworth P, Akinnola I, Hammerton C, Praveena P, Desai A, Patel S, et al. Preformed Silos versus Traditional Abdominal Wall Closure in Gastroschisis: 163 Infants at a Single Institution. Eur J Pediatr Surg 2013;24(01):088-093. doi:10.1055/s-0033-1357755",
-  "year": 2013,
-  "title": "Preformed Silos versus Traditional Abdominal Wall Closure in Gastroschisis: 163 Infants at a Single Institution"
- },
- "24851755": {
-  "doi": "10.1016/j.jpedsurg.2014.02.066",
-  "ref": "Stanger J, Mohajerani N, Skarsgard ED, Canadian Pediatric Surgery Network (CAPSNet). Practice variation in gastroschisis: Factors influencing closure technique. Journal of Pediatric Surgery 2014;49(5):720-723. doi:10.1016/j.jpedsurg.2014.02.066",
-  "year": 2014,
-  "title": "Practice variation in gastroschisis: Factors influencing closure technique"
- },
- "25092080": {
-  "doi": "10.1016/j.jpedsurg.2013.12.020",
-  "ref": "Murthy K, Evans JR, Bhatia AM, Rothstein DH, Wadhawan R, Zaniletti I, et al. The association of type of surgical closure on length of stay among infants with gastroschisis born≥34weeks’ gestation. Journal of Pediatric Surgery 2014;49(8):1220-1225. doi:10.1016/j.jpedsurg.2013.12.020",
-  "year": 2014,
-  "title": "The association of type of surgical closure on length of stay among infants with gastroschisis born≥34weeks’ gestation"
- },
- "25526605": {
-  "doi": "10.1055/s-0034-1395487",
-  "ref": "Dariel A, Poocharoen W, de Silva N, Pleasants H, Gerstle JT. Secondary Plastic Closure of Gastroschisis Is Associated with a Lower Incidence of Mechanical Ventilation. Eur J Pediatr Surg 2014;25(01):34-40. doi:10.1055/s-0034-1395487",
-  "year": 2014,
-  "title": "Secondary Plastic Closure of Gastroschisis Is Associated with a Lower Incidence of Mechanical Ventilation"
- },
- "25598103": {
-  "doi": "10.1016/j.jpedsurg.2014.10.009",
-  "ref": "Emami CN, Youssef F, Baird RJ, Laberge JM, Skarsgard ED, Puligandla PS, et al. A risk-stratified comparison of fascial versus flap closure techniques on the early outcomes of infants with gastroschisis. J Pediatr Surg 2015;50(1):102-106. doi:10.1016/j.jpedsurg.2014.10.009",
-  "year": 2015,
-  "title": "A risk-stratified comparison of fascial versus flap closure techniques on the early outcomes of infants with gastroschisis"
- },
- "28139102": {
-  "doi": "",
-  "ref": "Dore Reyes M, Triana Junco P, Barrena Delfa S, Encinas JL, Romo Muñoz M, Vilanova Sánchez A, et al. Primary versus secondary closure: ventilatory and nutritional differences in patients with gastrosquisis. Cir Pediatr 2016;29(2):49-53. PMID 28139102 (no DOI assigned)",
-  "year": null,
-  "title": ""
- },
- "28279777": {
-  "doi": "10.1016/j.jamcollsurg.2017.02.014",
-  "ref": "Bruzoni M, Jaramillo JD, Dunlap JL, Abrajano C, Stack SW, Hintz SR, et al. Sutureless vs Sutured Gastroschisis Closure: A Prospective Randomized Controlled Trial. Journal of the American College of Surgeons 2017;224(6):1091-1096e1. doi:10.1016/j.jamcollsurg.2017.02.014",
-  "year": 2017,
-  "title": "Sutureless vs Sutured Gastroschisis Closure: A Prospective Randomized Controlled Trial"
- },
- "28408077": {
-  "doi": "10.1016/j.jpedsurg.2017.02.008",
-  "ref": "Gurien LA, Dassinger MS, Burford JM, Saylors ME, Smith SD. Does timing of gastroschisis repair matter? A comparison using the ACS NSQIP pediatric database. J Pediatr Surg 2017;52(11):1751-1754. doi:10.1016/j.jpedsurg.2017.02.008",
-  "year": 2017,
-  "title": "Does timing of gastroschisis repair matter? A comparison using the ACS NSQIP pediatric database"
- },
- "28483165": {
-  "doi": "10.1016/j.jpedsurg.2017.04.012",
-  "ref": "Gonzalez DO, Cooper JN, St Peter SD, Minneci PC, Deans KJ. Peter SD, Minneci PC, Deans KJ. Variability in outcomes after gastroschisis closure across U.S. children's hospitals. Journal of Pediatric Surgery 2018;53(3):513-520. doi:10.1016/j.jpedsurg.2017.04.012",
-  "year": 2018,
-  "title": "Variability in outcomes after gastroschisis closure across U.S. children's hospitals"
- },
- "29458229": {
-  "doi": "10.1055/s-0038-1627459",
-  "ref": "Poola AS, Aguayo P, Fraser JD, Hendrickson RJ, Weaver KL, Gonzalez KW, et al. Primary Closure versus Bedside Silo and Delayed Closure for Gastroschisis: A Truncated Prospective Randomized Trial. Eur J Pediatr Surg 2019;29(2):203-208. doi:10.1055/s-0038-1627459",
-  "year": 2019,
-  "title": "Primary Closure versus Bedside Silo and Delayed Closure for Gastroschisis: A Truncated Prospective Randomized Trial"
- },
- "30325977": {
-  "doi": "10.1001/jamasurg.2018.3216",
-  "ref": "Witt RG, Zobel M, Padilla B, Lee H, MacKenzie TC, Vu L. Evaluation of Clinical Outcomes of Sutureless vs Sutured Closure Techniques in Gastroschisis Repair. JAMA Surg 2019;154(1):33. doi:10.1001/jamasurg.2018.3216",
-  "year": 2019,
-  "title": "Evaluation of Clinical Outcomes of Sutureless vs Sutured Closure Techniques in Gastroschisis Repair"
- },
- "30692617": {
-  "doi": "10.1038/s41372-019-0321-1",
-  "ref": "Grabski DF, Hu Y, Vavolizza RD, Rasmussen SK, Swanson JR, McGahren ED, et al. Sutureless closure: a versatile treatment for the diverse presentations of gastroschisis. J Perinatol 2019;39(5):666-672. doi:10.1038/s41372-019-0321-1",
-  "year": 2019,
-  "title": "Sutureless closure: a versatile treatment for the diverse presentations of gastroschisis"
- },
- "31472924": {
-  "doi": "10.1016/j.jpedsurg.2019.08.002",
-  "ref": "Hawkins RB, Raymond SL, St Peter SD, Downard CD, Qureshi FG, Renaud E, et al. Peter SD, Downard CD, Qureshi FG, Renaud E, et al. Immediate versus silo closure for gastroschisis: Results of a large multicenter study. Journal of Pediatric Surgery 2020;55(7):1280-1285. doi:10.1016/j.jpedsurg.2019.08.002",
-  "year": 2020,
-  "title": "Immediate versus silo closure for gastroschisis: Results of a large multicenter study"
- },
- "32151403": {
-  "doi": "10.1016/j.jpedsurg.2020.02.017",
-  "ref": "Fraser JD, Deans KJ, Fallat ME, Helmrath MA, Kabre R, Leys CM, et al. Sutureless vs sutured abdominal wall closure for gastroschisis: Operative characteristics and early outcomes from the Midwest Pediatric Surgery Consortium. Journal of Pediatric Surgery 2020;55(11):2284-2288. doi:10.1016/j.jpedsurg.2020.02.017",
-  "year": 2020,
-  "title": "Sutureless vs sutured abdominal wall closure for gastroschisis: Operative characteristics and early outcomes from the Midwest Pediatric Surgery Consortium"
- },
- "32199604": {
-  "doi": "10.1016/j.amjsurg.2020.03.003",
-  "ref": "Wong M, Oron AP, Faino A, Stanford S, Stevens J, Crowell CS, et al. Variation in hospital costs for gastroschisis closure techniques. The American Journal of Surgery 2020;219(5):764-768. doi:10.1016/j.amjsurg.2020.03.003",
-  "year": 2020,
-  "title": "Variation in hospital costs for gastroschisis closure techniques"
- },
- "34654548": {
-  "doi": "10.1016/j.jpedsurg.2021.09.022",
-  "ref": "Joharifard S, Trudeau MO, Miyata S, Malo J, Bouchard S, Beaunoyer M, et al. Implementing a standardized gastroschisis protocol significantly increases the rate of primary sutureless closure without compromising closure success or early clinical outcomes. J Pediatr Surg 2022;57(1):12-17. doi:10.1016/j.jpedsurg.2021.09.022",
-  "year": 2022,
-  "title": "Implementing a standardized gastroschisis protocol significantly increases the rate of primary sutureless closure without compromising closure success or early clinical outcomes"
- },
- "35450699": {
-  "doi": "10.1016/j.jpedsurg.2022.03.019",
-  "ref": "Fraser JA, Deans KJ, Fallat ME, Helmrath M, Kabre R, Leys CM, et al. Evaluating the risk of peri-umbilical hernia after sutured or sutureless gastroschisis closure. Journal of Pediatric Surgery 2022;57(12):786-791. doi:10.1016/j.jpedsurg.2022.03.019",
-  "year": 2022,
-  "title": "Evaluating the risk of peri-umbilical hernia after sutured or sutureless gastroschisis closure"
- },
- "35549512": {
-  "doi": "10.1177/00031348221101511",
-  "ref": "Williamson CG, Ng A, Richardson S, Li E, Benharash P, DeUgarte DA, et al. Hospital Variation in Surgical Technique for Repair of Uncomplicated Gastroschisis. The American Surgeon 2022;88(10):2480-2485. doi:10.1177/00031348221101511",
-  "year": 2022,
-  "title": "Hospital Variation in Surgical Technique for Repair of Uncomplicated Gastroschisis"
- },
- "36720245": {
-  "doi": "10.1055/s-0043-1761921",
-  "ref": "Barry M, Gozali A, Vu L. Impact of Social Vulnerability on Long-Term Growth Outcomes in Sutureless Versus Sutured Repair of Gastroschisis. Eur J Pediatr Surg 2023;33(06):477-484. doi:10.1055/s-0043-1761921",
-  "year": 2023,
-  "title": "Impact of Social Vulnerability on Long-Term Growth Outcomes in Sutureless Versus Sutured Repair of Gastroschisis"
- },
- "36808050": {
-  "doi": "10.5604/01.3001.0016.2122",
-  "ref": "Sosnowska-Sienkiewicz P, Bućko E, Skinder D, Mańkowski P. Surgical management of gastroschisis with the use of primary and staged closure on the basis of the department’s 20 years of experience. Pol Przegl Chir 2023;96(1):1-7. doi:10.5604/01.3001.0016.2122",
-  "year": 2023,
-  "title": "Surgical management of gastroschisis with the use of primary and staged closure on the basis of the department’s 20 years of experience"
- },
- "39775884": {
-  "doi": "10.1007/s00383-024-05940-5",
-  "ref": "Chantakhow S, Thaivutinukul P, Tepmalai K, Intatong C, Khorana J. The outcomes of treatment between primary closure and staged closure in gastroschisis in the pre and post era of the bedside wound retractor silo placement technique. Pediatr Surg Int 2025;41(1). doi:10.1007/s00383-024-05940-5",
-  "year": 2025,
-  "title": "The outcomes of treatment between primary closure and staged closure in gastroschisis in the pre and post era of the bedside wound retractor silo placement technique"
- },
- "39812599": {
-  "doi": "10.54847/cp.2025.01.10",
-  "ref": "Ávila Hernández ET, Durán Castillo C, Meza Nava CD, Vargas Mancilla J, Montes Rodríguez MI, Patricia González A, et al. Outcomes of simple gastroschisis surgical treatment in a highly specialized hospital. Cir Pediatr 2025;38(1):13-18. doi:10.54847/cp.2025.01.10",
-  "year": 2025,
-  "title": "Outcomes of simple gastroschisis surgical treatment in a highly specialized hospital"
- },
- "41186616": {
-  "doi": "10.1007/s00383-025-06221-5",
-  "ref": "Anand A, Masna AM, Kulkarni A, Saeed A, Mukhtar Z, Sinha CK. Maternal risk factors and closure techniques in gastroschisis: a 16-year retrospective review from a UK tertiary centre. Pediatr Surg Int 2025;42(1). doi:10.1007/s00383-025-06221-5",
-  "year": 2025,
-  "title": "Maternal risk factors and closure techniques in gastroschisis: a 16-year retrospective review from a UK tertiary centre"
- },
- "prisma": {
-  "doi": "10.1136/bmj.n71",
-  "ref": "Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ 2021:n71. doi:10.1136/bmj.n71",
-  "year": 2021,
-  "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews"
- },
- "robinsi": {
-  "doi": "10.1136/bmj.i4919",
-  "ref": "Sterne JA, Hernán MA, Reeves BC, Savović J, Berkman ND, Viswanathan M, et al. ROBINS-I: a tool for assessing risk of bias in non-randomised studies of interventions. BMJ 2016:i4919. doi:10.1136/bmj.i4919",
-  "year": 2016,
-  "title": "ROBINS-I: a tool for assessing risk of bias in non-randomised studies of interventions"
- },
- "rob2": {
-  "doi": "10.1136/bmj.l4898",
-  "ref": "Sterne JAC, Savović J, Page MJ, Elbers RG, Blencowe NS, Boutron I, et al. RoB 2: a revised tool for assessing risk of bias in randomised trials. BMJ 2019:l4898. doi:10.1136/bmj.l4898",
-  "year": 2019,
-  "title": "RoB 2: a revised tool for assessing risk of bias in randomised trials"
- },
- "grade": {
-  "doi": "10.1136/bmj.39489.470347.ad",
-  "ref": "Guyatt GH, Oxman AD, Vist GE, Kunz R, Falck-Ytter Y, Alonso-Coello P, et al. GRADE: an emerging consensus on rating quality of evidence and strength of recommendations. BMJ 2008;336:924-6. doi:10.1136/bmj.39489.470347.AD",
-  "year": 2008,
-  "title": ""
- },
- "grade_robinsi": {
-  "doi": "10.1016/j.jclinepi.2018.01.012",
-  "ref": "Schünemann HJ, Cuello C, Akl EA, Mustafa RA, Meerpohl JJ, Thayer K, et al. GRADE guidelines: 18. How ROBINS-I and other tools to assess risk of bias in nonrandomized studies should be used to rate the certainty of a body of evidence. Journal of Clinical Epidemiology 2019;111:105-114. doi:10.1016/j.jclinepi.2018.01.012",
-  "year": 2019,
-  "title": "GRADE guidelines: 18. How ROBINS-I and other tools to assess risk of bias in nonrandomized studies should be used to rate the certainty of a body of evidence"
- },
- "wan": {
-  "doi": "10.1186/1471-2288-14-135",
-  "ref": "Wan X, Wang W, Liu J, Tong T. Estimating the sample mean and standard deviation from the sample size, median, range and/or interquartile range. BMC Med Res Methodol 2014;14(1). doi:10.1186/1471-2288-14-135",
-  "year": 2014,
-  "title": "Estimating the sample mean and standard deviation from the sample size, median, range and/or interquartile range"
- },
- "mcgrath": {
-  "doi": "10.1177/0962280219889080",
-  "ref": "McGrath S, Zhao X, Steele R, Thombs BD, Benedetti A, , et al. Estimating the sample mean and standard deviation from commonly reported quantiles in meta-analysis. Stat Methods Med Res 2020;29(9):2520-2537. doi:10.1177/0962280219889080",
-  "year": 2020,
-  "title": "Estimating the sample mean and standard deviation from commonly reported quantiles in meta-analysis"
- },
- "hk": {
-  "doi": "10.1002/sim.1009",
-  "ref": "Hartung J, Knapp G. A refined method for the meta‐analysis of controlled clinical trials with binary outcome. Statistics in Medicine 2001;20(24):3875-3889. doi:10.1002/sim.1009",
-  "year": 2001,
-  "title": "A refined method for the meta‐analysis of controlled clinical trials with binary outcome"
- },
- "inthout": {
-  "doi": "10.1136/bmjopen-2015-010247",
-  "ref": "IntHout J, Ioannidis JPA, Rovers MM, Goeman JJ. Plea for routinely presenting prediction intervals in meta-analysis. BMJ Open 2016;6(7):e010247. doi:10.1136/bmjopen-2015-010247",
-  "year": 2016,
-  "title": "Plea for routinely presenting prediction intervals in meta-analysis"
- },
- "metafor": {
-  "doi": "10.18637/jss.v036.i03",
-  "ref": "Viechtbauer W. Conducting Meta-Analyses in\n                    R\n                    with the\n                    metafor\n                    Package. J. Stat. Soft. 2010;36(3). doi:10.18637/jss.v036.i03",
-  "year": 2010,
-  "title": "Conducting Meta-Analyses in\n                    <i>R</i>\n                    with the\n                    <b>metafor</b>\n                    Package"
- },
- "balduzzi": {
-  "doi": "10.1136/ebmental-2019-300117",
-  "ref": "Balduzzi S, Rücker G, Schwarzer G. How to perform a meta-analysis with R: a practical tutorial. Evid Based Mental Health 2019;22(4):153-160. doi:10.1136/ebmental-2019-300117",
-  "year": 2019,
-  "title": "How to perform a meta-analysis with R: a practical tutorial"
- },
- "netmeta": {
-  "doi": "10.18637/jss.v106.i02",
-  "ref": "Balduzzi S, Rücker G, Nikolakopoulou A, Papakonstantinou T, Salanti G, Efthimiou O, et al. netmeta\n                    : An\n                    R\n                    Package for Network Meta-Analysis Using Frequentist Methods. J. Stat. Soft. 2023;106(2). doi:10.18637/jss.v106.i02",
-  "year": 2023,
-  "title": "<b>netmeta</b>\n                    : An\n                    <i>R</i>\n                    Package for Network Meta-Analysis Using Frequentist Methods"
- },
- "pscore": {
-  "doi": "10.1186/s12874-015-0060-8",
-  "ref": "Rücker G, Schwarzer G. Ranking treatments in frequentist network meta-analysis works without resampling methods. BMC Med Res Methodol 2015;15(1). doi:10.1186/s12874-015-0060-8",
-  "year": 2015,
-  "title": "Ranking treatments in frequentist network meta-analysis works without resampling methods"
- },
- "egger": {
-  "doi": "10.1136/bmj.315.7109.629",
-  "ref": "Egger M, Smith GD, Schneider M, Minder C. Bias in meta-analysis detected by a simple, graphical test. BMJ 1997;315(7109):629-634. doi:10.1136/bmj.315.7109.629",
-  "year": 1997,
-  "title": "Bias in meta-analysis detected by a simple, graphical test"
- },
- "sterne_funnel": {
-  "doi": "10.1136/bmj.d4002",
-  "ref": "Sterne JAC, Sutton AJ, Ioannidis JPA, Terrin N, Jones DR, Lau J, et al. Recommendations for examining and interpreting funnel plot asymmetry in meta-analyses of randomised controlled trials. BMJ 2011;343(jul22 1):d4002-d4002. doi:10.1136/bmj.d4002",
-  "year": 2011,
-  "title": "Recommendations for examining and interpreting funnel plot asymmetry in meta-analyses of randomised controlled trials"
- },
- "rao": {
-  "doi": "10.1016/j.jpedsurg.2025.162867",
-  "ref": "Rao AG, Awan AR, Ayazuddin M, Thobani H, Ehsan AN, Fatimi AS, et al. Outcomes of sutureless versus sutured closure for gastroschisis: A systematic review and meta-analysis. Journal of Pediatric Surgery 2026;61(3):162867. doi:10.1016/j.jpedsurg.2025.162867",
-  "year": 2026,
-  "title": "Outcomes of sutureless versus sutured closure for gastroschisis: A systematic review and meta-analysis"
- },
- "kunz": {
-  "doi": "10.1016/j.jpedsurg.2013.01.020",
-  "ref": "Kunz SN, Tieder JS, Whitlock K, Jackson JC, Avansino JR. Primary fascial closure versus staged closure with silo in patients with gastroschisis: A meta-analysis. Journal of Pediatric Surgery 2013;48(4):845-857. doi:10.1016/j.jpedsurg.2013.01.020",
-  "year": 2013,
-  "title": "Primary fascial closure versus staged closure with silo in patients with gastroschisis: A meta-analysis"
- },
- "allin": {
-  "doi": "10.1371/journal.pone.0116908",
-  "ref": "Allin BSR, Tse WHW, Marven S, Johnson PRV, Knight M. Challenges of Improving the Evidence Base in Smaller Surgical Specialties, as Highlighted by a Systematic Review of Gastroschisis Management. PLoS ONE 2015;10(1):e0116908. doi:10.1371/journal.pone.0116908",
-  "year": 2015,
-  "title": "Challenges of Improving the Evidence Base in Smaller Surgical Specialties, as Highlighted by a Systematic Review of Gastroschisis Management"
- },
- "youssef": {
-  "doi": "10.1016/j.jpedsurg.2016.02.010",
-  "ref": "Youssef F, Gorgy A, Arbash G, Puligandla PS, Baird RJ. Flap versus fascial closure for gastroschisis: a systematic review and meta-analysis. Journal of Pediatric Surgery 2016;51(5):718-725. doi:10.1016/j.jpedsurg.2016.02.010",
-  "year": 2016,
-  "title": "Flap versus fascial closure for gastroschisis: a systematic review and meta-analysis"
- },
- "miyake": {
-  "doi": "10.1007/s00383-018-4381-7",
-  "ref": "Miyake H, Seo S, O’Connell JS, Janssen Lok M, Pierro A. Safety and usefulness of plastic closure in infants with gastroschisis: a systematic review and meta-analysis. Pediatr Surg Int 2018;35(1):107-116. doi:10.1007/s00383-018-4381-7",
-  "year": 2018,
-  "title": "Safety and usefulness of plastic closure in infants with gastroschisis: a systematic review and meta-analysis"
- },
- "diyaolu": {
-  "doi": "10.21037/tgh-20-185",
-  "ref": "Diyaolu M, Wood LS, Bruzoni M. Sutureless closure for the management of gastroschisis. Transl Gastroenterol Hepatol 2021;6:31-31. doi:10.21037/tgh-20-185",
-  "year": 2021,
-  "title": "Sutureless closure for the management of gastroschisis"
- },
  "feldkamp": {
+  "pmid": "38411327",
   "doi": "10.1002/bdr2.2306",
-  "ref": "Feldkamp ML, Canfield MA, Krikov S, Prieto‐Merino D, Šípek A, LeLong N, et al. Gastroschisis prevalence patterns in 27 surveillance programs from 24 countries, International Clearinghouse for Birth Defects Surveillance and Research, 1980–2017. Birth Defects Research 2024;116(2). doi:10.1002/bdr2.2306",
-  "year": 2024,
-  "title": "Gastroschisis prevalence patterns in 27 surveillance programs from 24 countries, International Clearinghouse for Birth Defects Surveillance and Research, 1980–2017"
+  "pm": {
+   "au": [
+    "Feldkamp ML",
+    "Canfield MA",
+    "Krikov S",
+    "Prieto-Merino D",
+    "Šípek A Jr",
+    "LeLong N",
+    "Amar E",
+    "Rissmann A",
+    "Csaky-Szunyogh M",
+    "Tagliabue G",
+    "Pierini A",
+    "Gatt M",
+    "Bergman JEH",
+    "Szabova E",
+    "Bermejo-Sánchez E",
+    "Tucker D",
+    "Dastgiri S",
+    "Bidondo MP",
+    "Canessa A",
+    "Zarante I",
+    "Hurtado-Villa P",
+    "Martinez L",
+    "Mutchinick OM",
+    "Camelo JL",
+    "Benavides-Lara A",
+    "Thomas MA",
+    "Liu S",
+    "Nembhard WN",
+    "Gray EB",
+    "Nance AE",
+    "Mastroiacovo P",
+    "Botto LD"
+   ],
+   "title": "Gastroschisis prevalence patterns in 27 surveillance programs from 24 countries, International Clearinghouse for Birth Defects Surveillance and Research, 1980-2017.",
+   "journal": "Birth Defects Res",
+   "jfull": "Birth defects research",
+   "year": "2024",
+   "vol": "116",
+   "iss": "2",
+   "pg": "e2306",
+   "doi": "10.1002/bdr2.2306",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Gastroschisis prevalence patterns in 27 surveillance programs from 24 countries, International Clearinghouse for Birth Defects Surveillance and Research, 1980–2017",
+   "first": "Feldkamp",
+   "years": [
+    "2024"
+   ],
+   "journal": "Birth Defects Research",
+   "vol": "116",
+   "pg": "e2306",
+   "authors": [
+    [
+     "Feldkamp",
+     "Marcia L."
+    ],
+    [
+     "Canfield",
+     "Mark A."
+    ],
+    [
+     "Krikov",
+     "Sergey"
+    ],
+    [
+     "Prieto‐Merino",
+     "David"
+    ],
+    [
+     "Šípek",
+     "Antonin"
+    ],
+    [
+     "LeLong",
+     "Nathalie"
+    ],
+    [
+     "Amar",
+     "Emmanuelle"
+    ],
+    [
+     "Rissmann",
+     "Anke"
+    ],
+    [
+     "Csaky‐Szunyogh",
+     "Melinda"
+    ],
+    [
+     "Tagliabue",
+     "Giovanna"
+    ],
+    [
+     "Pierini",
+     "Anna"
+    ],
+    [
+     "Gatt",
+     "Miriam"
+    ],
+    [
+     "Bergman",
+     "Jorieke E. H."
+    ],
+    [
+     "Szabova",
+     "Elena"
+    ],
+    [
+     "Bermejo‐Sánchez",
+     "Eva"
+    ],
+    [
+     "Tucker",
+     "David"
+    ],
+    [
+     "Dastgiri",
+     "Saeed"
+    ],
+    [
+     "Bidondo",
+     "María Paz"
+    ],
+    [
+     "Canessa",
+     "Aurora"
+    ],
+    [
+     "Zarante",
+     "Ignacio"
+    ],
+    [
+     "Hurtado‐Villa",
+     "Paula"
+    ],
+    [
+     "Martinez",
+     "Laura"
+    ],
+    [
+     "Mutchinick",
+     "Osvaldo M."
+    ],
+    [
+     "Camelo",
+     "Jorge Lopez"
+    ],
+    [
+     "Benavides‐Lara",
+     "Adriana"
+    ],
+    [
+     "Thomas",
+     "Mary Ann"
+    ],
+    [
+     "Liu",
+     "Shiliang"
+    ],
+    [
+     "Nembhard",
+     "Wendy N."
+    ],
+    [
+     "Gray",
+     "Elizabeth B."
+    ],
+    [
+     "Nance",
+     "Amy E."
+    ],
+    [
+     "Mastroiacovo",
+     "Pierpaolo"
+    ],
+    [
+     "Botto",
+     "Lorenzo D."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
  },
  "schuh": {
+  "pmid": "40037545",
   "doi": "10.1542/peds.2024-068696",
-  "ref": "Schuh JM, Cabacungan E, Wagner AJ. Birth Prevalence of Gastroschisis in the United States: 2016–2022. Pediatrics 2025;155(4). doi:10.1542/peds.2024-068696",
-  "year": 2025,
-  "title": "Birth Prevalence of Gastroschisis in the United States: 2016–2022"
- },
- "petrosyan": {
-  "doi": "10.1053/j.sempedsurg.2018.08.009",
-  "ref": "Petrosyan M, Sandler AD. Closure methods in gastroschisis. Seminars in Pediatric Surgery 2018;27(5):304-308. doi:10.1053/j.sempedsurg.2018.08.009",
-  "year": 2018,
-  "title": "Closure methods in gastroschisis"
+  "pm": {
+   "au": [
+    "Schuh JM",
+    "Cabacungan E",
+    "Wagner AJ"
+   ],
+   "title": "Birth Prevalence of Gastroschisis in the United States: 2016-2022.",
+   "journal": "Pediatrics",
+   "jfull": "Pediatrics",
+   "year": "2025",
+   "vol": "155",
+   "iss": "4",
+   "pg": "e2024068696",
+   "doi": "10.1542/peds.2024-068696",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Birth Prevalence of Gastroschisis in the United States: 2016–2022",
+   "first": "Schuh",
+   "years": [
+    "2025"
+   ],
+   "journal": "Pediatrics",
+   "vol": "155",
+   "pg": "e2024068696",
+   "authors": [
+    [
+     "Schuh",
+     "Jennifer M."
+    ],
+    [
+     "Cabacungan",
+     "Erwin"
+    ],
+    [
+     "Wagner",
+     "Amy J."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
  },
  "bhat": {
+  "pmid": "33348575",
   "doi": "10.3390/children7120302",
-  "ref": "Bhat V, Moront M, Bhandari V. Gastroschisis: A State-of-the-Art Review. Children 2020;7(12):302. doi:10.3390/children7120302",
-  "year": 2020,
-  "title": "Gastroschisis: A State-of-the-Art Review"
+  "pm": {
+   "au": [
+    "Bhat V",
+    "Moront M",
+    "Bhandari V"
+   ],
+   "title": "Gastroschisis: A State-of-the-Art Review.",
+   "journal": "Children (Basel)",
+   "jfull": "Children (Basel, Switzerland)",
+   "year": "2020",
+   "vol": "7",
+   "iss": "12",
+   "pg": "302",
+   "doi": "10.3390/children7120302",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Gastroschisis: A State-of-the-Art Review",
+   "first": "Bhat",
+   "years": [
+    "2020"
+   ],
+   "journal": "Children",
+   "vol": "7",
+   "pg": "302",
+   "authors": [
+    [
+     "Bhat",
+     "Vishwanath"
+    ],
+    [
+     "Moront",
+     "Matthew"
+    ],
+    [
+     "Bhandari",
+     "Vineet"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
  },
- "salanti": {
-  "doi": "10.1371/journal.pone.0099682",
-  "ref": "Salanti G, Del Giovane C, Chaimani A, Caldwell DM, Higgins JPT. Evaluating the Quality of Evidence from a Network Meta-Analysis. PLoS ONE 2014;9(7):e99682. doi:10.1371/journal.pone.0099682",
-  "year": 2014,
-  "title": "Evaluating the Quality of Evidence from a Network Meta-Analysis"
+ "petrosyan": {
+  "pmid": "30413261",
+  "doi": "10.1053/j.sempedsurg.2018.08.009",
+  "pm": {
+   "au": [
+    "Petrosyan M",
+    "Sandler AD"
+   ],
+   "title": "Closure methods in gastroschisis.",
+   "journal": "Semin Pediatr Surg",
+   "jfull": "Seminars in pediatric surgery",
+   "year": "2018",
+   "vol": "27",
+   "iss": "5",
+   "pg": "304-308",
+   "doi": "10.1053/j.sempedsurg.2018.08.009",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Closure methods in gastroschisis",
+   "first": "Petrosyan",
+   "years": [
+    "2018"
+   ],
+   "journal": "Seminars in Pediatric Surgery",
+   "vol": "27",
+   "pg": "304-308",
+   "authors": [
+    [
+     "Petrosyan",
+     "Mikael"
+    ],
+    [
+     "Sandler",
+     "Anthony D."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
  },
- "dias": {
-  "doi": "10.1177/0272989x12458724",
-  "ref": "Dias S, Sutton AJ, Ades AE, Welton NJ. Evidence Synthesis for Decision Making 2. Med Decis Making 2012;33(5):607-617. doi:10.1177/0272989x12458724",
-  "year": 2012,
-  "title": "Evidence Synthesis for Decision Making 2"
+ "kunz": {
+  "pmid": "23583145",
+  "doi": "10.1016/j.jpedsurg.2013.01.020",
+  "pm": {
+   "au": [
+    "Kunz SN",
+    "Tieder JS",
+    "Whitlock K",
+    "Jackson JC",
+    "Avansino JR"
+   ],
+   "title": "Primary fascial closure versus staged closure with silo in patients with gastroschisis: a meta-analysis.",
+   "journal": "J Pediatr Surg",
+   "jfull": "Journal of pediatric surgery",
+   "year": "2013",
+   "vol": "48",
+   "iss": "4",
+   "pg": "845-57",
+   "doi": "10.1016/j.jpedsurg.2013.01.020",
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Primary fascial closure versus staged closure with silo in patients with gastroschisis: A meta-analysis",
+   "first": "Kunz",
+   "years": [
+    "2013"
+   ],
+   "journal": "Journal of Pediatric Surgery",
+   "vol": "48",
+   "pg": "845-857",
+   "authors": [
+    [
+     "Kunz",
+     "Sarah N."
+    ],
+    [
+     "Tieder",
+     "Joel S."
+    ],
+    [
+     "Whitlock",
+     "Kathryn"
+    ],
+    [
+     "Jackson",
+     "J. Craig"
+    ],
+    [
+     "Avansino",
+     "Jeffrey R."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
  },
- "cipriani": {
-  "doi": "10.1002/sim.3767",
-  "ref": "Dias S, Welton NJ, Caldwell DM, Ades AE. Checking consistency in mixed treatment comparison meta‐analysis. Statistics in Medicine 2010;29(7-8):932-944. doi:10.1002/sim.3767",
-  "year": 2010,
-  "title": "Checking consistency in mixed treatment comparison meta‐analysis"
+ "allin": {
+  "pmid": "25621838",
+  "doi": "10.1371/journal.pone.0116908",
+  "pm": {
+   "au": [
+    "Allin BS",
+    "Tse WH",
+    "Marven S",
+    "Johnson PR",
+    "Knight M"
+   ],
+   "title": "Challenges of improving the evidence base in smaller surgical specialties, as highlighted by a systematic review of gastroschisis management.",
+   "journal": "PLoS One",
+   "jfull": "PloS one",
+   "year": "2015",
+   "vol": "10",
+   "iss": "1",
+   "pg": "e0116908",
+   "doi": "10.1371/journal.pone.0116908",
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Challenges of Improving the Evidence Base in Smaller Surgical Specialties, as Highlighted by a Systematic Review of Gastroschisis Management",
+   "first": "Allin",
+   "years": [
+    "2015"
+   ],
+   "journal": "PLOS ONE",
+   "vol": "10",
+   "pg": "e0116908",
+   "authors": [
+    [
+     "Allin",
+     "Benjamin S. R."
+    ],
+    [
+     "Tse",
+     "Win Hou W."
+    ],
+    [
+     "Marven",
+     "Sean"
+    ],
+    [
+     "Johnson",
+     "Paul R. V."
+    ],
+    [
+     "Knight",
+     "Marian"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "youssef": {
+  "pmid": "26970850",
+  "doi": "10.1016/j.jpedsurg.2016.02.010",
+  "pm": {
+   "au": [
+    "Youssef F",
+    "Gorgy A",
+    "Arbash G",
+    "Puligandla PS",
+    "Baird RJ"
+   ],
+   "title": "Flap versus fascial closure for gastroschisis: a systematic review and meta-analysis.",
+   "journal": "J Pediatr Surg",
+   "jfull": "Journal of pediatric surgery",
+   "year": "2016",
+   "vol": "51",
+   "iss": "5",
+   "pg": "718-25",
+   "doi": "10.1016/j.jpedsurg.2016.02.010",
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Flap versus fascial closure for gastroschisis: a systematic review and meta-analysis",
+   "first": "Youssef",
+   "years": [
+    "2016"
+   ],
+   "journal": "Journal of Pediatric Surgery",
+   "vol": "51",
+   "pg": "718-725",
+   "authors": [
+    [
+     "Youssef",
+     "Fouad"
+    ],
+    [
+     "Gorgy",
+     "Andrew"
+    ],
+    [
+     "Arbash",
+     "Ghaidaa"
+    ],
+    [
+     "Puligandla",
+     "Pramod S."
+    ],
+    [
+     "Baird",
+     "Robert J."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "miyake": {
+  "pmid": "30392129",
+  "doi": "10.1007/s00383-018-4381-7",
+  "pm": {
+   "au": [
+    "Miyake H",
+    "Seo S",
+    "O'Connell JS",
+    "Janssen Lok M",
+    "Pierro A"
+   ],
+   "title": "Safety and usefulness of plastic closure in infants with gastroschisis: a systematic review and meta-analysis.",
+   "journal": "Pediatr Surg Int",
+   "jfull": "Pediatric surgery international",
+   "year": "2019",
+   "vol": "35",
+   "iss": "1",
+   "pg": "107-116",
+   "doi": "10.1007/s00383-018-4381-7",
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Safety and usefulness of plastic closure in infants with gastroschisis: a systematic review and meta-analysis",
+   "first": "Miyake",
+   "years": [
+    "2018",
+    "2019"
+   ],
+   "journal": "Pediatric Surgery International",
+   "vol": "35",
+   "pg": "107-116",
+   "authors": [
+    [
+     "Miyake",
+     "Hiromu"
+    ],
+    [
+     "Seo",
+     "Shogo"
+    ],
+    [
+     "O’Connell",
+     "Joshua S."
+    ],
+    [
+     "Janssen Lok",
+     "Maarten"
+    ],
+    [
+     "Pierro",
+     "Agostino"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "diyaolu": {
+  "pmid": "34423152",
+  "doi": "10.21037/tgh-20-185",
+  "pm": {
+   "au": [
+    "Diyaolu M",
+    "Wood LS",
+    "Bruzoni M"
+   ],
+   "title": "Sutureless closure for the management of gastroschisis.",
+   "journal": "Transl Gastroenterol Hepatol",
+   "jfull": "Translational gastroenterology and hepatology",
+   "year": "2021",
+   "vol": "6",
+   "iss": "",
+   "pg": "31",
+   "doi": "10.21037/tgh-20-185",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Sutureless closure for the management of gastroschisis",
+   "first": "Diyaolu",
+   "years": [
+    "2021"
+   ],
+   "journal": "Translational Gastroenterology and Hepatology",
+   "vol": "6",
+   "pg": "31-31",
+   "authors": [
+    [
+     "Diyaolu",
+     "Modupeola"
+    ],
+    [
+     "Wood",
+     "Lauren S."
+    ],
+    [
+     "Bruzoni",
+     "Matias"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "rao": {
+  "pmid": "41391653",
+  "doi": "10.1016/j.jpedsurg.2025.162867",
+  "pm": {
+   "au": [
+    "Rao AG",
+    "Awan AR",
+    "Ayazuddin M",
+    "Thobani H",
+    "Ehsan AN",
+    "Fatimi AS",
+    "Minhas A",
+    "Javid A",
+    "Tirrell TF",
+    "Sylvester KG",
+    "Islam S",
+    "Khan FA"
+   ],
+   "title": "Outcomes of sutureless versus sutured closure for gastroschisis: A systematic review and meta-analysis.",
+   "journal": "J Pediatr Surg",
+   "jfull": "Journal of pediatric surgery",
+   "year": "2026",
+   "vol": "61",
+   "iss": "3",
+   "pg": "162867",
+   "doi": "10.1016/j.jpedsurg.2025.162867",
+   "types": [
+    "Journal Article",
+    "Systematic Review",
+    "Meta-Analysis",
+    "Comparative Study"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Outcomes of sutureless versus sutured closure for gastroschisis: A systematic review and meta-analysis",
+   "first": "Rao",
+   "years": [
+    "2026"
+   ],
+   "journal": "Journal of Pediatric Surgery",
+   "vol": "61",
+   "pg": "162867",
+   "authors": [
+    [
+     "Rao",
+     "Asad Gul"
+    ],
+    [
+     "Awan",
+     "Abdul Rafeh"
+    ],
+    [
+     "Ayazuddin",
+     "Meher"
+    ],
+    [
+     "Thobani",
+     "Humza"
+    ],
+    [
+     "Ehsan",
+     "Anam N."
+    ],
+    [
+     "Fatimi",
+     "Asad Saulat"
+    ],
+    [
+     "Minhas",
+     "Amna"
+    ],
+    [
+     "Javid",
+     "Arsalan"
+    ],
+    [
+     "Tirrell",
+     "Timothy F."
+    ],
+    [
+     "Sylvester",
+     "Karl G."
+    ],
+    [
+     "Islam",
+     "Saleem"
+    ],
+    [
+     "Khan",
+     "Faraz A."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "prisma": {
+  "pmid": "33782057",
+  "doi": "10.1136/bmj.n71",
+  "pm": {
+   "au": [
+    "Page MJ",
+    "McKenzie JE",
+    "Bossuyt PM",
+    "Boutron I",
+    "Hoffmann TC",
+    "Mulrow CD",
+    "Shamseer L",
+    "Tetzlaff JM",
+    "Akl EA",
+    "Brennan SE",
+    "Chou R",
+    "Glanville J",
+    "Grimshaw JM",
+    "Hróbjartsson A",
+    "Lalu MM",
+    "Li T",
+    "Loder EW",
+    "Mayo-Wilson E",
+    "McDonald S",
+    "McGuinness LA",
+    "Stewart LA",
+    "Thomas J",
+    "Tricco AC",
+    "Welch VA",
+    "Whiting P",
+    "Moher D"
+   ],
+   "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews.",
+   "journal": "BMJ",
+   "jfull": "BMJ (Clinical research ed.)",
+   "year": "2021",
+   "vol": "372",
+   "iss": "",
+   "pg": "n71",
+   "doi": "10.1136/bmj.n71",
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "corr": [
+    "CommentIn"
+   ]
+  },
+  "cr": {
+   "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+   "first": "Page",
+   "years": [
+    "2021"
+   ],
+   "journal": "BMJ",
+   "vol": "",
+   "pg": "n71",
+   "authors": [
+    [
+     "Page",
+     "Matthew J"
+    ],
+    [
+     "McKenzie",
+     "Joanne E"
+    ],
+    [
+     "Bossuyt",
+     "Patrick M"
+    ],
+    [
+     "Boutron",
+     "Isabelle"
+    ],
+    [
+     "Hoffmann",
+     "Tammy C"
+    ],
+    [
+     "Mulrow",
+     "Cynthia D"
+    ],
+    [
+     "Shamseer",
+     "Larissa"
+    ],
+    [
+     "Tetzlaff",
+     "Jennifer M"
+    ],
+    [
+     "Akl",
+     "Elie A"
+    ],
+    [
+     "Brennan",
+     "Sue E"
+    ],
+    [
+     "Chou",
+     "Roger"
+    ],
+    [
+     "Glanville",
+     "Julie"
+    ],
+    [
+     "Grimshaw",
+     "Jeremy M"
+    ],
+    [
+     "Hróbjartsson",
+     "Asbjørn"
+    ],
+    [
+     "Lalu",
+     "Manoj M"
+    ],
+    [
+     "Li",
+     "Tianjing"
+    ],
+    [
+     "Loder",
+     "Elizabeth W"
+    ],
+    [
+     "Mayo-Wilson",
+     "Evan"
+    ],
+    [
+     "McDonald",
+     "Steve"
+    ],
+    [
+     "McGuinness",
+     "Luke A"
+    ],
+    [
+     "Stewart",
+     "Lesley A"
+    ],
+    [
+     "Thomas",
+     "James"
+    ],
+    [
+     "Tricco",
+     "Andrea C"
+    ],
+    [
+     "Welch",
+     "Vivian A"
+    ],
+    [
+     "Whiting",
+     "Penny"
+    ],
+    [
+     "Moher",
+     "David"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "mcgrath": {
+  "pmid": "32292115",
+  "doi": "10.1177/0962280219889080",
+  "pm": {
+   "au": [
+    "McGrath S",
+    "Zhao X",
+    "Steele R",
+    "Thombs BD",
+    "Benedetti A",
+    "DEPRESsion Screening Data (DEPRESSD) Collaboration"
+   ],
+   "title": "Estimating the sample mean and standard deviation from commonly reported quantiles in meta-analysis.",
+   "journal": "Stat Methods Med Res",
+   "jfull": "Statistical methods in medical research",
+   "year": "2020",
+   "vol": "29",
+   "iss": "9",
+   "pg": "2520-2537",
+   "doi": "10.1177/0962280219889080",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Estimating the sample mean and standard deviation from commonly reported quantiles in meta-analysis",
+   "first": "McGrath",
+   "years": [
+    "2020"
+   ],
+   "journal": "Statistical Methods in Medical Research",
+   "vol": "29",
+   "pg": "2520-2537",
+   "authors": [
+    [
+     "McGrath",
+     "Sean"
+    ],
+    [
+     "Zhao",
+     "XiaoFei"
+    ],
+    [
+     "Steele",
+     "Russell"
+    ],
+    [
+     "Thombs",
+     "Brett D."
+    ],
+    [
+     "Benedetti",
+     "Andrea"
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "Levis",
+     "Brooke"
+    ],
+    [
+     "Riehm",
+     "Kira E."
+    ],
+    [
+     "Saadat",
+     "Nazanin"
+    ],
+    [
+     "Levis",
+     "Alexander W."
+    ],
+    [
+     "Azar",
+     "Marleine"
+    ],
+    [
+     "Rice",
+     "Danielle B."
+    ],
+    [
+     "Sun",
+     "Ying"
+    ],
+    [
+     "Krishnan",
+     "Ankur"
+    ],
+    [
+     "He",
+     "Chen"
+    ],
+    [
+     "Wu",
+     "Yin"
+    ],
+    [
+     "Bhandari",
+     "Parash Mani"
+    ],
+    [
+     "Neupane",
+     "Dipika"
+    ],
+    [
+     "Imran",
+     "Mahrukh"
+    ],
+    [
+     "Boruff",
+     "Jill"
+    ],
+    [
+     "Cuijpers",
+     "Pim"
+    ],
+    [
+     "Gilbody",
+     "Simon"
+    ],
+    [
+     "Ioannidis",
+     "John P.A."
+    ],
+    [
+     "Kloda",
+     "Lorie A."
+    ],
+    [
+     "McMillan",
+     "Dean"
+    ],
+    [
+     "Patten",
+     "Scott B."
+    ],
+    [
+     "Shrier",
+     "Ian"
+    ],
+    [
+     "Ziegelstein",
+     "Roy C."
+    ],
+    [
+     "Akena",
+     "Dickens H."
+    ],
+    [
+     "Arroll",
+     "Bruce"
+    ],
+    [
+     "Ayalon",
+     "Liat"
+    ],
+    [
+     "Baradaran",
+     "Hamid R."
+    ],
+    [
+     "Baron",
+     "Murray"
+    ],
+    [
+     "Beraldi",
+     "Anna"
+    ],
+    [
+     "Bombardier",
+     "Charles H."
+    ],
+    [
+     "Butterworth",
+     "Peter"
+    ],
+    [
+     "Carter",
+     "Gregory"
+    ],
+    [
+     "Chagas",
+     "Marcos H."
+    ],
+    [
+     "Chan",
+     "Juliana C. N."
+    ],
+    [
+     "Cholera",
+     "Rushina"
+    ],
+    [
+     "Chowdhary",
+     "Neerja"
+    ],
+    [
+     "Clover",
+     "Kerrie"
+    ],
+    [
+     "Conwell",
+     "Yeates"
+    ],
+    [
+     "de Man-van Ginkel",
+     "Janneke M."
+    ],
+    [
+     "Delgadillo",
+     "Jaime"
+    ],
+    [
+     "Fann",
+     "Jesse R."
+    ],
+    [
+     "Fischer",
+     "Felix H."
+    ],
+    [
+     "Fischler",
+     "Benjamin"
+    ],
+    [
+     "Fung",
+     "Daniel"
+    ],
+    [
+     "Gelaye",
+     "Bizu"
+    ],
+    [
+     "Goodyear-Smith",
+     "Felicity"
+    ],
+    [
+     "Greeno",
+     "Catherine G."
+    ],
+    [
+     "Hall",
+     "Brian J."
+    ],
+    [
+     "Harrison",
+     "Patricia A."
+    ],
+    [
+     "Harter",
+     "Martin"
+    ],
+    [
+     "Hegerl",
+     "Ulrich"
+    ],
+    [
+     "Hides",
+     "Leanne"
+    ],
+    [
+     "Hobfoll",
+     "Stevan E."
+    ],
+    [
+     "Hudson",
+     "Marie"
+    ],
+    [
+     "Hyphantis",
+     "Thomas"
+    ],
+    [
+     "Inagaki",
+     "Masatoshi"
+    ],
+    [
+     "Ismail",
+     "Khalida"
+    ],
+    [
+     "Jetté",
+     "Nathalie"
+    ],
+    [
+     "Khamseh",
+     "Mohammad E."
+    ],
+    [
+     "Kiely",
+     "Kim M."
+    ],
+    [
+     "Kwan",
+     "Yunxin"
+    ],
+    [
+     "Lamers",
+     "Femke"
+    ],
+    [
+     "Liu",
+     "Shen-Ing"
+    ],
+    [
+     "Lotrakul",
+     "Manote"
+    ],
+    [
+     "Loureiro",
+     "Sonia R."
+    ],
+    [
+     "Löwe",
+     "Bernd"
+    ],
+    [
+     "Marsh",
+     "Laura"
+    ],
+    [
+     "McGuire",
+     "Anthony"
+    ],
+    [
+     "Sidik",
+     "Sherina Mohd"
+    ],
+    [
+     "Munhoz",
+     "Tiago N."
+    ],
+    [
+     "Muramatsu",
+     "Kumiko"
+    ],
+    [
+     "Osório",
+     "Flávia L."
+    ],
+    [
+     "Patel",
+     "Vikram"
+    ],
+    [
+     "Pence",
+     "Brian W."
+    ],
+    [
+     "Persoons",
+     "Philippe"
+    ],
+    [
+     "Picardi",
+     "Angelo"
+    ],
+    [
+     "Reuter",
+     "Katrin"
+    ],
+    [
+     "Rooney",
+     "Alasdair G."
+    ],
+    [
+     "Santos",
+     "Iná S."
+    ],
+    [
+     "Shaaban",
+     "Juwita"
+    ],
+    [
+     "Sidebottom",
+     "Abbey"
+    ],
+    [
+     "Simning",
+     "Adam"
+    ],
+    [
+     "Stafford",
+     "Lesley"
+    ],
+    [
+     "Sung",
+     "Sharon C."
+    ],
+    [
+     "Lynnette Tan",
+     "Pei Lin"
+    ],
+    [
+     "Turner",
+     "Alyna"
+    ],
+    [
+     "van der Feltz-Cornelis",
+     "Christina M."
+    ],
+    [
+     "van Weert",
+     "Henk C."
+    ],
+    [
+     "Vöhringer",
+     "Paul A."
+    ],
+    [
+     "White",
+     "Jennifer"
+    ],
+    [
+     "Whooley",
+     "Mary A."
+    ],
+    [
+     "Winkley",
+     "Kirsty"
+    ],
+    [
+     "Yamada",
+     "Mitsuhiko"
+    ],
+    [
+     "Zhang",
+     "Yuying"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "wan": {
+  "pmid": "25524443",
+  "doi": "10.1186/1471-2288-14-135",
+  "pm": {
+   "au": [
+    "Wan X",
+    "Wang W",
+    "Liu J",
+    "Tong T"
+   ],
+   "title": "Estimating the sample mean and standard deviation from the sample size, median, range and/or interquartile range.",
+   "journal": "BMC Med Res Methodol",
+   "jfull": "BMC medical research methodology",
+   "year": "2014",
+   "vol": "14",
+   "iss": "",
+   "pg": "135",
+   "doi": "10.1186/1471-2288-14-135",
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Estimating the sample mean and standard deviation from the sample size, median, range and/or interquartile range",
+   "first": "Wan",
+   "years": [
+    "2014"
+   ],
+   "journal": "BMC Medical Research Methodology",
+   "vol": "14",
+   "pg": "135",
+   "authors": [
+    [
+     "Wan",
+     "Xiang"
+    ],
+    [
+     "Wang",
+     "Wenqian"
+    ],
+    [
+     "Liu",
+     "Jiming"
+    ],
+    [
+     "Tong",
+     "Tiejun"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "robins": {
+  "pmid": "27733354",
+  "doi": "10.1136/bmj.i4919",
+  "pm": {
+   "au": [
+    "Sterne JA",
+    "Hernán MA",
+    "Reeves BC",
+    "Savović J",
+    "Berkman ND",
+    "Viswanathan M",
+    "Henry D",
+    "Altman DG",
+    "Ansari MT",
+    "Boutron I",
+    "Carpenter JR",
+    "Chan AW",
+    "Churchill R",
+    "Deeks JJ",
+    "Hróbjartsson A",
+    "Kirkham J",
+    "Jüni P",
+    "Loke YK",
+    "Pigott TD",
+    "Ramsay CR",
+    "Regidor D",
+    "Rothstein HR",
+    "Sandhu L",
+    "Santaguida PL",
+    "Schünemann HJ",
+    "Shea B",
+    "Shrier I",
+    "Tugwell P",
+    "Turner L",
+    "Valentine JC",
+    "Waddington H",
+    "Waters E",
+    "Wells GA",
+    "Whiting PF",
+    "Higgins JP"
+   ],
+   "title": "ROBINS-I: a tool for assessing risk of bias in non-randomised studies of interventions.",
+   "journal": "BMJ",
+   "jfull": "BMJ (Clinical research ed.)",
+   "year": "2016",
+   "vol": "355",
+   "iss": "",
+   "pg": "i4919",
+   "doi": "10.1136/bmj.i4919",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "ROBINS-I: a tool for assessing risk of bias in non-randomised studies of interventions",
+   "first": "Sterne",
+   "years": [
+    "2016"
+   ],
+   "journal": "BMJ",
+   "vol": "",
+   "pg": "i4919",
+   "authors": [
+    [
+     "Sterne",
+     "Jonathan AC"
+    ],
+    [
+     "Hernán",
+     "Miguel A"
+    ],
+    [
+     "Reeves",
+     "Barnaby C"
+    ],
+    [
+     "Savović",
+     "Jelena"
+    ],
+    [
+     "Berkman",
+     "Nancy D"
+    ],
+    [
+     "Viswanathan",
+     "Meera"
+    ],
+    [
+     "Henry",
+     "David"
+    ],
+    [
+     "Altman",
+     "Douglas G"
+    ],
+    [
+     "Ansari",
+     "Mohammed T"
+    ],
+    [
+     "Boutron",
+     "Isabelle"
+    ],
+    [
+     "Carpenter",
+     "James R"
+    ],
+    [
+     "Chan",
+     "An-Wen"
+    ],
+    [
+     "Churchill",
+     "Rachel"
+    ],
+    [
+     "Deeks",
+     "Jonathan J"
+    ],
+    [
+     "Hróbjartsson",
+     "Asbjørn"
+    ],
+    [
+     "Kirkham",
+     "Jamie"
+    ],
+    [
+     "Jüni",
+     "Peter"
+    ],
+    [
+     "Loke",
+     "Yoon K"
+    ],
+    [
+     "Pigott",
+     "Theresa D"
+    ],
+    [
+     "Ramsay",
+     "Craig R"
+    ],
+    [
+     "Regidor",
+     "Deborah"
+    ],
+    [
+     "Rothstein",
+     "Hannah R"
+    ],
+    [
+     "Sandhu",
+     "Lakhbir"
+    ],
+    [
+     "Santaguida",
+     "Pasqualina L"
+    ],
+    [
+     "Schünemann",
+     "Holger J"
+    ],
+    [
+     "Shea",
+     "Beverly"
+    ],
+    [
+     "Shrier",
+     "Ian"
+    ],
+    [
+     "Tugwell",
+     "Peter"
+    ],
+    [
+     "Turner",
+     "Lucy"
+    ],
+    [
+     "Valentine",
+     "Jeffrey C"
+    ],
+    [
+     "Waddington",
+     "Hugh"
+    ],
+    [
+     "Waters",
+     "Elizabeth"
+    ],
+    [
+     "Wells",
+     "George A"
+    ],
+    [
+     "Whiting",
+     "Penny F"
+    ],
+    [
+     "Higgins",
+     "Julian PT"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "rob2": {
+  "pmid": "31462531",
+  "doi": "10.1136/bmj.l4898",
+  "pm": {
+   "au": [
+    "Sterne JAC",
+    "Savović J",
+    "Page MJ",
+    "Elbers RG",
+    "Blencowe NS",
+    "Boutron I",
+    "Cates CJ",
+    "Cheng HY",
+    "Corbett MS",
+    "Eldridge SM",
+    "Emberson JR",
+    "Hernán MA",
+    "Hopewell S",
+    "Hróbjartsson A",
+    "Junqueira DR",
+    "Jüni P",
+    "Kirkham JJ",
+    "Lasserson T",
+    "Li T",
+    "McAleenan A",
+    "Reeves BC",
+    "Shepperd S",
+    "Shrier I",
+    "Stewart LA",
+    "Tilling K",
+    "White IR",
+    "Whiting PF",
+    "Higgins JPT"
+   ],
+   "title": "RoB 2: a revised tool for assessing risk of bias in randomised trials.",
+   "journal": "BMJ",
+   "jfull": "BMJ (Clinical research ed.)",
+   "year": "2019",
+   "vol": "366",
+   "iss": "",
+   "pg": "l4898",
+   "doi": "10.1136/bmj.l4898",
+   "types": [
+    "Journal Article",
+    "Comment"
+   ],
+   "corr": [
+    "CommentOn"
+   ]
+  },
+  "cr": {
+   "title": "RoB 2: a revised tool for assessing risk of bias in randomised trials",
+   "first": "Sterne",
+   "years": [
+    "2019"
+   ],
+   "journal": "BMJ",
+   "vol": "",
+   "pg": "l4898",
+   "authors": [
+    [
+     "Sterne",
+     "Jonathan A C"
+    ],
+    [
+     "Savović",
+     "Jelena"
+    ],
+    [
+     "Page",
+     "Matthew J"
+    ],
+    [
+     "Elbers",
+     "Roy G"
+    ],
+    [
+     "Blencowe",
+     "Natalie S"
+    ],
+    [
+     "Boutron",
+     "Isabelle"
+    ],
+    [
+     "Cates",
+     "Christopher J"
+    ],
+    [
+     "Cheng",
+     "Hung-Yuan"
+    ],
+    [
+     "Corbett",
+     "Mark S"
+    ],
+    [
+     "Eldridge",
+     "Sandra M"
+    ],
+    [
+     "Emberson",
+     "Jonathan R"
+    ],
+    [
+     "Hernán",
+     "Miguel A"
+    ],
+    [
+     "Hopewell",
+     "Sally"
+    ],
+    [
+     "Hróbjartsson",
+     "Asbjørn"
+    ],
+    [
+     "Junqueira",
+     "Daniela R"
+    ],
+    [
+     "Jüni",
+     "Peter"
+    ],
+    [
+     "Kirkham",
+     "Jamie J"
+    ],
+    [
+     "Lasserson",
+     "Toby"
+    ],
+    [
+     "Li",
+     "Tianjing"
+    ],
+    [
+     "McAleenan",
+     "Alexandra"
+    ],
+    [
+     "Reeves",
+     "Barnaby C"
+    ],
+    [
+     "Shepperd",
+     "Sasha"
+    ],
+    [
+     "Shrier",
+     "Ian"
+    ],
+    [
+     "Stewart",
+     "Lesley A"
+    ],
+    [
+     "Tilling",
+     "Kate"
+    ],
+    [
+     "White",
+     "Ian R"
+    ],
+    [
+     "Whiting",
+     "Penny F"
+    ],
+    [
+     "Higgins",
+     "Julian P T"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "grade": {
+  "pmid": "18436948",
+  "doi": "10.1136/bmj.39489.470347.AD",
+  "pm": {
+   "au": [
+    "Guyatt GH",
+    "Oxman AD",
+    "Vist GE",
+    "Kunz R",
+    "Falck-Ytter Y",
+    "Alonso-Coello P",
+    "Schünemann HJ",
+    "GRADE Working Group"
+   ],
+   "title": "GRADE: an emerging consensus on rating quality of evidence and strength of recommendations.",
+   "journal": "BMJ",
+   "jfull": "BMJ (Clinical research ed.)",
+   "year": "2008",
+   "vol": "336",
+   "iss": "7650",
+   "pg": "924-6",
+   "doi": "10.1136/bmj.39489.470347.AD",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "GRADE: an emerging consensus on rating quality of evidence and strength of recommendations",
+   "first": "Guyatt",
+   "years": [
+    "2008"
+   ],
+   "journal": "BMJ",
+   "vol": "336",
+   "pg": "924-926",
+   "authors": [
+    [
+     "Guyatt",
+     "Gordon H"
+    ],
+    [
+     "Oxman",
+     "Andrew D"
+    ],
+    [
+     "Vist",
+     "Gunn E"
+    ],
+    [
+     "Kunz",
+     "Regina"
+    ],
+    [
+     "Falck-Ytter",
+     "Yngve"
+    ],
+    [
+     "Alonso-Coello",
+     "Pablo"
+    ],
+    [
+     "Schünemann",
+     "Holger J"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "schunemann": {
+  "pmid": "29432858",
+  "doi": "10.1016/j.jclinepi.2018.01.012",
+  "pm": {
+   "au": [
+    "Schünemann HJ",
+    "Cuello C",
+    "Akl EA",
+    "Mustafa RA",
+    "Meerpohl JJ",
+    "Thayer K",
+    "Morgan RL",
+    "Gartlehner G",
+    "Kunz R",
+    "Katikireddi SV",
+    "Sterne J",
+    "Higgins JP",
+    "Guyatt G",
+    "GRADE Working Group"
+   ],
+   "title": "GRADE guidelines: 18. How ROBINS-I and other tools to assess risk of bias in nonrandomized studies should be used to rate the certainty of a body of evidence.",
+   "journal": "J Clin Epidemiol",
+   "jfull": "Journal of clinical epidemiology",
+   "year": "2019",
+   "vol": "111",
+   "iss": "",
+   "pg": "105-114",
+   "doi": "10.1016/j.jclinepi.2018.01.012",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "GRADE guidelines: 18. How ROBINS-I and other tools to assess risk of bias in nonrandomized studies should be used to rate the certainty of a body of evidence",
+   "first": "Schünemann",
+   "years": [
+    "2019"
+   ],
+   "journal": "Journal of Clinical Epidemiology",
+   "vol": "111",
+   "pg": "105-114",
+   "authors": [
+    [
+     "Schünemann",
+     "Holger J."
+    ],
+    [
+     "Cuello",
+     "Carlos"
+    ],
+    [
+     "Akl",
+     "Elie A."
+    ],
+    [
+     "Mustafa",
+     "Reem A."
+    ],
+    [
+     "Meerpohl",
+     "Jörg J."
+    ],
+    [
+     "Thayer",
+     "Kris"
+    ],
+    [
+     "Morgan",
+     "Rebecca L."
+    ],
+    [
+     "Gartlehner",
+     "Gerald"
+    ],
+    [
+     "Kunz",
+     "Regina"
+    ],
+    [
+     "Katikireddi",
+     "S Vittal"
+    ],
+    [
+     "Sterne",
+     "Jonathan"
+    ],
+    [
+     "Higgins",
+     "Julian PT"
+    ],
+    [
+     "Guyatt",
+     "Gordon"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "balduzzi": {
+  "pmid": "31563865",
+  "doi": "10.1136/ebmental-2019-300117",
+  "pm": {
+   "au": [
+    "Balduzzi S",
+    "Rücker G",
+    "Schwarzer G"
+   ],
+   "title": "How to perform a meta-analysis with R: a practical tutorial.",
+   "journal": "Evid Based Ment Health",
+   "jfull": "Evidence-based mental health",
+   "year": "2019",
+   "vol": "22",
+   "iss": "4",
+   "pg": "153-160",
+   "doi": "10.1136/ebmental-2019-300117",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "How to perform a meta-analysis with R: a practical tutorial",
+   "first": "Balduzzi",
+   "years": [
+    "2019"
+   ],
+   "journal": "Evidence Based Mental Health",
+   "vol": "22",
+   "pg": "153-160",
+   "authors": [
+    [
+     "Balduzzi",
+     "Sara"
+    ],
+    [
+     "Rücker",
+     "Gerta"
+    ],
+    [
+     "Schwarzer",
+     "Guido"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "hartung": {
+  "pmid": "11782040",
+  "doi": "10.1002/sim.1009",
+  "pm": {
+   "au": [
+    "Hartung J",
+    "Knapp G"
+   ],
+   "title": "A refined method for the meta-analysis of controlled clinical trials with binary outcome.",
+   "journal": "Stat Med",
+   "jfull": "Statistics in medicine",
+   "year": "2001",
+   "vol": "20",
+   "iss": "24",
+   "pg": "3875-89",
+   "doi": "10.1002/sim.1009",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "A refined method for the meta‐analysis of controlled clinical trials with binary outcome",
+   "first": "Hartung",
+   "years": [
+    "2001"
+   ],
+   "journal": "Statistics in Medicine",
+   "vol": "20",
+   "pg": "3875-3889",
+   "authors": [
+    [
+     "Hartung",
+     "Joachim"
+    ],
+    [
+     "Knapp",
+     "Guido"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "inthout": {
+  "pmid": "27406637",
+  "doi": "10.1136/bmjopen-2015-010247",
+  "pm": {
+   "au": [
+    "IntHout J",
+    "Ioannidis JP",
+    "Rovers MM",
+    "Goeman JJ"
+   ],
+   "title": "Plea for routinely presenting prediction intervals in meta-analysis.",
+   "journal": "BMJ Open",
+   "jfull": "BMJ open",
+   "year": "2016",
+   "vol": "6",
+   "iss": "7",
+   "pg": "e010247",
+   "doi": "10.1136/bmjopen-2015-010247",
+   "types": [
+    "Journal Article",
+    "Meta-Analysis"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Plea for routinely presenting prediction intervals in meta-analysis",
+   "first": "IntHout",
+   "years": [
+    "2016"
+   ],
+   "journal": "BMJ Open",
+   "vol": "6",
+   "pg": "e010247",
+   "authors": [
+    [
+     "IntHout",
+     "Joanna"
+    ],
+    [
+     "Ioannidis",
+     "John P A"
+    ],
+    [
+     "Rovers",
+     "Maroeska M"
+    ],
+    [
+     "Goeman",
+     "Jelle J"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "egger": {
+  "pmid": "9310563",
+  "doi": "10.1136/bmj.315.7109.629",
+  "pm": {
+   "au": [
+    "Egger M",
+    "Davey Smith G",
+    "Schneider M",
+    "Minder C"
+   ],
+   "title": "Bias in meta-analysis detected by a simple, graphical test.",
+   "journal": "BMJ",
+   "jfull": "BMJ (Clinical research ed.)",
+   "year": "1997",
+   "vol": "315",
+   "iss": "7109",
+   "pg": "629-34",
+   "doi": "10.1136/bmj.315.7109.629",
+   "types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ],
+   "corr": [
+    "CommentIn",
+    "CommentIn",
+    "CommentIn",
+    "CommentIn",
+    "CommentIn",
+    "CommentIn",
+    "CommentIn"
+   ]
+  },
+  "cr": {
+   "title": "Bias in meta-analysis detected by a simple, graphical test",
+   "first": "Egger",
+   "years": [
+    "1997"
+   ],
+   "journal": "BMJ",
+   "vol": "315",
+   "pg": "629-634",
+   "authors": [
+    [
+     "Egger",
+     "Matthias"
+    ],
+    [
+     "Smith",
+     "George Davey"
+    ],
+    [
+     "Schneider",
+     "Martin"
+    ],
+    [
+     "Minder",
+     "Christoph"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "netmeta": {
+  "pmid": null,
+  "doi": "10.18637/jss.v106.i02",
+  "pm": null,
+  "cr": {
+   "title": "<b>netmeta</b>\n                    : An\n                    <i>R</i>\n                    Package for Network Meta-Analysis Using Frequentist Methods",
+   "first": "Balduzzi",
+   "years": [
+    "2023"
+   ],
+   "journal": "Journal of Statistical Software",
+   "vol": "106",
+   "pg": "",
+   "authors": [
+    [
+     "Balduzzi",
+     "Sara"
+    ],
+    [
+     "Rücker",
+     "Gerta"
+    ],
+    [
+     "Nikolakopoulou",
+     "Adriani"
+    ],
+    [
+     "Papakonstantinou",
+     "Theodoros"
+    ],
+    [
+     "Salanti",
+     "Georgia"
+    ],
+    [
+     "Efthimiou",
+     "Orestis"
+    ],
+    [
+     "Schwarzer",
+     "Guido"
+    ]
+   ],
+   "update": []
+  },
+  "check": [],
+  "crossref": true
+ },
+ "rucker": {
+  "pmid": "26227148",
+  "doi": "10.1186/s12874-015-0060-8",
+  "pm": {
+   "au": [
+    "Rücker G",
+    "Schwarzer G"
+   ],
+   "title": "Ranking treatments in frequentist network meta-analysis works without resampling methods.",
+   "journal": "BMC Med Res Methodol",
+   "jfull": "BMC medical research methodology",
+   "year": "2015",
+   "vol": "15",
+   "iss": "",
+   "pg": "58",
+   "doi": "10.1186/s12874-015-0060-8",
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Ranking treatments in frequentist network meta-analysis works without resampling methods",
+   "first": "Rücker",
+   "years": [
+    "2015"
+   ],
+   "journal": "BMC Medical Research Methodology",
+   "vol": "15",
+   "pg": "58",
+   "authors": [
+    [
+     "Rücker",
+     "Gerta"
+    ],
+    [
+     "Schwarzer",
+     "Guido"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "metafor": {
+  "pmid": null,
+  "doi": "10.18637/jss.v036.i03",
+  "pm": null,
+  "cr": {
+   "title": "Conducting Meta-Analyses in\n                    <i>R</i>\n                    with the\n                    <b>metafor</b>\n                    Package",
+   "first": "Viechtbauer",
+   "years": [
+    "2010"
+   ],
+   "journal": "Journal of Statistical Software",
+   "vol": "36",
+   "pg": "",
+   "authors": [
+    [
+     "Viechtbauer",
+     "Wolfgang"
+    ]
+   ],
+   "update": []
+  },
+  "check": [],
+  "crossref": true
+ },
+ "Minkes2000": {
+  "pmid": "10873023",
+  "doi": "10.1053/jpsu.2000.6858",
+  "pm": {
+   "au": [
+    "Minkes RK",
+    "Langer JC",
+    "Mazziotti MV",
+    "Skinner MA",
+    "Foglia RP"
+   ],
+   "title": "Routine insertion of a silastic spring-loaded silo for infants with gastroschisis.",
+   "journal": "J Pediatr Surg",
+   "jfull": "Journal of pediatric surgery",
+   "year": "2000",
+   "vol": "35",
+   "iss": "6",
+   "pg": "843-6",
+   "doi": "10.1053/jpsu.2000.6858",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": [
+    "CommentIn"
+   ]
+  },
+  "cr": {
+   "title": "Routine insertion of a Silastic® spring-loaded silo for infants with gastroschisis",
+   "first": "Minkes",
+   "years": [
+    "2000"
+   ],
+   "journal": "Journal of Pediatric Surgery",
+   "vol": "35",
+   "pg": "843-846",
+   "authors": [
+    [
+     "Minkes",
+     "Robert K."
+    ],
+    [
+     "Langer",
+     "Jacob C."
+    ],
+    [
+     "Mazziotti",
+     "Mark V."
+    ],
+    [
+     "Skinner",
+     "Michael A."
+    ],
+    [
+     "Foglia",
+     "Robert P."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Kidd2003": {
+  "pmid": "12796571",
+  "doi": "10.1097/01.SLA.0000071568.95915.DC",
+  "pm": {
+   "au": [
+    "Kidd JN Jr",
+    "Jackson RJ",
+    "Smith SD",
+    "Wagner CW"
+   ],
+   "title": "Evolution of staged versus primary closure of gastroschisis.",
+   "journal": "Ann Surg",
+   "jfull": "Annals of surgery",
+   "year": "2003",
+   "vol": "237",
+   "iss": "6",
+   "pg": "759-64; discussion 764-5",
+   "doi": "10.1097/01.SLA.0000071568.95915.DC",
+   "types": [
+    "Comparative Study",
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Evolution of Staged Versus Primary Closure of Gastroschisis",
+   "first": "Kidd",
+   "years": [
+    "2003"
+   ],
+   "journal": "Annals of Surgery",
+   "vol": "237",
+   "pg": "759-765",
+   "authors": [
+    [
+     "Kidd",
+     "Joseph N."
+    ],
+    [
+     "Jackson",
+     "Richard J."
+    ],
+    [
+     "Smith",
+     "Samuel D."
+    ],
+    [
+     "Wagner",
+     "Charles W."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Chiu2006": {
+  "pmid": "16602846",
+  "doi": "10.1515/JPM.2006.043",
+  "pm": {
+   "au": [
+    "Chiu B",
+    "Lopoo J",
+    "Hoover JD",
+    "Almond PS",
+    "Arensman R",
+    "Madonna MB"
+   ],
+   "title": "Closing arguments for gastroschisis: management with silo reduction.",
+   "journal": "J Perinat Med",
+   "jfull": "Journal of perinatal medicine",
+   "year": "2006",
+   "vol": "34",
+   "iss": "3",
+   "pg": "243-5",
+   "doi": "10.1515/JPM.2006.043",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": [
+    "CommentIn"
+   ]
+  },
+  "cr": {
+   "title": "Closing arguments for gastroschisis: management with silo reduction",
+   "first": "Chiu",
+   "years": [
+    "2006"
+   ],
+   "journal": "Journal of Perinatal Medicine",
+   "vol": "34",
+   "pg": "",
+   "authors": [
+    [
+     "Chiu",
+     "Bill"
+    ],
+    [
+     "Lopoo",
+     "John"
+    ],
+    [
+     "Hoover",
+     "J. David"
+    ],
+    [
+     "Almond",
+     "P. Stephen"
+    ],
+    [
+     "Arensman",
+     "Robert"
+    ],
+    [
+     "Madonna",
+     "Mary Beth"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Maksoud-Filho2006": {
+  "pmid": "16736218",
+  "doi": "10.1007/s00383-006-1696-6",
+  "pm": {
+   "au": [
+    "Maksoud-Filho JG",
+    "Tannuri U",
+    "da Silva MM",
+    "Maksoud JG"
+   ],
+   "title": "The outcome of newborns with abdominal wall defects according to the method of abdominal closure: the experience of a single center.",
+   "journal": "Pediatr Surg Int",
+   "jfull": "Pediatric surgery international",
+   "year": "2006",
+   "vol": "22",
+   "iss": "6",
+   "pg": "503-7",
+   "doi": "10.1007/s00383-006-1696-6",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "The outcome of newborns with abdominal wall defects according to the method of abdominal closure: the experience of a single center",
+   "first": "Maksoud-Filho",
+   "years": [
+    "2006"
+   ],
+   "journal": "Pediatric Surgery International",
+   "vol": "22",
+   "pg": "503-507",
+   "authors": [
+    [
+     "Maksoud-Filho",
+     "João Gilberto"
+    ],
+    [
+     "Tannuri",
+     "Uenis"
+    ],
+    [
+     "da Silva",
+     "Marcos Marques"
+    ],
+    [
+     "Maksoud",
+     "João Gilberto"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Owen2006": {
+  "pmid": "17101353",
+  "doi": "10.1016/j.jpedsurg.2006.06.048",
+  "pm": {
+   "au": [
+    "Owen A",
+    "Marven S",
+    "Jackson L",
+    "Antao B",
+    "Roberts J",
+    "Walker J",
+    "Shawis R"
+   ],
+   "title": "Experience of bedside preformed silo staged reduction and closure for gastroschisis.",
+   "journal": "J Pediatr Surg",
+   "jfull": "Journal of pediatric surgery",
+   "year": "2006",
+   "vol": "41",
+   "iss": "11",
+   "pg": "1830-5",
+   "doi": "10.1016/j.jpedsurg.2006.06.048",
+   "types": [
+    "Comparative Study",
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Experience of bedside preformed silo staged reduction and closure for gastroschisis",
+   "first": "Owen",
+   "years": [
+    "2006"
+   ],
+   "journal": "Journal of Pediatric Surgery",
+   "vol": "41",
+   "pg": "1830-1835",
+   "authors": [
+    [
+     "Owen",
+     "Anthony"
+    ],
+    [
+     "Marven",
+     "Sean"
+    ],
+    [
+     "Jackson",
+     "Laura"
+    ],
+    [
+     "Antao",
+     "Brice"
+    ],
+    [
+     "Roberts",
+     "Julian"
+    ],
+    [
+     "Walker",
+     "Jenny"
+    ],
+    [
+     "Shawis",
+     "Rang"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Allotey2007": {
+  "pmid": "17694400",
+  "doi": "10.1007/s00383-007-2004-9",
+  "pm": {
+   "au": [
+    "Allotey J",
+    "Davenport M",
+    "Njere I",
+    "Charlesworth P",
+    "Greenough A",
+    "Ade-Ajayi N",
+    "Patel S"
+   ],
+   "title": "Benefit of preformed silos in the management of gastroschisis.",
+   "journal": "Pediatr Surg Int",
+   "jfull": "Pediatric surgery international",
+   "year": "2007",
+   "vol": "23",
+   "iss": "11",
+   "pg": "1065-9",
+   "doi": "10.1007/s00383-007-2004-9",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Benefit of preformed silos in the management of gastroschisis",
+   "first": "Allotey",
+   "years": [
+    "2007"
+   ],
+   "journal": "Pediatric Surgery International",
+   "vol": "23",
+   "pg": "1065-1069",
+   "authors": [
+    [
+     "Allotey",
+     "J."
+    ],
+    [
+     "Davenport",
+     "M."
+    ],
+    [
+     "Njere",
+     "I."
+    ],
+    [
+     "Charlesworth",
+     "P."
+    ],
+    [
+     "Greenough",
+     "A."
+    ],
+    [
+     "Ade-Ajayi",
+     "N."
+    ],
+    [
+     "Patel",
+     "S."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Weinsheimer2008": {
+  "pmid": "18485957",
+  "doi": "10.1016/j.jpedsurg.2007.12.030",
+  "pm": {
+   "au": [
+    "Weinsheimer RL",
+    "Yanchar NL",
+    "Bouchard SB",
+    "Kim PK",
+    "Laberge JM",
+    "Skarsgard ED",
+    "Lee SK",
+    "McMillan D",
+    "von Dadelszen P",
+    "Canadian Pediatric Surgery Network"
+   ],
+   "title": "Gastroschisis closure--does method really matter?",
+   "journal": "J Pediatr Surg",
+   "jfull": "Journal of pediatric surgery",
+   "year": "2008",
+   "vol": "43",
+   "iss": "5",
+   "pg": "874-8",
+   "doi": "10.1016/j.jpedsurg.2007.12.030",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Gastroschisis closure—does method really matter?",
+   "first": "Weinsheimer",
+   "years": [
+    "2008"
+   ],
+   "journal": "Journal of Pediatric Surgery",
+   "vol": "43",
+   "pg": "874-878",
+   "authors": [
+    [
+     "Weinsheimer",
+     "Robert L."
+    ],
+    [
+     "Yanchar",
+     "Natalie L."
+    ],
+    [
+     "Bouchard",
+     "Sarah B."
+    ],
+    [
+     "Kim",
+     "Peter K."
+    ],
+    [
+     "Laberge",
+     "Jean-Martin"
+    ],
+    [
+     "Skarsgard",
+     "Erik D."
+    ],
+    [
+     "Lee",
+     "S.K."
+    ],
+    [
+     "McMillan",
+     "Douglas"
+    ],
+    [
+     "von Dadelszen",
+     "Peter"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Pastor2008": {
+  "pmid": "18926212",
+  "doi": "10.1016/j.jpedsurg.2008.04.003",
+  "pm": {
+   "au": [
+    "Pastor AC",
+    "Phillips JD",
+    "Fenton SJ",
+    "Meyers RL",
+    "Lamm AW",
+    "Raval MV",
+    "Lehman E",
+    "Karp TB",
+    "Wales PW",
+    "Langer JC"
+   ],
+   "title": "Routine use of a SILASTIC spring-loaded silo for infants with gastroschisis: a multicenter randomized controlled trial.",
+   "journal": "J Pediatr Surg",
+   "jfull": "Journal of pediatric surgery",
+   "year": "2008",
+   "vol": "43",
+   "iss": "10",
+   "pg": "1807-12",
+   "doi": "10.1016/j.jpedsurg.2008.04.003",
+   "types": [
+    "Comparative Study",
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Routine use of a SILASTIC spring-loaded silo for infants with gastroschisis: a multicenter randomized controlled trial",
+   "first": "Pastor",
+   "years": [
+    "2008"
+   ],
+   "journal": "Journal of Pediatric Surgery",
+   "vol": "43",
+   "pg": "1807-1812",
+   "authors": [
+    [
+     "Pastor",
+     "Aimee C."
+    ],
+    [
+     "Phillips",
+     "J. Duncan"
+    ],
+    [
+     "Fenton",
+     "Stephen J."
+    ],
+    [
+     "Meyers",
+     "Rebecka L."
+    ],
+    [
+     "Lamm",
+     "Amy W."
+    ],
+    [
+     "Raval",
+     "Mehul V."
+    ],
+    [
+     "Lehman",
+     "Elizabeth"
+    ],
+    [
+     "Karp",
+     "Tracy B."
+    ],
+    [
+     "Wales",
+     "Paul W."
+    ],
+    [
+     "Langer",
+     "Jacob C."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Riboh2009": {
+  "pmid": "19853753",
+  "doi": "10.1016/j.jpedsurg.2009.03.027",
+  "pm": {
+   "au": [
+    "Riboh J",
+    "Abrajano CT",
+    "Garber K",
+    "Hartman G",
+    "Butler MA",
+    "Albanese CT",
+    "Sylvester KG",
+    "Dutta S"
+   ],
+   "title": "Outcomes of sutureless gastroschisis closure.",
+   "journal": "J Pediatr Surg",
+   "jfull": "Journal of pediatric surgery",
+   "year": "2009",
+   "vol": "44",
+   "iss": "10",
+   "pg": "1947-51",
+   "doi": "10.1016/j.jpedsurg.2009.03.027",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Outcomes of sutureless gastroschisis closure",
+   "first": "Riboh",
+   "years": [
+    "2009"
+   ],
+   "journal": "Journal of Pediatric Surgery",
+   "vol": "44",
+   "pg": "1947-1951",
+   "authors": [
+    [
+     "Riboh",
+     "Jonathan"
+    ],
+    [
+     "Abrajano",
+     "Claire T."
+    ],
+    [
+     "Garber",
+     "Karen"
+    ],
+    [
+     "Hartman",
+     "Gary"
+    ],
+    [
+     "Butler",
+     "Marilyn A."
+    ],
+    [
+     "Albanese",
+     "Craig T."
+    ],
+    [
+     "Sylvester",
+     "Karl G."
+    ],
+    [
+     "Dutta",
+     "Sanjeev"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Villela2009": {
+  "pmid": "20405659",
+  "doi": "",
+  "pm": {
+   "au": [
+    "Villela Rodríguez J",
+    "Salinas López MP",
+    "Navas R"
+   ],
+   "title": "[Medical-surgical course of neonates with gastroschisis according to time, abdominal closure method and intestinal involvement: six years of experience].",
+   "journal": "Cir Pediatr",
+   "jfull": "Cirugia pediatrica : organo oficial de la Sociedad Espanola de Cirugia Pediatrica",
+   "year": "2009",
+   "vol": "22",
+   "iss": "4",
+   "pg": "217-22",
+   "doi": null,
+   "types": [
+    "Comparative Study",
+    "English Abstract",
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "check": [],
+  "crossref": false
+ },
+ "Banyard2010": {
+  "pmid": "20223323",
+  "doi": "10.1016/j.jpedsurg.2009.08.004",
+  "pm": {
+   "au": [
+    "Banyard D",
+    "Ramones T",
+    "Phillips SE",
+    "Leys CM",
+    "Rauth T",
+    "Yang EY"
+   ],
+   "title": "Method to our madness: an 18-year retrospective analysis on gastroschisis closure.",
+   "journal": "J Pediatr Surg",
+   "jfull": "Journal of pediatric surgery",
+   "year": "2010",
+   "vol": "45",
+   "iss": "3",
+   "pg": "579-84",
+   "doi": "10.1016/j.jpedsurg.2009.08.004",
+   "types": [
+    "Comparative Study",
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Method to our madness: an 18-year retrospective analysis on gastroschisis closure",
+   "first": "Banyard",
+   "years": [
+    "2010"
+   ],
+   "journal": "Journal of Pediatric Surgery",
+   "vol": "45",
+   "pg": "579-584",
+   "authors": [
+    [
+     "Banyard",
+     "Derek"
+    ],
+    [
+     "Ramones",
+     "Theresa"
+    ],
+    [
+     "Phillips",
+     "Sharon E."
+    ],
+    [
+     "Leys",
+     "Charles M."
+    ],
+    [
+     "Rauth",
+     "Thomas"
+    ],
+    [
+     "Yang",
+     "Edmund Y."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Lobo2010": {
+  "pmid": "20638519",
+  "doi": "10.1016/j.jpedsurg.2010.02.047",
+  "pm": {
+   "au": [
+    "Lobo JD",
+    "Kim AC",
+    "Davis RP",
+    "Segura BJ",
+    "Alpert H",
+    "Teitelbaum DH",
+    "Geiger JD",
+    "Mychaliska GB"
+   ],
+   "title": "No free ride? The hidden costs of delayed operative management using a spring-loaded silo for gastroschisis.",
+   "journal": "J Pediatr Surg",
+   "jfull": "Journal of pediatric surgery",
+   "year": "2010",
+   "vol": "45",
+   "iss": "7",
+   "pg": "1426-32",
+   "doi": "10.1016/j.jpedsurg.2010.02.047",
+   "types": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "No free ride? The hidden costs of delayed operative management using a spring-loaded silo for gastroschisis",
+   "first": "Lobo",
+   "years": [
+    "2010"
+   ],
+   "journal": "Journal of Pediatric Surgery",
+   "vol": "45",
+   "pg": "1426-1432",
+   "authors": [
+    [
+     "Lobo",
+     "Jennifer D."
+    ],
+    [
+     "Kim",
+     "Anne C."
+    ],
+    [
+     "Davis",
+     "Ryan P."
+    ],
+    [
+     "Segura",
+     "Bradley J."
+    ],
+    [
+     "Alpert",
+     "Hilary"
+    ],
+    [
+     "Teitelbaum",
+     "Daniel H."
+    ],
+    [
+     "Geiger",
+     "James D."
+    ],
+    [
+     "Mychaliska",
+     "George B."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Owen2010": {
+  "pmid": "20850625",
+  "doi": "10.1016/j.jpedsurg.2010.01.036",
+  "pm": {
+   "au": [
+    "Owen A",
+    "Marven S",
+    "Johnson P",
+    "Kurinczuk J",
+    "Spark P",
+    "Draper ES",
+    "Brocklehurst P",
+    "Knight M",
+    "BAPS-CASS"
+   ],
+   "title": "Gastroschisis: a national cohort study to describe contemporary surgical strategies and outcomes.",
+   "journal": "J Pediatr Surg",
+   "jfull": "Journal of pediatric surgery",
+   "year": "2010",
+   "vol": "45",
+   "iss": "9",
+   "pg": "1808-16",
+   "doi": "10.1016/j.jpedsurg.2010.01.036",
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Gastroschisis: a national cohort study to describe contemporary surgical strategies and outcomes",
+   "first": "Owen",
+   "years": [
+    "2010"
+   ],
+   "journal": "Journal of Pediatric Surgery",
+   "vol": "45",
+   "pg": "1808-1816",
+   "authors": [
+    [
+     "Owen",
+     "Anthony"
+    ],
+    [
+     "Marven",
+     "Sean"
+    ],
+    [
+     "Johnson",
+     "Paul"
+    ],
+    [
+     "Kurinczuk",
+     "Jennifer"
+    ],
+    [
+     "Spark",
+     "Patsy"
+    ],
+    [
+     "Draper",
+     "Elizabeth S."
+    ],
+    [
+     "Brocklehurst",
+     "Peter"
+    ],
+    [
+     "Knight",
+     "Marian"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Tsai2010": {
+  "pmid": "21146795",
+  "doi": "10.1016/S1875-9572(10)60062-9",
+  "pm": {
+   "au": [
+    "Tsai MH",
+    "Huang HR",
+    "Chu SM",
+    "Yang PH",
+    "Lien R"
+   ],
+   "title": "Clinical features of newborns with gastroschisis and outcomes of different initial interventions: primary closure versus staged repair.",
+   "journal": "Pediatr Neonatol",
+   "jfull": "Pediatrics and neonatology",
+   "year": "2010",
+   "vol": "51",
+   "iss": "6",
+   "pg": "320-5",
+   "doi": "10.1016/S1875-9572(10)60062-9",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Clinical Features of Newborns With Gastroschisis and Outcomes of Different Initial Interventions: Primary Closure Versus Staged Repair",
+   "first": "Tsai",
+   "years": [
+    "2010"
+   ],
+   "journal": "Pediatrics &amp; Neonatology",
+   "vol": "51",
+   "pg": "320-325",
+   "authors": [
+    [
+     "Tsai",
+     "Ming-Horng"
+    ],
+    [
+     "Huang",
+     "Hsuan-Rong"
+    ],
+    [
+     "Chu",
+     "Shih-Ming"
+    ],
+    [
+     "Yang",
+     "Pong-Hong"
+    ],
+    [
+     "Lien",
+     "Reyin"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "McNamara2011": {
+  "pmid": "20850769",
+  "doi": "10.1016/j.jss.2010.05.054",
+  "pm": {
+   "au": [
+    "McNamara WF",
+    "Hartin CW",
+    "Escobar MA",
+    "Lee YH"
+   ],
+   "title": "Outcome differences between gastroschisis repair methods.",
+   "journal": "J Surg Res",
+   "jfull": "The Journal of surgical research",
+   "year": "2011",
+   "vol": "165",
+   "iss": "1",
+   "pg": "19-24",
+   "doi": "10.1016/j.jss.2010.05.054",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Outcome Differences Between Gastroschisis Repair Methods",
+   "first": "McNamara",
+   "years": [
+    "2011"
+   ],
+   "journal": "Journal of Surgical Research",
+   "vol": "165",
+   "pg": "19-24",
+   "authors": [
+    [
+     "McNamara",
+     "William F."
+    ],
+    [
+     "Hartin",
+     "Charles W."
+    ],
+    [
+     "Escobar",
+     "Mauricio A."
+    ],
+    [
+     "Lee",
+     "Yi-Horng"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Alali2011": {
+  "pmid": "21104591",
+  "doi": "10.1055/s-0030-1267977",
+  "pm": {
+   "au": [
+    "Alali JS",
+    "Tander B",
+    "Malleis J",
+    "Klein MD"
+   ],
+   "title": "Factors affecting the outcome in patients with gastroschisis: how important is immediate repair?",
+   "journal": "Eur J Pediatr Surg",
+   "jfull": "European journal of pediatric surgery : official journal of Austrian Association of Pediatric Surgery ... [et al] = Zeitschrift fur Kinderchirurgie",
+   "year": "2011",
+   "vol": "21",
+   "iss": "2",
+   "pg": "99-102",
+   "doi": "10.1055/s-0030-1267977",
+   "types": [
+    "Comparative Study",
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Factors Affecting the Outcome in Patients with Gastroschisis: How Important Is Immediate Repair?",
+   "first": "Alali",
+   "years": [
+    "2010",
+    "2011"
+   ],
+   "journal": "European Journal of Pediatric Surgery",
+   "vol": "21",
+   "pg": "99-102",
+   "authors": [
+    [
+     "Alali",
+     "J. S."
+    ],
+    [
+     "Tander",
+     "B."
+    ],
+    [
+     "Malleis",
+     "J."
+    ],
+    [
+     "Klein",
+     "M. D."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Schmidt2011": {
+  "pmid": "21655747",
+  "doi": "10.1590/s1807-59322011000400007",
+  "pm": {
+   "au": [
+    "Schmidt AF",
+    "Gonçalves A",
+    "Bustorff-Silva JM",
+    "Oliveira Filho AG",
+    "Marba ST",
+    "Sbragia L"
+   ],
+   "title": "Does staged closure have a worse prognosis in gastroschisis?",
+   "journal": "Clinics (Sao Paulo)",
+   "jfull": "Clinics (Sao Paulo, Brazil)",
+   "year": "2011",
+   "vol": "66",
+   "iss": "4",
+   "pg": "563-6",
+   "doi": "10.1590/s1807-59322011000400007",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Does staged closure have a worse prognosis in gastroschisis?",
+   "first": "Schmidt",
+   "years": [
+    "2011"
+   ],
+   "journal": "Clinics",
+   "vol": "66",
+   "pg": "563-566",
+   "authors": [
+    [
+     "Schmidt",
+     "Augusto Frederico"
+    ],
+    [
+     "Gonçalves",
+     "Anderson"
+    ],
+    [
+     "Bustorff-Silva",
+     "Joaquim Murray"
+    ],
+    [
+     "Filho",
+     "Antônio Gonçalves Oliveira"
+    ],
+    [
+     "Marba",
+     "Sérgio Tadeu"
+    ],
+    [
+     "Sbragia",
+     "Lourenço"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Orion2011": {
+  "pmid": "21719056",
+  "doi": "10.1016/j.surg.2011.05.001",
+  "pm": {
+   "au": [
+    "Orion KC",
+    "Krein M",
+    "Liao J",
+    "Shaaban AF",
+    "Pitcher GJ",
+    "Shilyansky J"
+   ],
+   "title": "Outcomes of plastic closure in gastroschisis.",
+   "journal": "Surgery",
+   "jfull": "Surgery",
+   "year": "2011",
+   "vol": "150",
+   "iss": "2",
+   "pg": "177-85",
+   "doi": "10.1016/j.surg.2011.05.001",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Outcomes of plastic closure in gastroschisis",
+   "first": "Orion",
+   "years": [
+    "2011"
+   ],
+   "journal": "Surgery",
+   "vol": "150",
+   "pg": "177-185",
+   "authors": [
+    [
+     "Orion",
+     "Kristine Clodfelter"
+    ],
+    [
+     "Krein",
+     "Michael"
+    ],
+    [
+     "Liao",
+     "Junlin"
+    ],
+    [
+     "Shaaban",
+     "Aimen F."
+    ],
+    [
+     "Pitcher",
+     "Graeme J."
+    ],
+    [
+     "Shilyansky",
+     "Joel"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Manson2012": {
+  "pmid": "22382099",
+  "doi": "10.4103/0189-6725.93296",
+  "pm": {
+   "au": [
+    "Manson J",
+    "Ameh E",
+    "Canvassar N",
+    "Chen T",
+    "den Hoeve AV",
+    "Lever F",
+    "Hesse A",
+    "Millar A",
+    "Emil S",
+    "Ade-Ajayi N"
+   ],
+   "title": "Gastroschisis: a multi-centre comparison of management and outcome.",
+   "journal": "Afr J Paediatr Surg",
+   "jfull": "African journal of paediatric surgery : AJPS",
+   "year": "2012",
+   "vol": "9",
+   "iss": "1",
+   "pg": "17-21",
+   "doi": "10.4103/0189-6725.93296",
+   "types": [
+    "Comparative Study",
+    "Journal Article",
+    "Multicenter Study"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Gastroschisis: A multi-centre comparison of management and outcome",
+   "first": "Ade-Ajayi",
+   "years": [
+    "2012"
+   ],
+   "journal": "African Journal of Paediatric Surgery",
+   "vol": "9",
+   "pg": "17",
+   "authors": [
+    [
+     "Ade-Ajayi",
+     "Niyi"
+    ],
+    [
+     "Manson",
+     "Joanna"
+    ],
+    [
+     "Ameh",
+     "Emmanuel"
+    ],
+    [
+     "Canvassar",
+     "Noel"
+    ],
+    [
+     "Chen",
+     "Tiffany"
+    ],
+    [
+     "den Hoeve",
+     "AVan"
+    ],
+    [
+     "Lever",
+     "F"
+    ],
+    [
+     "Hesse",
+     "Afua"
+    ],
+    [
+     "Millar",
+     "Alastair"
+    ],
+    [
+     "Emil",
+     "Sherif"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Charlesworth2014": {
+  "pmid": "24163195",
+  "doi": "10.1055/s-0033-1357755",
+  "pm": {
+   "au": [
+    "Charlesworth P",
+    "Akinnola I",
+    "Hammerton C",
+    "Praveena P",
+    "Desai A",
+    "Patel S",
+    "Davenport M"
+   ],
+   "title": "Preformed silos versus traditional abdominal wall closure in gastroschisis: 163 infants at a single institution.",
+   "journal": "Eur J Pediatr Surg",
+   "jfull": "European journal of pediatric surgery : official journal of Austrian Association of Pediatric Surgery ... [et al] = Zeitschrift fur Kinderchirurgie",
+   "year": "2014",
+   "vol": "24",
+   "iss": "1",
+   "pg": "88-93",
+   "doi": "10.1055/s-0033-1357755",
+   "types": [
+    "Comparative Study",
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Preformed Silos versus Traditional Abdominal Wall Closure in Gastroschisis: 163 Infants at a Single Institution",
+   "first": "Akinnola",
+   "years": [
+    "2013"
+   ],
+   "journal": "European Journal of Pediatric Surgery",
+   "vol": "24",
+   "pg": "088-093",
+   "authors": [
+    [
+     "Akinnola",
+     "Ibiyinka"
+    ],
+    [
+     "Hammerton",
+     "Charlotte"
+    ],
+    [
+     "Praveena",
+     "Pranithia"
+    ],
+    [
+     "Desai",
+     "Ashish"
+    ],
+    [
+     "Patel",
+     "Shailish"
+    ],
+    [
+     "Davenport",
+     "Mark"
+    ],
+    [
+     "Charlesworth",
+     "Paul"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    false
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Stanger2014": {
+  "pmid": "24851755",
+  "doi": "10.1016/j.jpedsurg.2014.02.066",
+  "pm": {
+   "au": [
+    "Stanger J",
+    "Mohajerani N",
+    "Skarsgard ED",
+    "Canadian Pediatric Surgery Network (CAPSNet)"
+   ],
+   "title": "Practice variation in gastroschisis: factors influencing closure technique.",
+   "journal": "J Pediatr Surg",
+   "jfull": "Journal of pediatric surgery",
+   "year": "2014",
+   "vol": "49",
+   "iss": "5",
+   "pg": "720-3",
+   "doi": "10.1016/j.jpedsurg.2014.02.066",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Practice variation in gastroschisis: Factors influencing closure technique",
+   "first": "Stanger",
+   "years": [
+    "2014"
+   ],
+   "journal": "Journal of Pediatric Surgery",
+   "vol": "49",
+   "pg": "720-723",
+   "authors": [
+    [
+     "Stanger",
+     "Jennifer"
+    ],
+    [
+     "Mohajerani",
+     "Noosheen"
+    ],
+    [
+     "Skarsgard",
+     "Erik D."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Murthy2014": {
+  "pmid": "25092080",
+  "doi": "10.1016/j.jpedsurg.2013.12.020",
+  "pm": {
+   "au": [
+    "Murthy K",
+    "Evans JR",
+    "Bhatia AM",
+    "Rothstein DH",
+    "Wadhawan R",
+    "Zaniletti I",
+    "Rao R",
+    "Thurm C",
+    "Mathur AM",
+    "Piazza AJ",
+    "Stein JE",
+    "Reber KM",
+    "Short BL",
+    "Padula MA",
+    "Durand DJ",
+    "Asselin JM",
+    "Pallotto EK",
+    "Dykes FD"
+   ],
+   "title": "The association of type of surgical closure on length of stay among infants with gastroschisis born≥34 weeks' gestation.",
+   "journal": "J Pediatr Surg",
+   "jfull": "Journal of pediatric surgery",
+   "year": "2014",
+   "vol": "49",
+   "iss": "8",
+   "pg": "1220-5",
+   "doi": "10.1016/j.jpedsurg.2013.12.020",
+   "types": [
+    "Journal Article",
+    "Multicenter Study"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "The association of type of surgical closure on length of stay among infants with gastroschisis born≥34weeks’ gestation",
+   "first": "Murthy",
+   "years": [
+    "2014"
+   ],
+   "journal": "Journal of Pediatric Surgery",
+   "vol": "49",
+   "pg": "1220-1225",
+   "authors": [
+    [
+     "Murthy",
+     "Karna"
+    ],
+    [
+     "Evans",
+     "Jacquelyn R."
+    ],
+    [
+     "Bhatia",
+     "Amina M."
+    ],
+    [
+     "Rothstein",
+     "David H."
+    ],
+    [
+     "Wadhawan",
+     "Rajan"
+    ],
+    [
+     "Zaniletti",
+     "Isabella"
+    ],
+    [
+     "Rao",
+     "Rakesh"
+    ],
+    [
+     "Thurm",
+     "Cary"
+    ],
+    [
+     "Mathur",
+     "Amit M."
+    ],
+    [
+     "Piazza",
+     "Anthony J."
+    ],
+    [
+     "Stein",
+     "James E."
+    ],
+    [
+     "Reber",
+     "Kristina M."
+    ],
+    [
+     "Short",
+     "Billie Lou"
+    ],
+    [
+     "Padula",
+     "Michael A."
+    ],
+    [
+     "Durand",
+     "David J."
+    ],
+    [
+     "Asselin",
+     "Jeanette M."
+    ],
+    [
+     "Pallotto",
+     "Eugenia K."
+    ],
+    [
+     "Dykes",
+     "Francine D."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Dariel2015": {
+  "pmid": "25526605",
+  "doi": "10.1055/s-0034-1395487",
+  "pm": {
+   "au": [
+    "Dariel A",
+    "Poocharoen W",
+    "de Silva N",
+    "Pleasants H",
+    "Gerstle JT"
+   ],
+   "title": "Secondary plastic closure of gastroschisis is associated with a lower incidence of mechanical ventilation.",
+   "journal": "Eur J Pediatr Surg",
+   "jfull": "European journal of pediatric surgery : official journal of Austrian Association of Pediatric Surgery ... [et al] = Zeitschrift fur Kinderchirurgie",
+   "year": "2015",
+   "vol": "25",
+   "iss": "1",
+   "pg": "34-40",
+   "doi": "10.1055/s-0034-1395487",
+   "types": [
+    "Evaluation Study",
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Secondary Plastic Closure of Gastroschisis Is Associated with a Lower Incidence of Mechanical Ventilation",
+   "first": "Poocharoen",
+   "years": [
+    "2014"
+   ],
+   "journal": "European Journal of Pediatric Surgery",
+   "vol": "25",
+   "pg": "34-40",
+   "authors": [
+    [
+     "Poocharoen",
+     "Wannisa"
+    ],
+    [
+     "de Silva",
+     "Nicole"
+    ],
+    [
+     "Pleasants",
+     "Hazel"
+    ],
+    [
+     "Gerstle",
+     "Justin"
+    ],
+    [
+     "Dariel",
+     "Anne"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    false
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Emami2015": {
+  "pmid": "25598103",
+  "doi": "10.1016/j.jpedsurg.2014.10.009",
+  "pm": {
+   "au": [
+    "Emami CN",
+    "Youssef F",
+    "Baird RJ",
+    "Laberge JM",
+    "Skarsgard ED",
+    "Puligandla PS",
+    "Canadian Pediatric Surgery Network (CAPSNet)"
+   ],
+   "title": "A risk-stratified comparison of fascial versus flap closure techniques on the early outcomes of infants with gastroschisis.",
+   "journal": "J Pediatr Surg",
+   "jfull": "Journal of pediatric surgery",
+   "year": "2015",
+   "vol": "50",
+   "iss": "1",
+   "pg": "102-6",
+   "doi": "10.1016/j.jpedsurg.2014.10.009",
+   "types": [
+    "Comparative Study",
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "A risk-stratified comparison of fascial versus flap closure techniques on the early outcomes of infants with gastroschisis",
+   "first": "Emami",
+   "years": [
+    "2015"
+   ],
+   "journal": "Journal of Pediatric Surgery",
+   "vol": "50",
+   "pg": "102-106",
+   "authors": [
+    [
+     "Emami",
+     "Claudia N."
+    ],
+    [
+     "Youssef",
+     "Fouad"
+    ],
+    [
+     "Baird",
+     "Robert J."
+    ],
+    [
+     "Laberge",
+     "Jean-Martin"
+    ],
+    [
+     "Skarsgard",
+     "Erik D."
+    ],
+    [
+     "Puligandla",
+     "Pramod S."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Dore2016": {
+  "pmid": "28139102",
+  "doi": "",
+  "pm": {
+   "au": [
+    "Dore Reyes M",
+    "Triana Junco P",
+    "Barrena Delfa S",
+    "Encinas JL",
+    "Romo Muñoz M",
+    "Vilanova Sánchez A",
+    "Chocarro Amatriain G",
+    "Hernández Oliveros F",
+    "Martínez Martínez L",
+    "López-Santamaría M"
+   ],
+   "title": "[Primary versus secondary closure: ventilatory and nutritional differences in patients with gastrosquisis].",
+   "journal": "Cir Pediatr",
+   "jfull": "Cirugia pediatrica : organo oficial de la Sociedad Espanola de Cirugia Pediatrica",
+   "year": "2016",
+   "vol": "29",
+   "iss": "2",
+   "pg": "49-53",
+   "doi": null,
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "check": [],
+  "crossref": false
+ },
+ "Bruzoni2017": {
+  "pmid": "28279777",
+  "doi": "10.1016/j.jamcollsurg.2017.02.014",
+  "pm": {
+   "au": [
+    "Bruzoni M",
+    "Jaramillo JD",
+    "Dunlap JL",
+    "Abrajano C",
+    "Stack SW",
+    "Hintz SR",
+    "Hernandez-Boussard T",
+    "Dutta S"
+   ],
+   "title": "Sutureless vs Sutured Gastroschisis Closure: A Prospective Randomized Controlled Trial.",
+   "journal": "J Am Coll Surg",
+   "jfull": "Journal of the American College of Surgeons",
+   "year": "2017",
+   "vol": "224",
+   "iss": "6",
+   "pg": "1091-1096.e1",
+   "doi": "10.1016/j.jamcollsurg.2017.02.014",
+   "types": [
+    "Comparative Study",
+    "Journal Article",
+    "Randomized Controlled Trial"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Sutureless vs Sutured Gastroschisis Closure: A Prospective Randomized Controlled Trial",
+   "first": "Bruzoni",
+   "years": [
+    "2017"
+   ],
+   "journal": "Journal of the American College of Surgeons",
+   "vol": "224",
+   "pg": "1091-1096e1",
+   "authors": [
+    [
+     "Bruzoni",
+     "Matias"
+    ],
+    [
+     "Jaramillo",
+     "Joshua D."
+    ],
+    [
+     "Dunlap",
+     "Jonathan L."
+    ],
+    [
+     "Abrajano",
+     "Claire"
+    ],
+    [
+     "Stack",
+     "Shobha W."
+    ],
+    [
+     "Hintz",
+     "Susan R."
+    ],
+    [
+     "Hernandez-Boussard",
+     "Tina"
+    ],
+    [
+     "Dutta",
+     "Sanjeev"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Gurien2017": {
+  "pmid": "28408077",
+  "doi": "10.1016/j.jpedsurg.2017.02.008",
+  "pm": {
+   "au": [
+    "Gurien LA",
+    "Dassinger MS",
+    "Burford JM",
+    "Saylors ME",
+    "Smith SD"
+   ],
+   "title": "Does timing of gastroschisis repair matter? A comparison using the ACS NSQIP pediatric database.",
+   "journal": "J Pediatr Surg",
+   "jfull": "Journal of pediatric surgery",
+   "year": "2017",
+   "vol": "52",
+   "iss": "11",
+   "pg": "1751-1754",
+   "doi": "10.1016/j.jpedsurg.2017.02.008",
+   "types": [
+    "Comparative Study",
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Does timing of gastroschisis repair matter? A comparison using the ACS NSQIP pediatric database",
+   "first": "Gurien",
+   "years": [
+    "2017"
+   ],
+   "journal": "Journal of Pediatric Surgery",
+   "vol": "52",
+   "pg": "1751-1754",
+   "authors": [
+    [
+     "Gurien",
+     "Lori A."
+    ],
+    [
+     "Dassinger",
+     "Melvin S."
+    ],
+    [
+     "Burford",
+     "Jeffrey M."
+    ],
+    [
+     "Saylors",
+     "Marie E."
+    ],
+    [
+     "Smith",
+     "Samuel D."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Gonzalez2018": {
+  "pmid": "28483165",
+  "doi": "10.1016/j.jpedsurg.2017.04.012",
+  "pm": {
+   "au": [
+    "Gonzalez DO",
+    "Cooper JN",
+    "St Peter SD",
+    "Minneci PC",
+    "Deans KJ"
+   ],
+   "title": "Variability in outcomes after gastroschisis closure across U.S. children's hospitals.",
+   "journal": "J Pediatr Surg",
+   "jfull": "Journal of pediatric surgery",
+   "year": "2018",
+   "vol": "53",
+   "iss": "3",
+   "pg": "513-520",
+   "doi": "10.1016/j.jpedsurg.2017.04.012",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Variability in outcomes after gastroschisis closure across U.S. children's hospitals",
+   "first": "Gonzalez",
+   "years": [
+    "2018"
+   ],
+   "journal": "Journal of Pediatric Surgery",
+   "vol": "53",
+   "pg": "513-520",
+   "authors": [
+    [
+     "Gonzalez",
+     "Dani O."
+    ],
+    [
+     "Cooper",
+     "Jennifer N."
+    ],
+    [
+     "St. Peter",
+     "Shawn D."
+    ],
+    [
+     "Minneci",
+     "Peter C."
+    ],
+    [
+     "Deans",
+     "Katherine J."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Poola2019": {
+  "pmid": "29458229",
+  "doi": "10.1055/s-0038-1627459",
+  "pm": {
+   "au": [
+    "Poola AS",
+    "Aguayo P",
+    "Fraser JD",
+    "Hendrickson RJ",
+    "Weaver KL",
+    "Gonzalez KW",
+    "St Peter SD"
+   ],
+   "title": "Primary Closure versus Bedside Silo and Delayed Closure for Gastroschisis: A Truncated Prospective Randomized Trial.",
+   "journal": "Eur J Pediatr Surg",
+   "jfull": "European journal of pediatric surgery : official journal of Austrian Association of Pediatric Surgery ... [et al] = Zeitschrift fur Kinderchirurgie",
+   "year": "2019",
+   "vol": "29",
+   "iss": "2",
+   "pg": "203-208",
+   "doi": "10.1055/s-0038-1627459",
+   "types": [
+    "Comparative Study",
+    "Journal Article",
+    "Randomized Controlled Trial"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Primary Closure versus Bedside Silo and Delayed Closure for Gastroschisis: A Truncated Prospective Randomized Trial",
+   "first": "Poola",
+   "years": [
+    "2018",
+    "2019"
+   ],
+   "journal": "European Journal of Pediatric Surgery",
+   "vol": "29",
+   "pg": "203-208",
+   "authors": [
+    [
+     "Poola",
+     "Ashwini"
+    ],
+    [
+     "Aguayo",
+     "Pablo"
+    ],
+    [
+     "Fraser",
+     "Jason"
+    ],
+    [
+     "Hendrickson",
+     "Richard"
+    ],
+    [
+     "Weaver",
+     "Katrina"
+    ],
+    [
+     "Gonzalez",
+     "Katherine"
+    ],
+    [
+     "St Peter",
+     "Shawn"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Witt2019": {
+  "pmid": "30325977",
+  "doi": "10.1001/jamasurg.2018.3216",
+  "pm": {
+   "au": [
+    "Witt RG",
+    "Zobel M",
+    "Padilla B",
+    "Lee H",
+    "MacKenzie TC",
+    "Vu L"
+   ],
+   "title": "Evaluation of Clinical Outcomes of Sutureless vs Sutured Closure Techniques in Gastroschisis Repair.",
+   "journal": "JAMA Surg",
+   "jfull": "JAMA surgery",
+   "year": "2019",
+   "vol": "154",
+   "iss": "1",
+   "pg": "33-39",
+   "doi": "10.1001/jamasurg.2018.3216",
+   "types": [
+    "Comparative Study",
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Evaluation of Clinical Outcomes of Sutureless vs Sutured Closure Techniques in Gastroschisis Repair",
+   "first": "Witt",
+   "years": [
+    "2019"
+   ],
+   "journal": "JAMA Surgery",
+   "vol": "154",
+   "pg": "33",
+   "authors": [
+    [
+     "Witt",
+     "Russell G."
+    ],
+    [
+     "Zobel",
+     "Michael"
+    ],
+    [
+     "Padilla",
+     "Benjamin"
+    ],
+    [
+     "Lee",
+     "Hanmin"
+    ],
+    [
+     "MacKenzie",
+     "Tippi C."
+    ],
+    [
+     "Vu",
+     "Lan"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Grabski2019": {
+  "pmid": "30692617",
+  "doi": "10.1038/s41372-019-0321-1",
+  "pm": {
+   "au": [
+    "Grabski DF",
+    "Hu Y",
+    "Vavolizza RD",
+    "Rasmussen SK",
+    "Swanson JR",
+    "McGahren ED",
+    "Gander JW"
+   ],
+   "title": "Sutureless closure: a versatile treatment for the diverse presentations of gastroschisis.",
+   "journal": "J Perinatol",
+   "jfull": "Journal of perinatology : official journal of the California Perinatal Association",
+   "year": "2019",
+   "vol": "39",
+   "iss": "5",
+   "pg": "666-672",
+   "doi": "10.1038/s41372-019-0321-1",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Sutureless closure: a versatile treatment for the diverse presentations of gastroschisis",
+   "first": "Grabski",
+   "years": [
+    "2019"
+   ],
+   "journal": "Journal of Perinatology",
+   "vol": "39",
+   "pg": "666-672",
+   "authors": [
+    [
+     "Grabski",
+     "David F."
+    ],
+    [
+     "Hu",
+     "Yinin"
+    ],
+    [
+     "Vavolizza",
+     "Rick D."
+    ],
+    [
+     "Rasmussen",
+     "Sara K."
+    ],
+    [
+     "Swanson",
+     "Jonathan R."
+    ],
+    [
+     "McGahren",
+     "Eugene D."
+    ],
+    [
+     "Gander",
+     "Jeffrey W."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Hawkins2020": {
+  "pmid": "31472924",
+  "doi": "10.1016/j.jpedsurg.2019.08.002",
+  "pm": {
+   "au": [
+    "Hawkins RB",
+    "Raymond SL",
+    "St Peter SD",
+    "Downard CD",
+    "Qureshi FG",
+    "Renaud E",
+    "Danielson PD",
+    "Islam S"
+   ],
+   "title": "Immediate versus silo closure for gastroschisis: Results of a large multicenter study.",
+   "journal": "J Pediatr Surg",
+   "jfull": "Journal of pediatric surgery",
+   "year": "2020",
+   "vol": "55",
+   "iss": "7",
+   "pg": "1280-1285",
+   "doi": "10.1016/j.jpedsurg.2019.08.002",
+   "types": [
+    "Comparative Study",
+    "Journal Article",
+    "Multicenter Study",
+    "Observational Study"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Immediate versus silo closure for gastroschisis: Results of a large multicenter study",
+   "first": "Hawkins",
+   "years": [
+    "2020"
+   ],
+   "journal": "Journal of Pediatric Surgery",
+   "vol": "55",
+   "pg": "1280-1285",
+   "authors": [
+    [
+     "Hawkins",
+     "Russell B."
+    ],
+    [
+     "Raymond",
+     "Steven L."
+    ],
+    [
+     "St. Peter",
+     "Shawn D."
+    ],
+    [
+     "Downard",
+     "Cynthia D."
+    ],
+    [
+     "Qureshi",
+     "Faisal G."
+    ],
+    [
+     "Renaud",
+     "Elizabeth"
+    ],
+    [
+     "Danielson",
+     "Paul D."
+    ],
+    [
+     "Islam",
+     "Saleem"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Fraser2020": {
+  "pmid": "32151403",
+  "doi": "10.1016/j.jpedsurg.2020.02.017",
+  "pm": {
+   "au": [
+    "Fraser JD",
+    "Deans KJ",
+    "Fallat ME",
+    "Helmrath MA",
+    "Kabre R",
+    "Leys CM",
+    "Burns RC",
+    "Corkum K",
+    "Dillon PA",
+    "Downard CD",
+    "Gadepalli SK",
+    "Grabowski JE",
+    "Hernandez E",
+    "Hirschl RB",
+    "Johnson KN",
+    "Kohler JE",
+    "Landman MP",
+    "Landisch RM",
+    "Lawrence AE",
+    "Mak GZ",
+    "Minneci PC",
+    "Rymeski B",
+    "Sato TT",
+    "Scannell M",
+    "Slater BJ",
+    "Wilkinson KH",
+    "Wright TN",
+    "St Peter SD",
+    "Midwest Pediatric Surgery Consortium"
+   ],
+   "title": "Sutureless vs sutured abdominal wall closure for gastroschisis: Operative characteristics and early outcomes from the Midwest Pediatric Surgery Consortium.",
+   "journal": "J Pediatr Surg",
+   "jfull": "Journal of pediatric surgery",
+   "year": "2020",
+   "vol": "55",
+   "iss": "11",
+   "pg": "2284-2288",
+   "doi": "10.1016/j.jpedsurg.2020.02.017",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Sutureless vs sutured abdominal wall closure for gastroschisis: Operative characteristics and early outcomes from the Midwest Pediatric Surgery Consortium",
+   "first": "Fraser",
+   "years": [
+    "2020"
+   ],
+   "journal": "Journal of Pediatric Surgery",
+   "vol": "55",
+   "pg": "2284-2288",
+   "authors": [
+    [
+     "Fraser",
+     "Jason D."
+    ],
+    [
+     "Deans",
+     "Katherine J"
+    ],
+    [
+     "Fallat",
+     "Mary E"
+    ],
+    [
+     "Helmrath",
+     "Michael A"
+    ],
+    [
+     "Kabre",
+     "Rashmi"
+    ],
+    [
+     "Leys",
+     "Charles M"
+    ],
+    [
+     "Burns",
+     "R Cartland"
+    ],
+    [
+     "Corkum",
+     "Kristine"
+    ],
+    [
+     "Dillon",
+     "Patrick A."
+    ],
+    [
+     "Downard",
+     "Cynthia D."
+    ],
+    [
+     "Gadepalli",
+     "Samir K."
+    ],
+    [
+     "Grabowski",
+     "Julia E."
+    ],
+    [
+     "Hernandez",
+     "Edward"
+    ],
+    [
+     "Hirschl",
+     "Ronald B."
+    ],
+    [
+     "Johnson",
+     "Kevin N."
+    ],
+    [
+     "Kohler",
+     "Jonathan E."
+    ],
+    [
+     "Landman",
+     "Matthew P."
+    ],
+    [
+     "Landisch",
+     "Rachel M."
+    ],
+    [
+     "Lawrence",
+     "Amy E."
+    ],
+    [
+     "Mak",
+     "Grace Z."
+    ],
+    [
+     "Minneci",
+     "Peter C."
+    ],
+    [
+     "Rymeski",
+     "Beth"
+    ],
+    [
+     "Sato",
+     "Thomas T."
+    ],
+    [
+     "Scannell",
+     "Madeline"
+    ],
+    [
+     "Slater",
+     "Bethany J."
+    ],
+    [
+     "Wilkinson",
+     "Kathryn H"
+    ],
+    [
+     "Wright",
+     "Tiffany N"
+    ],
+    [
+     "St. Peter",
+     "Shawn D."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Wong2020": {
+  "pmid": "32199604",
+  "doi": "10.1016/j.amjsurg.2020.03.003",
+  "pm": {
+   "au": [
+    "Wong M",
+    "Oron AP",
+    "Faino A",
+    "Stanford S",
+    "Stevens J",
+    "Crowell CS",
+    "Javid PJ"
+   ],
+   "title": "Variation in hospital costs for gastroschisis closure techniques.",
+   "journal": "Am J Surg",
+   "jfull": "American journal of surgery",
+   "year": "2020",
+   "vol": "219",
+   "iss": "5",
+   "pg": "764-768",
+   "doi": "10.1016/j.amjsurg.2020.03.003",
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Variation in hospital costs for gastroschisis closure techniques",
+   "first": "Wong",
+   "years": [
+    "2020"
+   ],
+   "journal": "The American Journal of Surgery",
+   "vol": "219",
+   "pg": "764-768",
+   "authors": [
+    [
+     "Wong",
+     "Melissa"
+    ],
+    [
+     "Oron",
+     "Assaf P."
+    ],
+    [
+     "Faino",
+     "Anna"
+    ],
+    [
+     "Stanford",
+     "Susan"
+    ],
+    [
+     "Stevens",
+     "Jennifer"
+    ],
+    [
+     "Crowell",
+     "Claudia S."
+    ],
+    [
+     "Javid",
+     "Patrick J."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Joharifard2022": {
+  "pmid": "34654548",
+  "doi": "10.1016/j.jpedsurg.2021.09.022",
+  "pm": {
+   "au": [
+    "Joharifard S",
+    "Trudeau MO",
+    "Miyata S",
+    "Malo J",
+    "Bouchard S",
+    "Beaunoyer M",
+    "Brocks R",
+    "Lemoine C",
+    "Villeneuve A",
+    "Canadian Pediatric Surgery Network (CAPSNet)"
+   ],
+   "title": "Implementing a standardized gastroschisis protocol significantly increases the rate of primary sutureless closure without compromising closure success or early clinical outcomes.",
+   "journal": "J Pediatr Surg",
+   "jfull": "Journal of pediatric surgery",
+   "year": "2022",
+   "vol": "57",
+   "iss": "1",
+   "pg": "12-17",
+   "doi": "10.1016/j.jpedsurg.2021.09.022",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Implementing a standardized gastroschisis protocol significantly increases the rate of primary sutureless closure without compromising closure success or early clinical outcomes",
+   "first": "Joharifard",
+   "years": [
+    "2022"
+   ],
+   "journal": "Journal of Pediatric Surgery",
+   "vol": "57",
+   "pg": "12-17",
+   "authors": [
+    [
+     "Joharifard",
+     "Shahrzad"
+    ],
+    [
+     "Trudeau",
+     "Maeve O'Neill"
+    ],
+    [
+     "Miyata",
+     "Shin"
+    ],
+    [
+     "Malo",
+     "Josianne"
+    ],
+    [
+     "Bouchard",
+     "Sarah"
+    ],
+    [
+     "Beaunoyer",
+     "Mona"
+    ],
+    [
+     "Brocks",
+     "Rebecca"
+    ],
+    [
+     "Lemoine",
+     "Caroline"
+    ],
+    [
+     "Villeneuve",
+     "Andréanne"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Fraser2022": {
+  "pmid": "35450699",
+  "doi": "10.1016/j.jpedsurg.2022.03.019",
+  "pm": {
+   "au": [
+    "Fraser JA",
+    "Deans KJ",
+    "Fallat ME",
+    "Helmrath M",
+    "Kabre R",
+    "Leys CM",
+    "Markel TA",
+    "Dillon PA",
+    "Downard C",
+    "Wright TN",
+    "Gadepalli SK",
+    "Grabowski JE",
+    "Hirschl R",
+    "Johnson KN",
+    "Kohler JE",
+    "Landman MP",
+    "Mak GZ",
+    "Minneci PC",
+    "Rymeski B",
+    "Sato TT",
+    "Slater BJ",
+    "Peter SDS",
+    "Fraser JD",
+    "Midwest Pediatric Surgery Consortium"
+   ],
+   "title": "Evaluating the risk of peri-umbilical hernia after sutured or sutureless gastroschisis closure.",
+   "journal": "J Pediatr Surg",
+   "jfull": "Journal of pediatric surgery",
+   "year": "2022",
+   "vol": "57",
+   "iss": "12",
+   "pg": "786-791",
+   "doi": "10.1016/j.jpedsurg.2022.03.019",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Evaluating the risk of peri-umbilical hernia after sutured or sutureless gastroschisis closure",
+   "first": "Fraser",
+   "years": [
+    "2022"
+   ],
+   "journal": "Journal of Pediatric Surgery",
+   "vol": "57",
+   "pg": "786-791",
+   "authors": [
+    [
+     "Fraser",
+     "James A."
+    ],
+    [
+     "Deans",
+     "Katherine J."
+    ],
+    [
+     "Fallat",
+     "Mary E."
+    ],
+    [
+     "Helmrath",
+     "Michael"
+    ],
+    [
+     "Kabre",
+     "Rashmi"
+    ],
+    [
+     "Leys",
+     "Charles M."
+    ],
+    [
+     "Markel",
+     "Troy A."
+    ],
+    [
+     "Dillon",
+     "Patrick A."
+    ],
+    [
+     "Downard",
+     "Cynthia"
+    ],
+    [
+     "Wright",
+     "Tiffany N."
+    ],
+    [
+     "Gadepalli",
+     "Samir K."
+    ],
+    [
+     "Grabowski",
+     "Julia E."
+    ],
+    [
+     "Hirschl",
+     "Ronald"
+    ],
+    [
+     "Johnson",
+     "Kevin N."
+    ],
+    [
+     "Kohler",
+     "Jonathan E."
+    ],
+    [
+     "Landman",
+     "Matthew P."
+    ],
+    [
+     "Mak",
+     "Grace Z."
+    ],
+    [
+     "Minneci",
+     "Peter C."
+    ],
+    [
+     "Rymeski",
+     "Beth"
+    ],
+    [
+     "Sato",
+     "Thomas T."
+    ],
+    [
+     "Slater",
+     "Bethany J."
+    ],
+    [
+     "Peter",
+     "Shawn D. St"
+    ],
+    [
+     "Fraser",
+     "Jason D."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Williamson2022": {
+  "pmid": "35549512",
+  "doi": "10.1177/00031348221101511",
+  "pm": {
+   "au": [
+    "Williamson CG",
+    "Ng A",
+    "Richardson S",
+    "Li E",
+    "Benharash P",
+    "DeUgarte DA",
+    "Wagner JP"
+   ],
+   "title": "Hospital Variation in Surgical Technique for Repair of Uncomplicated Gastroschisis.",
+   "journal": "Am Surg",
+   "jfull": "The American surgeon",
+   "year": "2022",
+   "vol": "88",
+   "iss": "10",
+   "pg": "2480-2485",
+   "doi": "10.1177/00031348221101511",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Hospital Variation in Surgical Technique for Repair of Uncomplicated Gastroschisis",
+   "first": "Williamson",
+   "years": [
+    "2022"
+   ],
+   "journal": "The American Surgeon",
+   "vol": "88",
+   "pg": "2480-2485",
+   "authors": [
+    [
+     "Williamson",
+     "Catherine G."
+    ],
+    [
+     "Ng",
+     "Ayesha"
+    ],
+    [
+     "Richardson",
+     "Shannon"
+    ],
+    [
+     "Li",
+     "Erica"
+    ],
+    [
+     "Benharash",
+     "Peyman"
+    ],
+    [
+     "DeUgarte",
+     "Daniel A."
+    ],
+    [
+     "Wagner",
+     "Justin P."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Barry2023": {
+  "pmid": "36720245",
+  "doi": "10.1055/s-0043-1761921",
+  "pm": {
+   "au": [
+    "Barry M",
+    "Gozali A",
+    "Vu L"
+   ],
+   "title": "Impact of Social Vulnerability on Long-Term Growth Outcomes in Sutureless Versus Sutured Repair of Gastroschisis.",
+   "journal": "Eur J Pediatr Surg",
+   "jfull": "European journal of pediatric surgery : official journal of Austrian Association of Pediatric Surgery ... [et al] = Zeitschrift fur Kinderchirurgie",
+   "year": "2023",
+   "vol": "33",
+   "iss": "6",
+   "pg": "477-484",
+   "doi": "10.1055/s-0043-1761921",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Impact of Social Vulnerability on Long-Term Growth Outcomes in Sutureless Versus Sutured Repair of Gastroschisis",
+   "first": "Barry",
+   "years": [
+    "2023"
+   ],
+   "journal": "European Journal of Pediatric Surgery",
+   "vol": "33",
+   "pg": "477-484",
+   "authors": [
+    [
+     "Barry",
+     "Mark"
+    ],
+    [
+     "Gozali",
+     "Aileen"
+    ],
+    [
+     "Vu",
+     "Lan"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Sosnowska2023": {
+  "pmid": "36808050",
+  "doi": "10.5604/01.3001.0016.2122",
+  "pm": {
+   "au": [
+    "Sosnowska-Sienkiewicz P",
+    "Bućko E",
+    "Skinder D",
+    "Mańkowski P"
+   ],
+   "title": "Surgical management of gastroschisis with the use of primary and staged closure based on the department&apos;s 20-year experience.",
+   "journal": "Pol Przegl Chir",
+   "jfull": "Polski przeglad chirurgiczny",
+   "year": "2023",
+   "vol": "95",
+   "iss": "4",
+   "pg": "1-5",
+   "doi": "10.5604/01.3001.0016.2122",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Surgical management of gastroschisis with the use of primary and staged closure on the basis of the department’s 20 years of experience",
+   "first": "Sosnowska-Sienkiewicz",
+   "years": [
+    "2023"
+   ],
+   "journal": "Polish Journal of Surgery",
+   "vol": "96",
+   "pg": "1-7",
+   "authors": [
+    [
+     "Sosnowska-Sienkiewicz",
+     "Patrycja"
+    ],
+    [
+     "Bućko",
+     "Ewa"
+    ],
+    [
+     "Skinder",
+     "Dominika"
+    ],
+    [
+     "Mańkowski",
+     "Przemysław"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    0.94
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Chantakhow2025": {
+  "pmid": "39775884",
+  "doi": "10.1007/s00383-024-05940-5",
+  "pm": {
+   "au": [
+    "Chantakhow S",
+    "Thaivutinukul P",
+    "Tepmalai K",
+    "Intatong C",
+    "Khorana J"
+   ],
+   "title": "The outcomes of treatment between primary closure and staged closure in gastroschisis in the pre and post era of the bedside wound retractor silo placement technique.",
+   "journal": "Pediatr Surg Int",
+   "jfull": "Pediatric surgery international",
+   "year": "2025",
+   "vol": "41",
+   "iss": "1",
+   "pg": "59",
+   "doi": "10.1007/s00383-024-05940-5",
+   "types": [
+    "Journal Article",
+    "Comparative Study"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "The outcomes of treatment between primary closure and staged closure in gastroschisis in the pre and post era of the bedside wound retractor silo placement technique",
+   "first": "Chantakhow",
+   "years": [
+    "2025"
+   ],
+   "journal": "Pediatric Surgery International",
+   "vol": "41",
+   "pg": "59",
+   "authors": [
+    [
+     "Chantakhow",
+     "Sireekarn"
+    ],
+    [
+     "Thaivutinukul",
+     "Pattamaporn"
+    ],
+    [
+     "Tepmalai",
+     "Kanokkan"
+    ],
+    [
+     "Intatong",
+     "Chutjongkol"
+    ],
+    [
+     "Khorana",
+     "Jiraporn"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Avila2025": {
+  "pmid": "39812599",
+  "doi": "10.54847/cp.2025.01.10",
+  "pm": {
+   "au": [
+    "Ávila Hernández ET",
+    "Durán Castillo C",
+    "Meza Nava CD",
+    "Vargas Mancilla J",
+    "Montes Rodríguez MI",
+    "Patricia González A",
+    "Paque Bautista C",
+    "Sosa Bustamante GP"
+   ],
+   "title": "Outcomes of simple gastroschisis surgical treatment in a highly specialized hospital.",
+   "journal": "Cir Pediatr",
+   "jfull": "Cirugia pediatrica : organo oficial de la Sociedad Espanola de Cirugia Pediatrica",
+   "year": "2025",
+   "vol": "38",
+   "iss": "1",
+   "pg": "13-18",
+   "doi": "10.54847/cp.2025.01.10",
+   "types": [
+    "Journal Article",
+    "Observational Study"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Outcomes of simple gastroschisis surgical treatment in a highly specialized hospital",
+   "first": "Ávila Hernández",
+   "years": [
+    "2025"
+   ],
+   "journal": "Cirugía Pediátrica",
+   "vol": "38",
+   "pg": "13-18",
+   "authors": [
+    [
+     "Ávila Hernández",
+     "ET"
+    ],
+    [
+     "Durán Castillo",
+     "C"
+    ],
+    [
+     "Meza Nava",
+     "CD"
+    ],
+    [
+     "Vargas Mancilla",
+     "J"
+    ],
+    [
+     "Montes Rodríguez",
+     "MI"
+    ],
+    [
+     "Patricia González",
+     "A"
+    ],
+    [
+     "Paque Bautista",
+     "C"
+    ],
+    [
+     "Sosa Bustamante",
+     "GP"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Anand2025": {
+  "pmid": "41186616",
+  "doi": "10.1007/s00383-025-06221-5",
+  "pm": {
+   "au": [
+    "Anand A",
+    "Masna AM",
+    "Kulkarni A",
+    "Saeed A",
+    "Mukhtar Z",
+    "Sinha CK"
+   ],
+   "title": "Maternal risk factors and closure techniques in gastroschisis: a 16-year retrospective review from a UK tertiary centre.",
+   "journal": "Pediatr Surg Int",
+   "jfull": "Pediatric surgery international",
+   "year": "2025",
+   "vol": "42",
+   "iss": "1",
+   "pg": "2",
+   "doi": "10.1007/s00383-025-06221-5",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Maternal risk factors and closure techniques in gastroschisis: a 16-year retrospective review from a UK tertiary centre",
+   "first": "Anand",
+   "years": [
+    "2025"
+   ],
+   "journal": "Pediatric Surgery International",
+   "vol": "42",
+   "pg": "2",
+   "authors": [
+    [
+     "Anand",
+     "A."
+    ],
+    [
+     "Masna",
+     "A. M."
+    ],
+    [
+     "Kulkarni",
+     "A."
+    ],
+    [
+     "Saeed",
+     "A."
+    ],
+    [
+     "Mukhtar",
+     "Z."
+    ],
+    [
+     "Sinha",
+     "C. K."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "DeUgarte2020": {
+  "pmid": "31704046",
+  "doi": "10.1016/j.jpedsurg.2019.09.048",
+  "pm": {
+   "au": [
+    "DeUgarte DA",
+    "Calkins KL",
+    "Guner Y",
+    "Kim J",
+    "Kling K",
+    "Kramer K",
+    "Lee H",
+    "Lusk L",
+    "Saadai P",
+    "Uy C",
+    "Rottkamp C",
+    "University of California Fetal Consortium"
+   ],
+   "title": "Adherence to and outcomes of a University-Consortium gastroschisis pathway.",
+   "journal": "J Pediatr Surg",
+   "jfull": "Journal of pediatric surgery",
+   "year": "2020",
+   "vol": "55",
+   "iss": "1",
+   "pg": "45-48",
+   "doi": "10.1016/j.jpedsurg.2019.09.048",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Adherence to and outcomes of a University-Consortium gastroschisis pathway",
+   "first": "DeUgarte",
+   "years": [
+    "2020"
+   ],
+   "journal": "Journal of Pediatric Surgery",
+   "vol": "55",
+   "pg": "45-48",
+   "authors": [
+    [
+     "DeUgarte",
+     "Daniel A."
+    ],
+    [
+     "Calkins",
+     "Kara L."
+    ],
+    [
+     "Guner",
+     "Yigit"
+    ],
+    [
+     "Kim",
+     "Jae"
+    ],
+    [
+     "Kling",
+     "Karen"
+    ],
+    [
+     "Kramer",
+     "Katelin"
+    ],
+    [
+     "Lee",
+     "Hanmin"
+    ],
+    [
+     "Lusk",
+     "Leslie"
+    ],
+    [
+     "Saadai",
+     "Payam"
+    ],
+    [
+     "Uy",
+     "Cherry"
+    ],
+    [
+     "Rottkamp",
+     "Catherine"
+    ],
+    [
+     "Anderson",
+     "Jamie"
+    ],
+    [
+     "Blanton",
+     "Aubrey"
+    ],
+    [
+     "Boe",
+     "Nina"
+    ],
+    [
+     "Brown",
+     "Erin"
+    ],
+    [
+     "Choy",
+     "Michael"
+    ],
+    [
+     "Dougherty",
+     "Raymond"
+    ],
+    [
+     "Farmer",
+     "Diana"
+    ],
+    [
+     "Field",
+     "Nancy"
+    ],
+    [
+     "Galganski",
+     "Laura"
+    ],
+    [
+     "Herman",
+     "Hedriana"
+    ],
+    [
+     "Hirose",
+     "Shinjiro"
+    ],
+    [
+     "James",
+     "Gina"
+    ],
+    [
+     "Love",
+     "Elyse"
+    ],
+    [
+     "McGahan",
+     "John"
+    ],
+    [
+     "McLennan",
+     "Amelia"
+    ],
+    [
+     "Melendres",
+     "Giselle"
+    ],
+    [
+     "Poulain",
+     "Francis"
+    ],
+    [
+     "Powne",
+     "Amy"
+    ],
+    [
+     "Raff",
+     "Gary"
+    ],
+    [
+     "Morris",
+     "Laila Rhee"
+    ],
+    [
+     "Rottkamp",
+     "Catherine"
+    ],
+    [
+     "Saadai",
+     "Payam"
+    ],
+    [
+     "Schrimmer",
+     "David"
+    ],
+    [
+     "Sekhohn",
+     "Simran"
+    ],
+    [
+     "Sunderji",
+     "Sherzana"
+    ],
+    [
+     "Tache",
+     "Veronique"
+    ],
+    [
+     "Vanover",
+     "Melissa"
+    ],
+    [
+     "Yeh",
+     "Jay"
+    ],
+    [
+     "Allaf",
+     "M Baraa"
+    ],
+    [
+     "Bacca",
+     "Katie"
+    ],
+    [
+     "Blumenthal",
+     "Elizabeth"
+    ],
+    [
+     "Bruce",
+     "Kari"
+    ],
+    [
+     "Carroll",
+     "Lisa"
+    ],
+    [
+     "Day",
+     "Robert"
+    ],
+    [
+     "Duffy",
+     "Jennifer"
+    ],
+    [
+     "Gibbs",
+     "David"
+    ],
+    [
+     "Guner",
+     "Yigit"
+    ],
+    [
+     "Hameed",
+     "Afshan"
+    ],
+    [
+     "Hatfield",
+     "Tamara"
+    ],
+    [
+     "Iacob",
+     "Alexandra"
+    ],
+    [
+     "Jolley",
+     "Jennifer"
+    ],
+    [
+     "Kabeer",
+     "Mustafa"
+    ],
+    [
+     "Kiciman",
+     "Nafiz"
+    ],
+    [
+     "Lee",
+     "Nancy"
+    ],
+    [
+     "Major",
+     "Carol"
+    ],
+    [
+     "Makhoul",
+     "Joshua"
+    ],
+    [
+     "Nicolau",
+     "Yona"
+    ],
+    [
+     "Patberg",
+     "Elizabeth"
+    ],
+    [
+     "Penfield",
+     "Christina"
+    ],
+    [
+     "Porto",
+     "Manuel"
+    ],
+    [
+     "Rumney",
+     "Pamela"
+    ],
+    [
+     "Simon",
+     "Valeria"
+    ],
+    [
+     "Spiers",
+     "Lizette"
+    ],
+    [
+     "Uy",
+     "Cherry"
+    ],
+    [
+     "Westermann",
+     "Melissa"
+    ],
+    [
+     "Yu",
+     "Peter"
+    ],
+    [
+     "Calkins",
+     "Kara"
+    ],
+    [
+     "Chung",
+     "Judith"
+    ],
+    [
+     "Datkhaeva",
+     "Ilina"
+    ],
+    [
+     "DeUgarte",
+     "Daniel"
+    ],
+    [
+     "Devaskar",
+     "Uday"
+    ],
+    [
+     "Deville",
+     "Jaime"
+    ],
+    [
+     "Gutkin",
+     "Rachel"
+    ],
+    [
+     "Janzen",
+     "Carla"
+    ],
+    [
+     "Jen",
+     "Howard"
+    ],
+    [
+     "Kahn",
+     "Daniel"
+    ],
+    [
+     "Kallapur",
+     "Suhas"
+    ],
+    [
+     "Lee",
+     "Steven"
+    ],
+    [
+     "Lerman",
+     "Steven"
+    ],
+    [
+     "Maykin",
+     "Melanie"
+    ],
+    [
+     "Murphy",
+     "Aisling"
+    ],
+    [
+     "Nguyen",
+     "Tina"
+    ],
+    [
+     "Niklas",
+     "Victoria"
+    ],
+    [
+     "Rao",
+     "Rashmi"
+    ],
+    [
+     "Satou",
+     "Gary"
+    ],
+    [
+     "Scibetta",
+     "Emily"
+    ],
+    [
+     "Sklansky",
+     "Mark"
+    ],
+    [
+     "Stark",
+     "Rebecca"
+    ],
+    [
+     "Strobel",
+     "Katie"
+    ],
+    [
+     "Sturm",
+     "Renea"
+    ],
+    [
+     "Tabsh",
+     "Khalil"
+    ],
+    [
+     "Yalda",
+     "Afshar"
+    ],
+    [
+     "Adami",
+     "Rebecca"
+    ],
+    [
+     "Alshawabkeh",
+     "Laith"
+    ],
+    [
+     "Anton",
+     "Tracy"
+    ],
+    [
+     "Ballas",
+     "Jerasimos"
+    ],
+    [
+     "Bickler",
+     "Stephen"
+    ],
+    [
+     "Chhabra",
+     "Divya"
+    ],
+    [
+     "Conturie",
+     "Charlotte"
+    ],
+    [
+     "Fernandez",
+     "Erika"
+    ],
+    [
+     "Fernando",
+     "Aileen"
+    ],
+    [
+     "Finer",
+     "Neil"
+    ],
+    [
+     "Hull",
+     "Andrew"
+    ],
+    [
+     "Johnson",
+     "Diana"
+    ],
+    [
+     "Kim",
+     "Jae"
+    ],
+    [
+     "Kling",
+     "Karen"
+    ],
+    [
+     "Lamale-Smith",
+     "Leah"
+    ],
+    [
+     "Laurent",
+     "Louise"
+    ],
+    [
+     "Mannino",
+     "Frank"
+    ],
+    [
+     "Melber",
+     "Dora"
+    ],
+    [
+     "Perez",
+     "Mishella"
+    ],
+    [
+     "Picel",
+     "Andrew"
+    ],
+    [
+     "Pretorius",
+     "Dolores"
+    ],
+    [
+     "Ramos",
+     "Sandy"
+    ],
+    [
+     "Sanford",
+     "Diana"
+    ],
+    [
+     "Tarsa",
+     "Maryam"
+    ],
+    [
+     "Tran",
+     "Vy"
+    ],
+    [
+     "Woelkers",
+     "Douglas"
+    ],
+    [
+     "Zhang-Rutledge",
+     "Kathy"
+    ],
+    [
+     "Archbold",
+     "Katie"
+    ],
+    [
+     "Berger",
+     "Victoria"
+    ],
+    [
+     "Brakeman",
+     "Paul"
+    ],
+    [
+     "Catenacci",
+     "Melissa"
+    ],
+    [
+     "Chetty",
+     "Shilpa"
+    ],
+    [
+     "Copp",
+     "Hillary"
+    ],
+    [
+     "Edwards",
+     "Emily"
+    ],
+    [
+     "Feldstein",
+     "Vickie"
+    ],
+    [
+     "Ghaffari",
+     "Neda"
+    ],
+    [
+     "Goldstein",
+     "Ruth"
+    ],
+    [
+     "Gonzalez",
+     "Juan"
+    ],
+    [
+     "Gosnell",
+     "Kristen"
+    ],
+    [
+     "Gras",
+     "Joanne"
+    ],
+    [
+     "Harrison",
+     "Michael"
+    ],
+    [
+     "Hogan",
+     "Whitnee"
+    ],
+    [
+     "Hutchinson",
+     "Romobia"
+    ],
+    [
+     "Irani",
+     "Roxanna"
+    ],
+    [
+     "Jha",
+     "Priyanka"
+    ],
+    [
+     "Keller",
+     "Roberta"
+    ],
+    [
+     "Kohi",
+     "Maureen"
+    ],
+    [
+     "Kosiv",
+     "Katherine"
+    ],
+    [
+     "Kramer",
+     "Katie"
+    ],
+    [
+     "Lee",
+     "Hanmin"
+    ],
+    [
+     "Lianoglou",
+     "Billie"
+    ],
+    [
+     "Lucero",
+     "Jennifer"
+    ],
+    [
+     "MacKenzie",
+     "Tippi"
+    ],
+    [
+     "Mardy",
+     "Anne"
+    ],
+    [
+     "Matsuda",
+     "Erin"
+    ],
+    [
+     "Miller",
+     "Edward"
+    ],
+    [
+     "Moon-Grady",
+     "Anita"
+    ],
+    [
+     "Morgan",
+     "Tara"
+    ],
+    [
+     "Murtha",
+     "Amy"
+    ],
+    [
+     "Norton",
+     "Mary"
+    ],
+    [
+     "Oman",
+     "Natalie"
+    ],
+    [
+     "Padilla",
+     "Benjamin"
+    ],
+    [
+     "Peyandi",
+     "Shabnam"
+    ],
+    [
+     "Phelps",
+     "Andrew"
+    ],
+    [
+     "Poder",
+     "Liina"
+    ],
+    [
+     "Post",
+     "Annalisa"
+    ],
+    [
+     "Rand",
+     "Larry"
+    ],
+    [
+     "Rangwala",
+     "Naseem"
+    ],
+    [
+     "Rocha",
+     "Frederico"
+    ],
+    [
+     "Rollins",
+     "Mark"
+    ],
+    [
+     "Rosenstein",
+     "Melissa"
+    ],
+    [
+     "Scudmore",
+     "Janice"
+    ],
+    [
+     "Shulman",
+     "Rachel"
+    ],
+    [
+     "Shum",
+     "Dorothy"
+    ],
+    [
+     "Sparks",
+     "Teresa"
+    ],
+    [
+     "Sperling",
+     "Jeffrey"
+    ],
+    [
+     "Swanson",
+     "Katherine"
+    ],
+    [
+     "Tesfalul",
+     "Martha"
+    ],
+    [
+     "Valderramos",
+     "Stephanie"
+    ],
+    [
+     "Vu",
+     "Lan"
+    ],
+    [
+     "Yeaton-Massey",
+     "Amanda"
+    ],
+    [
+     "Arcilla",
+     "Lisa"
+    ],
+    [
+     "Bennett",
+     "Stacie"
+    ],
+    [
+     "Corbett",
+     "Erin"
+    ],
+    [
+     "Lusk",
+     "Leslie"
+    ],
+    [
+     "Rosenfeld",
+     "Howard"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Chesley2015": {
+  "pmid": "25776902",
+  "doi": "10.1016/j.amjsurg.2015.01.012",
+  "pm": {
+   "au": [
+    "Chesley PM",
+    "Ledbetter DJ",
+    "Meehan JJ",
+    "Oron AP",
+    "Javid PJ"
+   ],
+   "title": "Contemporary trends in the use of primary repair for gastroschisis in surgical infants.",
+   "journal": "Am J Surg",
+   "jfull": "American journal of surgery",
+   "year": "2015",
+   "vol": "209",
+   "iss": "5",
+   "pg": "901-5; discussion 905-6",
+   "doi": "10.1016/j.amjsurg.2015.01.012",
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Contemporary trends in the use of primary repair for gastroschisis in surgical infants",
+   "first": "Chesley",
+   "years": [
+    "2015"
+   ],
+   "journal": "The American Journal of Surgery",
+   "vol": "209",
+   "pg": "901-906",
+   "authors": [
+    [
+     "Chesley",
+     "Patrick M."
+    ],
+    [
+     "Ledbetter",
+     "Daniel J."
+    ],
+    [
+     "Meehan",
+     "John J."
+    ],
+    [
+     "Oron",
+     "Assaf P."
+    ],
+    [
+     "Javid",
+     "Patrick J."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Lusk2014": {
+  "pmid": "25487483",
+  "doi": "10.1016/j.jpedsurg.2014.09.018",
+  "pm": {
+   "au": [
+    "Lusk LA",
+    "Brown EG",
+    "Overcash RT",
+    "Grogan TR",
+    "Keller RL",
+    "Kim JH",
+    "Poulain FR",
+    "Shew SB",
+    "Uy C",
+    "DeUgarte DA",
+    "University of California Fetal Consortium"
+   ],
+   "title": "Multi-institutional practice patterns and outcomes in uncomplicated gastroschisis: a report from the University of California Fetal Consortium (UCfC).",
+   "journal": "J Pediatr Surg",
+   "jfull": "Journal of pediatric surgery",
+   "year": "2014",
+   "vol": "49",
+   "iss": "12",
+   "pg": "1782-6",
+   "doi": "10.1016/j.jpedsurg.2014.09.018",
+   "types": [
+    "Journal Article",
+    "Multicenter Study",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Multi-institutional practice patterns and outcomes in uncomplicated gastroschisis: A report from the University of California Fetal Consortium (UCfC)",
+   "first": "Lusk",
+   "years": [
+    "2014"
+   ],
+   "journal": "Journal of Pediatric Surgery",
+   "vol": "49",
+   "pg": "1782-1786",
+   "authors": [
+    [
+     "Lusk",
+     "Leslie A."
+    ],
+    [
+     "Brown",
+     "Erin G."
+    ],
+    [
+     "Overcash",
+     "Rachael T."
+    ],
+    [
+     "Grogan",
+     "Tristan R."
+    ],
+    [
+     "Keller",
+     "Roberta L."
+    ],
+    [
+     "Kim",
+     "Jae H."
+    ],
+    [
+     "Poulain",
+     "Francis R."
+    ],
+    [
+     "Shew",
+     "Steve B."
+    ],
+    [
+     "Uy",
+     "Cherry"
+    ],
+    [
+     "DeUgarte",
+     "Daniel A."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Jensen2009": {
+  "pmid": "19528383",
+  "doi": "10.1001/archsurg.2009.63",
+  "pm": {
+   "au": [
+    "Jensen AR",
+    "Waldhausen JH",
+    "Kim SS"
+   ],
+   "title": "The use of a spring-loaded silo for gastroschisis: impact on practice patterns and outcomes.",
+   "journal": "Arch Surg",
+   "jfull": "Archives of surgery (Chicago, Ill. : 1960)",
+   "year": "2009",
+   "vol": "144",
+   "iss": "6",
+   "pg": "516-9",
+   "doi": "10.1001/archsurg.2009.63",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "The Use of a Spring-Loaded Silo for Gastroschisis",
+   "first": "Jensen",
+   "years": [
+    "2009"
+   ],
+   "journal": "Archives of Surgery",
+   "vol": "144",
+   "pg": "516",
+   "authors": [
+    [
+     "Jensen",
+     "Aaron R."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    0.7
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Campbell2022": {
+  "pmid": "35008114",
+  "doi": "10.1055/s-0041-1741541",
+  "pm": {
+   "au": [
+    "Campbell AM",
+    "Motawea M",
+    "Fradley W",
+    "Marven S"
+   ],
+   "title": "Gastroschisis: Impact of Bedside Closure on Ventilator-Associated Outcomes.",
+   "journal": "Eur J Pediatr Surg",
+   "jfull": "European journal of pediatric surgery : official journal of Austrian Association of Pediatric Surgery ... [et al] = Zeitschrift fur Kinderchirurgie",
+   "year": "2022",
+   "vol": "32",
+   "iss": "1",
+   "pg": "105-110",
+   "doi": "10.1055/s-0041-1741541",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Gastroschisis: Impact of Bedside Closure on Ventilator-Associated Outcomes",
+   "first": "Campbell",
+   "years": [
+    "2022"
+   ],
+   "journal": "European Journal of Pediatric Surgery",
+   "vol": "32",
+   "pg": "105-110",
+   "authors": [
+    [
+     "Campbell",
+     "Alison Morag"
+    ],
+    [
+     "Motawea",
+     "Mahmoud"
+    ],
+    [
+     "Fradley",
+     "Wayne"
+    ],
+    [
+     "Marven",
+     "Sean"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Singh2003": {
+  "pmid": "12682747",
+  "doi": "10.1007/s00383-002-0886-0",
+  "pm": {
+   "au": [
+    "Singh SJ",
+    "Fraser A",
+    "Leditschke JF",
+    "Spence K",
+    "Kimble R",
+    "Dalby-Payne J",
+    "Baskaranathan S",
+    "Barr P",
+    "Halliday R",
+    "Badawi N",
+    "Peat JK",
+    "Glasson M",
+    "Cass D"
+   ],
+   "title": "Gastroschisis: determinants of neonatal outcome.",
+   "journal": "Pediatr Surg Int",
+   "jfull": "Pediatric surgery international",
+   "year": "2003",
+   "vol": "19",
+   "iss": "4",
+   "pg": "260-5",
+   "doi": "10.1007/s00383-002-0886-0",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Gastroschisis: determinants of neonatal outcome",
+   "first": "Singh",
+   "years": [
+    "2003"
+   ],
+   "journal": "Pediatric Surgery International",
+   "vol": "19",
+   "pg": "260-265",
+   "authors": [
+    [
+     "Singh",
+     "S. J."
+    ],
+    [
+     "Fraser",
+     "A."
+    ],
+    [
+     "Leditschke",
+     "J. F."
+    ],
+    [
+     "Spence",
+     "K."
+    ],
+    [
+     "Kimble",
+     "R."
+    ],
+    [
+     "Dalby-Payne",
+     "J."
+    ],
+    [
+     "Baskaranathan",
+     "S."
+    ],
+    [
+     "Barr",
+     "P."
+    ],
+    [
+     "Halliday",
+     "R."
+    ],
+    [
+     "Badawi",
+     "N."
+    ],
+    [
+     "Peat",
+     "J. K."
+    ],
+    [
+     "Glasson",
+     "M."
+    ],
+    [
+     "Cass",
+     "D."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Lin2021": {
+  "pmid": "33151349",
+  "doi": "10.1007/s00383-020-04772-3",
+  "pm": {
+   "au": [
+    "Lin S",
+    "Stephens C",
+    "Cunningham A",
+    "Hamilton N"
+   ],
+   "title": "Failure of primary closure predicts prolonged length of stay in gastroschisis patients.",
+   "journal": "Pediatr Surg Int",
+   "jfull": "Pediatric surgery international",
+   "year": "2021",
+   "vol": "37",
+   "iss": "1",
+   "pg": "77-83",
+   "doi": "10.1007/s00383-020-04772-3",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Failure of primary closure predicts prolonged length of stay in gastroschisis patients",
+   "first": "Lin",
+   "years": [
+    "2020",
+    "2021"
+   ],
+   "journal": "Pediatric Surgery International",
+   "vol": "37",
+   "pg": "77-83",
+   "authors": [
+    [
+     "Lin",
+     "Saunders"
+    ],
+    [
+     "Stephens",
+     "Caroline"
+    ],
+    [
+     "Cunningham",
+     "Aaron"
+    ],
+    [
+     "Hamilton",
+     "Nicholas"
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Gilliam2021": {
+  "pmid": "32920278",
+  "doi": "10.1016/j.jss.2020.07.072",
+  "pm": {
+   "au": [
+    "Gilliam EA",
+    "Vu K",
+    "Rao P",
+    "Krishnaswami S",
+    "Hamilton N",
+    "Azarow K",
+    "Gingalewski C",
+    "Jafri M",
+    "Zigman A",
+    "Butler M",
+    "Fialkowski EA"
+   ],
+   "title": "Minimizing Variance in Gastroschisis Management Leads to Earlier Full Feeds in Delayed Closure.",
+   "journal": "J Surg Res",
+   "jfull": "The Journal of surgical research",
+   "year": "2021",
+   "vol": "257",
+   "iss": "",
+   "pg": "537-544",
+   "doi": "10.1016/j.jss.2020.07.072",
+   "types": [
+    "Journal Article",
+    "Multicenter Study"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "Minimizing Variance in Gastroschisis Management Leads to Earlier Full Feeds in Delayed Closure",
+   "first": "Gilliam",
+   "years": [
+    "2021"
+   ],
+   "journal": "Journal of Surgical Research",
+   "vol": "257",
+   "pg": "537-544",
+   "authors": [
+    [
+     "Gilliam",
+     "Elizabeth A."
+    ],
+    [
+     "Vu",
+     "Kathryn"
+    ],
+    [
+     "Rao",
+     "Pavithra"
+    ],
+    [
+     "Krishnaswami",
+     "Sanjay"
+    ],
+    [
+     "Hamilton",
+     "Nicholas"
+    ],
+    [
+     "Azarow",
+     "Kenneth"
+    ],
+    [
+     "Gingalewski",
+     "Cynthia"
+    ],
+    [
+     "Jafri",
+     "Mubeen"
+    ],
+    [
+     "Zigman",
+     "Andrew"
+    ],
+    [
+     "Butler",
+     "Marilyn"
+    ],
+    [
+     "Fialkowski",
+     "Elizabeth A."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Driver2001": {
+  "pmid": "11294264",
+  "doi": "10.1007/s003830000441",
+  "pm": {
+   "au": [
+    "Driver CP",
+    "Bowen J",
+    "Doig CM",
+    "Bianchi A",
+    "Dickson AP",
+    "Bruce J"
+   ],
+   "title": "The influence of delay in closure of the abdominal wall on outcome in gastroschisis.",
+   "journal": "Pediatr Surg Int",
+   "jfull": "Pediatric surgery international",
+   "year": "2001",
+   "vol": "17",
+   "iss": "1",
+   "pg": "32-4",
+   "doi": "10.1007/s003830000441",
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "cr": {
+   "title": "The influence of delay in closure of the abdominal wall on outcome in gastroschisis",
+   "first": "Driver",
+   "years": [
+    "2001"
+   ],
+   "journal": "Pediatric Surgery International",
+   "vol": "17",
+   "pg": "32-34",
+   "authors": [
+    [
+     "Driver",
+     "C. P."
+    ],
+    [
+     "Bowen",
+     "J."
+    ],
+    [
+     "Doig",
+     "C. M."
+    ],
+    [
+     "Bianchi",
+     "A."
+    ],
+    [
+     "Dickson",
+     "A. P."
+    ],
+    [
+     "Bruce",
+     "J."
+    ]
+   ],
+   "update": []
+  },
+  "check": [
+   [
+    "title",
+    1.0
+   ],
+   [
+    "first_author",
+    true
+   ],
+   [
+    "year",
+    true
+   ],
+   [
+    "doi",
+    true
+   ]
+  ],
+  "crossref": true
+ },
+ "Thai2005": {
+  "pmid": "16146253",
+  "doi": "",
+  "pm": {
+   "au": [
+    "Thepcharoennirund S"
+   ],
+   "title": "Primary fascial closure in 112 infants with gastroschisis.",
+   "journal": "J Med Assoc Thai",
+   "jfull": "Journal of the Medical Association of Thailand = Chotmaihet thangphaet",
+   "year": "2005",
+   "vol": "88",
+   "iss": "4",
+   "pg": "492-7",
+   "doi": null,
+   "types": [
+    "Journal Article"
+   ],
+   "corr": []
+  },
+  "check": [],
+  "crossref": false
  }
 }

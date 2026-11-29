@@ -52,16 +52,16 @@
 "Non-randomised only","PN","SL_vs_FC",4,281,0.9,-5.215,7.016,0.671,55.186,6.887,-9.451,11.252
 "Excluding approximated n (Gurien, Hawkins)","PN","SL_vs_FC",4,281,0.9,-5.215,7.016,0.671,55.186,6.887,-9.451,11.252
 "Including flap/plastic closure (Emami, Orion)","PN","SL_vs_FC",5,737,0.665,-3.699,5.028,0.694,43.135,5.211,-7.03,8.36
-"Primary RR (inverse variance, HK)","SEPSIS","DC_vs_FC",10,2122,1.004,0.794,1.27,0.969,7.492,0,0.794,1.27
+"Primary RR (inverse variance, HK)","SEPSIS","DC_vs_FC",11,2303,1.017,0.817,1.265,0.869,0.727,0,0.817,1.265
 "Simple-stratum data only","SEPSIS","DC_vs_FC",3,504,1.617,0.241,10.875,0.391,51.671,0.32,0.073,35.617
 "Primary RR (inverse variance, HK)","SEPSIS","SL_vs_FC",5,257,1.248,0.431,3.613,0.594,3.999,0.122,0.296,5.258
 "Simple-stratum data only","SEPSIS","SL_vs_FC",4,212,1.409,0.357,5.561,0.485,13.389,0.107,0.251,7.892
 "Including flap/plastic closure","SEPSIS","SL_vs_FC",6,337,1.238,0.712,2.15,0.367,0,0,0.712,2.15
-"Primary RR (inverse variance, HK)","DEATH","DC_vs_FC",9,1662,1.111,0.703,1.758,0.61,0,0,0.703,1.758
+"Primary RR (inverse variance, HK)","DEATH","DC_vs_FC",10,1843,1.274,0.777,2.088,0.297,0,0.001,0.775,2.094
 "Simple-stratum data only","DEATH","DC_vs_FC",3,359,1.542,0.629,3.779,0.173,0,0,0.629,3.779
 "Primary RR (inverse variance, HK)","DEATH","SL_vs_FC",1,84,0.549,0.062,4.864,0.59,NA,NA,NA,NA
 "Including flap/plastic closure","DEATH","SL_vs_FC",3,729,0.652,0.401,1.059,0.063,0,0,0.401,1.059
-"Primary RR (inverse variance, HK)","HERNIA","DC_vs_FC",3,637,0.519,0.235,1.15,0.071,0,0,0.235,1.15
+"Primary RR (inverse variance, HK)","HERNIA","DC_vs_FC",4,818,0.647,0.282,1.485,0.194,0.294,0.067,0.2,2.088
 "Primary RR (inverse variance, HK)","HERNIA","SL_vs_FC",2,454,3.114,0.344,28.184,0.096,0,0,0.344,28.184
 "Including flap/plastic closure","HERNIA","SL_vs_FC",3,534,2.275,0.292,17.742,0.227,83.322,0.401,0.075,68.915
 "Primary RR (inverse variance, HK)","NEC","DC_vs_FC",7,1227,0.897,0.573,1.406,0.576,0,0,0.573,1.406

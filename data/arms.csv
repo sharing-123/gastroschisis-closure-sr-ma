@@ -91,7 +91,7 @@ Chantakhow,2025,LOS,M,DC_vs_FC,DC,FC,NRS,unrestricted,,median_iqr[20;46|30;74],T
 Chantakhow,2025,VD,M,DC_vs_FC,DC,FC,NRS,unrestricted,,median_iqr[2;4|2;16],Table,,111.0,,,3.0,2.0,4.0,,,,54.0,,,10.0,2.0,16.0,,,
 Chantakhow,2025,PN,M,DC_vs_FC,DC,FC,NRS,unrestricted,,median_iqr[14;29|19;50],Table,,111.0,,,18.0,14.0,29.0,,,,54.0,,,29.0,19.0,50.0,,,
 Chantakhow,2025,DEATH,M,DC_vs_FC,DC,FC,NRS,unrestricted,,events,Table,,111.0,,,,,,,,7.0,54.0,,,,,,,,1.0
-Anand,2025,SEPSIS,M,SL_vs_FC,SL,FC,NRS,unrestricted,,events,abstract percentages,DERIVED from 73% vs 41% and 41% sutureless of 126; verify table; sensitivity only,74.0,,,,,,,,30.0,52.0,,,,,,,,38.0
+Anand,2025,SEPSIS,M,SL_vs_FC,SL,FC,NRS,unrestricted,,events,abstract percentages,DERIVED from 73% vs 41% and 41% sutureless of 126; sensitivity only,74.0,,,,,,,,30.0,52.0,,,,,,,,38.0
 Anand,2025,HERNIA,M,SL_vs_FC,SL,FC,NRS,unrestricted,,events,abstract percentages,DERIVED from 42% vs 22%; sensitivity only,74.0,,,,,,,,16.0,52.0,,,,,,,,22.0
 Murthy,2014,LOS,P,DC_vs_FC,DC,FC,NRS,simple_only,,median_iqr[23;40|27;61],Table 1,Children's Hospital Neonatal Database; simple GS >=34wk no atresia survivors; primary vs staged,141.0,,,28.0,23.0,40.0,,,,301.0,,,37.0,27.0,61.0,,,
 Murthy,2014,VD,P,DC_vs_FC,DC,FC,NRS,simple_only,,median_iqr[0;4|2;10],Table 3,,141.0,,,3.0,0.0,4.0,,,,301.0,,,6.0,2.0,10.0,,,
@@ -115,7 +115,7 @@ Lobo,2010,VD,M,DC_vs_FC,DC,FC,NRS,unrestricted,,mean±SD,Table 2,mean±SEM conve
 Lobo,2010,PN,M,DC_vs_FC,DC,FC,NRS,unrestricted,,mean±SD,Table 2,mean±SEM converted to SD; atresia 3/10 in primary arm,10,40.6,40.793,,,,,,,27,65.1,84.697,,,,,,
 Lobo,2010,FF,M,DC_vs_FC,DC,FC,NRS,unrestricted,,mean±SD,Table 2,mean±SEM converted to SD; atresia 3/10 in primary arm,10,24.0,27.828,,,,,,,27,52.6,85.737,,,,,,
 Lobo,2010,LOS,M,DC_vs_FC,DC,FC,NRS,unrestricted,,mean±SD,Table 2,mean±SEM converted to SD; atresia 3/10 in primary arm,10,44.3,30.042,,,,,,,27,55.3,48.324,,,,,,
-Lobo,2010,DEATH,M,DC_vs_FC,DC,FC,NRS,unrestricted,,events,prior extraction (verify),,10,,,,,,,,0,27,,,,,,,,3
+Lobo,2010,DEATH,M,DC_vs_FC,DC,FC,NRS,unrestricted,,events,prior extraction,,10,,,,,,,,0,27,,,,,,,,3
 Riboh,2009,VD,P,SL_vs_FC,SL,FC,NRS,simple_only,,mean±SD,Table 2,includes silo reduction in 9 vs 10,19,12.1,11.1,,,,,,,24,5.0,6.0,,,,,,
 Riboh,2009,FF,P,SL_vs_FC,SL,FC,NRS,simple_only,,mean±SD,Table 2,includes silo reduction in 9 vs 10,19,21.4,11.7,,,,,,,24,16.8,7.9,,,,,,
 Riboh,2009,LOS,P,SL_vs_FC,SL,FC,NRS,simple_only,,mean±SD,Table 2,includes silo reduction in 9 vs 10,19,49.7,41.2,,,,,,,24,34.8,22.7,,,,,,
@@ -149,7 +149,7 @@ Owen2006,2006,NEC,P,DC_vs_FC,DC,FC,NRS,simple_only,,events,Table 3,,27,,,,,,,,4,
 Poola,2019,LOS,P,DC_vs_FC,DC,FC,RCT,simple_only,,median(IQR),Table 2,truncated RCT; atresia/necrosis excluded,20,,,24,18.5,40,,,,18,,,26.5,21,31,,,
 Poola,2019,VD,P,DC_vs_FC,DC,FC,RCT,simple_only,,median(IQR),Table 2,truncated RCT; atresia/necrosis excluded,20,,,3.3,1.6,5,,,,18,,,4.9,3.1,6.6,,,
 Poola,2019,FF,P,DC_vs_FC,DC,FC,RCT,simple_only,,median(IQR),Table 2,truncated RCT; atresia/necrosis excluded,20,,,18,13.5,30,,,,18,,,20,15,23,,,
-Poola,2019,HERNIA,P,DC_vs_FC,DC,FC,RCT,simple_only,,events,prior extraction (verify),,20,,,,,,,,2,18,,,,,,,,2
+Poola,2019,HERNIA,P,DC_vs_FC,DC,FC,RCT,simple_only,,events,prior extraction,,20,,,,,,,,2,18,,,,,,,,2
 Emami,2015,VD,P,SL_vs_FC,SL,FC,NRS,unrestricted,,median(range),Table 3,FLAP closure (sutureless-type); GPS<2,344,,,4,,,0,28,,112,,,3,,,0,23,
 Emami,2015,LOS,P,SL_vs_FC,SL,FC,NRS,unrestricted,,median(range),Table 3,FLAP closure (sutureless-type); GPS<2,344,,,32,,,2,395,,112,,,30,,,6,430,
 Emami,2015,PN,P,SL_vs_FC,SL,FC,NRS,unrestricted,,median(range),Table 3,FLAP closure (sutureless-type); GPS<2,344,,,25,,,2,401,,112,,,26,,,8,373,
@@ -174,3 +174,12 @@ Hawkins,2020,DEATH,M,DC_vs_FC,DC,FC,NRS,unrestricted,,events,Table 2,,224,,,,,,,
 Schmidt,2011,LOS,M,DC_vs_FC,DC,FC,NRS,unrestricted,,mean±SD,prior extraction,SEM converted,24,34.2,20.086,,,,,,,21,38.4,27.495,,,,,,
 Schmidt,2011,PN,M,DC_vs_FC,DC,FC,NRS,unrestricted,,mean±SD,prior extraction,SEM converted,24,25.7,16.657,,,,,,,21,31.0,28.412,,,,,,
 Schmidt,2011,SEPSIS,M,DC_vs_FC,DC,FC,NRS,unrestricted,,events,prior extraction,,24,,,,,,,,13,21,,,,,,,,9
+Singh,2003,SEPSIS,M,DC_vs_FC,DC,FC,NRS,unrestricted,,events,Table 3,primary closure 151 vs delayed silo closure 30,151.0,,,,,,,,19.0,30.0,,,,,,,,5.0
+Singh,2003,HERNIA,M,DC_vs_FC,DC,FC,NRS,unrestricted,,events,Table 3,abdominal herniation; primary closure 151 vs delayed silo closure 30,151.0,,,,,,,,17.0,30.0,,,,,,,,4.0
+Singh,2003,DEATH,M,DC_vs_FC,DC,FC,NRS,unrestricted,,events,Table 4,in-hospital deaths from the case list (post-discharge sudden infant death excluded); Table 3 reports 7 vs 1 and conflicts with Table 4,151.0,,,,,,,,4.0,30.0,,,,,,,,3.0
+Lin,2021,LOS,M,DC_vs_TC,DC,TC,NRS,unrestricted,,mean±SD,Table 2,"comparator successful primary closure (37 sutureless, 8 sutured) vs silo after failed primary closure; table header gives 44 and 24 but flow chart and percentages give 45 and 23",45.0,28.7,10.9,,,,,,,23.0,58.3,42.4,,,,,,
+Lin,2021,VD,M,DC_vs_TC,DC,TC,NRS,unrestricted,,mean±SD,Table 2,"comparator successful primary closure (37 sutureless, 8 sutured) vs silo after failed primary closure; table header gives 44 and 24 but flow chart and percentages give 45 and 23",45.0,2.5,2.3,,,,,,,23.0,8.6,11.7,,,,,,
+Lin,2021,FF,M,DC_vs_TC,DC,TC,NRS,unrestricted,,mean±SD,Table 2,"comparator successful primary closure (37 sutureless, 8 sutured) vs silo after failed primary closure; table header gives 44 and 24 but flow chart and percentages give 45 and 23",45.0,23.7,9.9,,,,,,,23.0,45.1,29.8,,,,,,
+Lin,2021,SEPSIS,M,DC_vs_TC,DC,TC,NRS,unrestricted,,events,Table 2,"comparator successful primary closure (37 sutureless, 8 sutured) vs silo after failed primary closure; table header gives 44 and 24 but flow chart and percentages give 45 and 23",45.0,,,,,,,,0.0,23.0,,,,,,,,3.0
+Lin,2021,DEATH,M,DC_vs_TC,DC,TC,NRS,unrestricted,,events,Table 2,"comparator successful primary closure (37 sutureless, 8 sutured) vs silo after failed primary closure; table header gives 44 and 24 but flow chart and percentages give 45 and 23",45.0,,,,,,,,1.0,23.0,,,,,,,,0.0
+Lin,2021,NEC,M,DC_vs_TC,DC,TC,NRS,unrestricted,,events,Table 2,"comparator successful primary closure (37 sutureless, 8 sutured) vs silo after failed primary closure; table header gives 44 and 24 but flow chart and percentages give 45 and 23",45.0,,,,,,,,2.0,23.0,,,,,,,,4.0
